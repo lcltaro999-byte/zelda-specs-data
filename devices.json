@@ -352,6 +352,41 @@
     ]
   },
   {
+    "id": "redmi-k90-ultra",
+    "b": "Xiaomi",
+    "n": "Redmi K90 Ultra",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-06-30",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, HyperOS 3",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.83\" AMOLED, 1280x2772, 165Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "20MP",
+    "vid": "",
+    "bat": 8550,
+    "chg": "100W có dây, 22.5W sạc ngược có dây",
+    "ip": "IP68 / IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Bạc, Đen, Xanh",
+    "hl": [
+      "Quạt tản nhiệt tích hợp 18.1mm, chip Snapdragon 8 Elite",
+      "Pin 8.550mAh, sạc 100W, loa Bose"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/High-end-Xiaomi-phone-launches-with-Snapdragon-8-Elite-165Hz-display-and-Bose-tuned-speakers.1331787.0.html"
+    ]
+  },
+  {
     "id": "xiaomi-17t-pro",
     "b": "Xiaomi",
     "n": "Xiaomi 17T Pro",
@@ -385,6 +420,38 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Xiaomi-17T-Pro.1310951.0.html"
+    ]
+  },
+  {
+    "id": "redmi-k90-max",
+    "b": "Xiaomi",
+    "n": "Redmi K90 Max",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-04-21",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "MediaTek Dimensity 9500",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.83\" AMOLED, 1280x2772, 165Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 8550,
+    "chg": "100W có dây, 22.5W sạc ngược có dây",
+    "ip": "IP68",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Chip Dimensity 9500 kèm chip game D2, quạt tản nhiệt tích hợp",
+      "Pin 8.550mAh, sạc 100W, loa Bose"
+    ],
+    "src": [
+      "https://www.gsmarena.com/xiaomi_redmi_k90_max_5g-14618.php"
     ]
   },
   {
