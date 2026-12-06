@@ -702,6 +702,41 @@
     ]
   },
   {
+    "id": "vivo-v70-fe",
+    "b": "vivo",
+    "n": "vivo V70 FE",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-04-02",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "MediaTek Dimensity 7360 Turbo",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.83\" AMOLED, 1260x2800, 120Hz, 1900 nits",
+    "cam": [
+      "200MP chính OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "7.59 mm (độ dày)",
+    "net": "5G, Wi-Fi 6, NFC, Bluetooth 5.4",
+    "col": "Tím Northern Lights, Xanh Monsoon",
+    "hl": [
+      "Camera chính 200MP OIS trong tầm trung",
+      "Pin 7000mAh, sạc nhanh 90W, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/04/02/vivo-v70-fe-launched-specs-price/"
+    ]
+  },
+  {
     "id": "vivo-x300-ultra",
     "b": "vivo",
     "n": "vivo X300 Ultra",
@@ -770,6 +805,42 @@
     ],
     "src": [
       "https://www.mi.com/global/product/poco-x8-pro-max/specs/"
+    ]
+  },
+  {
+    "id": "iqoo-z11x",
+    "b": "vivo",
+    "n": "iQOO Z11x",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-03-12",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "MediaTek Dimensity 7400 Turbo",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.76\" LCD, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP phụ"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7200,
+    "chg": "44W có dây",
+    "ip": "IP68/IP69",
+    "wt": 219,
+    "dim": "166.6 x 78.4 x 8.4 mm",
+    "net": "5G, Wi-Fi, NFC",
+    "col": "Xanh Prismatic, Đen Titan",
+    "hl": [
+      "Pin 7200mAh dung lượng lớn, sạc 44W",
+      "Chip Dimensity 7400 Turbo, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://m.gsmarena.com/iqoo_z11x_5g_is_here_with_dimensity_7400_turbo_soc_and_7200mah_battery_-news-71923.php",
+      "https://www.notebookcheck.net/Vivo-iQOO-Z11x.1304686.0.html"
     ]
   },
   {
@@ -1052,6 +1123,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/01/15/iqoo-z11-turbo-launched-specs-pice/"
+    ]
+  },
+  {
+    "id": "vivo-y500i",
+    "b": "vivo",
+    "n": "vivo Y500i",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-01-12",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 4 Gen 2",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 512GB",
+    "scr": "6.75\" LCD, HD+, 120Hz, 1200 nits",
+    "cam": [
+      "50MP chính",
+      "cảm biến phụ"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 7200,
+    "chg": "44W có dây",
+    "ip": "IP69",
+    "wt": 219,
+    "dim": "8.49 mm (độ dày)",
+    "net": "5G, Wi-Fi băng tần kép, hồng ngoại",
+    "col": "Vàng Phoenix, Đen Obsidian, Bạc Galaxy",
+    "hl": [
+      "Pin 7200mAh, sạc nhanh 44W",
+      "Giá từ 1.499 tệ, cảm biến vân tay cạnh bên"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Vivo-Y500i-launches-as-entry-level-smartphone-with-50-MP-camera-and-large-7-200-mAh-battery.1202355.0.html"
     ]
   },
   {
