@@ -386,6 +386,41 @@
     ]
   },
   {
+    "id": "iqoo-neo-11-ultra",
+    "b": "vivo",
+    "n": "iQOO Neo 11 Ultra",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-08-18",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Dimensity 9500M",
+    "ram": "12GB / 16GB",
+    "rom": "256GB",
+    "scr": "6.83\" AMOLED, 2K, 144Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 9100,
+    "chg": "100W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin silicon-carbon 9100mAh, sạc nhanh 100W",
+      "Chip Dimensity 9500M, màn 2K 144Hz"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/iQoo-launches-new-flagship-gaming-smartphone-with-Dimensity-9500M-SoC.1371995.0.html"
+    ]
+  },
+  {
     "id": "redmi-k100-pro-max",
     "b": "Xiaomi",
     "n": "Redmi K100 Pro Max",
@@ -489,6 +524,42 @@
     ],
     "src": [
       "https://www.notebookcheck.net/High-end-Xiaomi-phone-launches-with-Snapdragon-8-Elite-165Hz-display-and-Bose-tuned-speakers.1331787.0.html"
+    ]
+  },
+  {
+    "id": "vivo-x-fold6",
+    "b": "vivo",
+    "n": "vivo X Fold6",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-06-26",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6 Fold",
+    "chip": "Dimensity 9500 Super Edition",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "8.02\" LTPO AMOLED gập, 120Hz; màn ngoài 6.51\" LTPO AMOLED, 120Hz, 5000 nit",
+    "cam": [
+      "200MP chính Samsung HPB",
+      "50MP tele periscope",
+      "50MP góc siêu rộng"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7000,
+    "chg": "80W có dây, 40W không dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Điện thoại gập đầu tiên của dòng X Fold dùng chip MediaTek",
+      "Camera chính 200MP, mỏng khoảng 4.4mm khi mở"
+    ],
+    "src": [
+      "https://mobilemasr.com/en/blogs/vivo-x-fold6-official-june-26-2026"
     ]
   },
   {
@@ -631,6 +702,42 @@
     ]
   },
   {
+    "id": "vivo-x300-ultra",
+    "b": "vivo",
+    "n": "vivo X300 Ultra",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-03-30",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.82\" LTPO AMOLED, 2K, 144Hz, HDR10+",
+    "cam": [
+      "200MP chính Sony LYTIA 901",
+      "50MP góc siêu rộng Sony LYTIA 818",
+      "200MP tele Samsung HP0"
+    ],
+    "fc": "",
+    "vid": "4K120 Dolby Vision",
+    "bat": 6600,
+    "chg": "90W có dây, 40W không dây",
+    "ip": "IP68 / IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Xanh Film, Bạc, Đen",
+    "hl": [
+      "Ba camera Zeiss 200MP/50MP/200MP, quay 4K 120fps Dolby Vision",
+      "Hỗ trợ ống kính teleconverter Zeiss G2 lên tới 400mm"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/03/30/vivo-x300-ultra-launch-specs-price-camera-features/"
+    ]
+  },
+  {
     "id": "poco-x8-pro-max",
     "b": "Xiaomi",
     "n": "POCO X8 Pro Max",
@@ -666,6 +773,42 @@
     ]
   },
   {
+    "id": "vivo-x300-fe",
+    "b": "vivo",
+    "n": "vivo X300 FE",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-03-04",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 8 Gen 5",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.31\" LTPO AMOLED, 1216x2640, 120Hz, HDR10+",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "50MP tele 3x"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây, 40W không dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Thiết kế nhỏ gọn màn 6.31 inch, độ sáng tối đa 5000 nit",
+      "Pin 6500mAh, sạc 90W có dây và 40W không dây"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/03/04/vivo-x300-fe-launched-price-specifications/"
+    ]
+  },
+  {
     "id": "poco-x8-pro",
     "b": "Xiaomi",
     "n": "POCO X8 Pro",
@@ -698,6 +841,42 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Poco-X8-Pro-The-new-Yellow-Edition-combines-racing-design-with-high-end-technology.1310336.0.html"
+    ]
+  },
+  {
+    "id": "iqoo-15-ultra",
+    "b": "vivo",
+    "n": "iQOO 15 Ultra",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-02-04",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB / 24GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.85\" AMOLED, 1440x3168, 144Hz, 8000 nit",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele periscope 3x"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7400,
+    "chg": "100W có dây, 40W không dây",
+    "ip": "",
+    "wt": 227,
+    "dim": "163.7 x 76.8 x 8.7 mm",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Điện thoại chơi game với quạt tản nhiệt chủ động và phím vai",
+      "Pin 7400mAh, chip game Q3 riêng"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/02/04/iqoo-15-ultra-gaming-phone-launched-specs-price/"
     ]
   },
   {
