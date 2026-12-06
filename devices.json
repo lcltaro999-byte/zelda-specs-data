@@ -211,6 +211,77 @@
     ]
   },
   {
+    "id": "redmi-note-17-pro",
+    "b": "Xiaomi",
+    "n": "Redmi Note 17 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-07-14",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Qualcomm Snapdragon 6s Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.83\" AMOLED, 1280x2772, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP đo độ sâu"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 9000,
+    "chg": "67W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Màn hình AMOLED 6,83 inch 120Hz, độ sáng tối đa 3.500 nit",
+      "Pin 9.000mAh (bản Trung Quốc), sạc nhanh 67W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Affordable-Redmi-Note-17-Pro-launches-with-bright-AMOLED-large-battery-and-new-SoC.1342460.0.html"
+    ]
+  },
+  {
+    "id": "xiaomi-17t-pro",
+    "b": "Xiaomi",
+    "n": "Xiaomi 17T Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-05",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HyperOS 3",
+    "chip": "MediaTek Dimensity 9500",
+    "ram": "12GB",
+    "rom": "512GB / 1TB",
+    "scr": "6.83\" AMOLED, 1280x2772, 144Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "12MP góc siêu rộng",
+      "50MP tele 5x, OIS"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "IP68",
+    "wt": 219,
+    "dim": "162.2 x 77.5 x 8.25 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, eSIM",
+    "col": "",
+    "hl": [
+      "Chip Dimensity 9500, màn hình 144Hz và camera tele 5x Leica",
+      "Pin silicon-carbon 7.000mAh, sạc 100W có dây và 50W không dây"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-17T-Pro.1310951.0.html"
+    ]
+  },
+  {
     "id": "poco-x8-pro",
     "b": "Xiaomi",
     "n": "POCO X8 Pro",
@@ -243,6 +314,41 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Poco-X8-Pro-The-new-Yellow-Edition-combines-racing-design-with-high-end-technology.1310336.0.html"
+    ]
+  },
+  {
+    "id": "redmi-turbo-5-max",
+    "b": "Xiaomi",
+    "n": "Redmi Turbo 5 Max",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-01-29",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 9500s",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.83\" AMOLED, 1280x2772, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "20MP",
+    "vid": "",
+    "bat": 9000,
+    "chg": "100W có dây",
+    "ip": "",
+    "wt": 219,
+    "dim": "163 x 77.9 x 8.2 mm",
+    "net": "5G, Bluetooth 5.4, NFC, hồng ngoại",
+    "col": "",
+    "hl": [
+      "Chip Dimensity 9500s, RAM tới 16GB, bộ nhớ tới 1TB",
+      "Pin 9.000mAh, sạc nhanh 100W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-Redmi-Turbo-5-Max-Reviews-and-Specs.1390241.0.html"
     ]
   }
 ]
