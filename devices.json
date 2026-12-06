@@ -596,6 +596,41 @@
     ]
   },
   {
+    "id": "poco-x8-pro-max",
+    "b": "Xiaomi",
+    "n": "POCO X8 Pro Max",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-03-17",
+    "vn": "",
+    "cn": false,
+    "os": "HyperOS 3 (Android 16)",
+    "chip": "MediaTek Dimensity 9500s",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.83\" AMOLED, 1280x2772, 120Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "20MP",
+    "vid": "4K60",
+    "bat": 8500,
+    "chg": "100W có dây",
+    "ip": "IP68",
+    "wt": 218,
+    "dim": "162.9 x 77.9 x 8.2 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC",
+    "col": "Cam xanh, Trắng, Đen",
+    "hl": [
+      "Chip Dimensity 9500s 3nm, RAM LPDDR5X và bộ nhớ UFS 4.1",
+      "Pin 8.500mAh sạc nhanh 100W, màn hình AMOLED 120Hz sáng 3.500 nit"
+    ],
+    "src": [
+      "https://www.mi.com/global/product/poco-x8-pro-max/specs/"
+    ]
+  },
+  {
     "id": "poco-x8-pro",
     "b": "Xiaomi",
     "n": "POCO X8 Pro",
@@ -733,6 +768,41 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Poco-M8-Pro-5G-Xiaomi-s-new-midrange-smartphone-debuts-with-6-500-mAh-battery-and-120-Hz-AMOLED-display.1199031.0.html"
+    ]
+  },
+  {
+    "id": "poco-m8",
+    "b": "Xiaomi",
+    "n": "POCO M8",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01-08",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Snapdragon 6 Gen 3",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.77\" AMOLED, 1080x2392, 120Hz",
+    "cam": [
+      "108MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "20MP",
+    "vid": "",
+    "bat": 5520,
+    "chg": "45W có dây",
+    "ip": "IP65/IP66",
+    "wt": 178,
+    "dim": "164 x 75.42 x 7.35 mm",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.1, hồng ngoại",
+    "col": "Xanh băng, Đen, Bạc",
+    "hl": [
+      "Camera chính 108MP, màn hình AMOLED 120Hz sáng 3.200 nit",
+      "Pin 5.520mAh sạc 45W, hỗ trợ 4 năm nâng cấp Android"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/01/08/poco-m8-5g-launch-india-price-specifications/"
     ]
   }
 ]
