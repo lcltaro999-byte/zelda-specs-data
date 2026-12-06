@@ -1,1 +1,213 @@
-[]
+[
+  {
+    "id": "huawei-mate-x8",
+    "b": "Huawei",
+    "n": "Huawei Mate X8",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-11-24",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Kirin 9050 Pro",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB / 2TB",
+    "scr": "8.2\" OLED gập, 2424x2340, 1-120Hz LTPO; màn ngoài 6.54\" OLED, 2444x1132, 1-120Hz",
+    "cam": [
+      "50MP chính 1 inch RYYB, OIS (module Ruiying Z10)"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 6200,
+    "chg": "",
+    "ip": "IP58 / IP59",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "Vàng tím, Xanh đen, Trắng, Qingyun, Danxia",
+    "hl": [
+      "Màn hình gập 8.2 inch, dày chỉ 4.2mm khi mở",
+      "Chip Kirin 9050 Pro, pin 6.200mAh, kháng nước IP58/IP59"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/11/24/huawei-mate-x8-launches-8-2-inch-kirin-9050-pro-6200mah-battery/"
+    ]
+  },
+  {
+    "id": "huawei-mate-90-air",
+    "b": "Huawei",
+    "n": "Huawei Mate 90 Air",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-11-24",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Kirin 9020",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "7\" 1.5K, 120Hz, cong 4 cạnh, 4000 nit",
+    "cam": [
+      "50MP chính, OIS",
+      "8MP góc siêu rộng macro",
+      "12MP tele 3x, OIS"
+    ],
+    "fc": "10.7MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "66W có dây",
+    "ip": "",
+    "wt": 208,
+    "dim": "6.58 mm dày",
+    "net": "5G, Wi-Fi 7, NearLink, vệ tinh BeiDou",
+    "col": "Vàng hồng, Bạc, Đen",
+    "hl": [
+      "Thân máy mỏng 6.58mm nhưng pin tới 6.500mAh",
+      "Màn hình 7 inch 1.5K 120Hz, camera tele 3x"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/11/24/huawei-mate-90-air-launches-6-58mm-kirin-9020-starts-cny-4999/"
+    ]
+  },
+  {
+    "id": "honor-700-pro",
+    "b": "Honor",
+    "n": "Honor 700 Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-11-23",
+    "vn": "",
+    "cn": true,
+    "os": "MagicOS 11",
+    "chip": "Snapdragon 8 Gen 5",
+    "ram": "",
+    "rom": "",
+    "scr": "6.57\" LTPS, 1.5K, 120Hz, 8000 nit; màn phụ phía sau 1.59\"",
+    "cam": [
+      "200MP chính",
+      "12MP góc siêu rộng",
+      "50MP tele 3.5x"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 9000,
+    "chg": "80W có dây, 50W không dây",
+    "ip": "IP68 / IP69 / IP69K",
+    "wt": 211,
+    "dim": "7.96 mm dày",
+    "net": "",
+    "col": "Xanh da trời, Hồng, Trắng, Xanh",
+    "hl": [
+      "Pin 9.000mAh, sạc 80W có dây và 50W không dây",
+      "Màn hình phụ 1.59 inch phía sau, camera chính 200MP"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/11/23/honor-700-series-launches-with-rear-screen-9000mah-battery-and-200mp-camera/"
+    ]
+  },
+  {
+    "id": "honor-700",
+    "b": "Honor",
+    "n": "Honor 700",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-11-23",
+    "vn": "",
+    "cn": true,
+    "os": "MagicOS 11",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "12GB",
+    "rom": "256GB",
+    "scr": "6.57\" LTPS, 1.5K, 120Hz, 8000 nit; màn phụ phía sau 1.59\"",
+    "cam": [
+      "200MP chính",
+      "12MP góc siêu rộng",
+      "50MP tele 3.5x"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 9000,
+    "chg": "80W có dây",
+    "ip": "IP68 / IP69 / IP69K",
+    "wt": 211,
+    "dim": "7.96 mm dày",
+    "net": "",
+    "col": "Xanh da trời, Hồng, Trắng, Xanh",
+    "hl": [
+      "Pin 9.000mAh, sạc nhanh 80W",
+      "Màn hình phụ phía sau và camera chính 200MP"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/11/23/honor-700-series-launches-with-rear-screen-9000mah-battery-and-200mp-camera/"
+    ]
+  },
+  {
+    "id": "honor-700s",
+    "b": "Honor",
+    "n": "Honor 700S",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-11-23",
+    "vn": "",
+    "cn": true,
+    "os": "MagicOS 11",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "12GB",
+    "rom": "256GB",
+    "scr": "6.57\" LTPS, 1.5K, 120Hz, 8000 nit; màn phụ phía sau 1.59\"",
+    "cam": [
+      "200MP chính"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 9000,
+    "chg": "80W có dây",
+    "ip": "IP68 / IP69 / IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "Xanh da trời, Hồng, Trắng, Xanh",
+    "hl": [
+      "Pin 9.000mAh, sạc nhanh 80W",
+      "Màn hình phụ phía sau, camera chính 200MP"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/11/23/honor-700-series-launches-with-rear-screen-9000mah-battery-and-200mp-camera/"
+    ]
+  },
+  {
+    "id": "huawei-osta-o1-pro",
+    "b": "Huawei",
+    "n": "Huawei OSTA O1 Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-11-20",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 7 AI Pioneer Edition",
+    "chip": "Kirin 9030S",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.39\" LTPS phẳng, 1.5K, tỉ lệ 16:9.5",
+    "cam": [
+      "200MP chính 1/1.28 inch RYYB",
+      "50MP tele 3.7x RYYB"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7000,
+    "chg": "66W có dây, có sạc không dây",
+    "ip": "",
+    "wt": 200,
+    "dim": "6.68 mm dày",
+    "net": "",
+    "col": "Đen, Trắng, Tím",
+    "hl": [
+      "Màn hình tỉ lệ rộng 16:9.5, viền chỉ 1.05mm",
+      "Camera chính 200MP, pin 7.000mAh"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/11/20/huawei-osta-o1-pro-launches-specs-price/"
+    ]
+  }
+]
