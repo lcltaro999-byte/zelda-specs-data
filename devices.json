@@ -557,5 +557,40 @@
     "src": [
       "https://www.notebookcheck.net/Xiaomi-Redmi-Turbo-5-Max-Reviews-and-Specs.1390241.0.html"
     ]
+  },
+  {
+    "id": "poco-m8-pro",
+    "b": "Xiaomi",
+    "n": "POCO M8 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01-08",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Snapdragon 7s Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.83\" AMOLED, 1280x2772, 120Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "100W có dây",
+    "ip": "IP68",
+    "wt": 205.9,
+    "dim": "",
+    "net": "5G, NFC, hồng ngoại",
+    "col": "Bạc, Đen, Xanh lá",
+    "hl": [
+      "Pin silicon-carbon 6.500mAh sạc nhanh 100W",
+      "Màn hình AMOLED 6,83 inch 120Hz, kháng nước IP68"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Poco-M8-Pro-5G-Xiaomi-s-new-midrange-smartphone-debuts-with-6-500-mAh-battery-and-120-Hz-AMOLED-display.1199031.0.html"
+    ]
   }
 ]
