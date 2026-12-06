@@ -596,6 +596,41 @@
     ]
   },
   {
+    "id": "redmi-a7-pro",
+    "b": "Xiaomi",
+    "n": "Redmi A7 Pro",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-04-13",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HyperOS 3",
+    "chip": "Unisoc T8300",
+    "ram": "4GB",
+    "rom": "64GB / 128GB",
+    "scr": "6.9\" IPS LCD, HD+, 120Hz",
+    "cam": [
+      "32MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6300,
+    "chg": "15W có dây",
+    "ip": "IP52",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Bluetooth 5.4",
+    "col": "Đen, Xanh sương, Cam hoàng hôn",
+    "hl": [
+      "Pin 6300mAh lớn nhất phân khúc phổ thông",
+      "Màn hình 6.9 inch 120Hz, 4 năm cập nhật hệ điều hành"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/04/13/xiaomi-redmi-a7-pro-5g-india-launch-price-specs/",
+      "https://www.91mobiles.com/xiaomi-redmi-a7-pro-5g-price-in-india"
+    ]
+  },
+  {
     "id": "poco-x8-pro-max",
     "b": "Xiaomi",
     "n": "POCO X8 Pro Max",
