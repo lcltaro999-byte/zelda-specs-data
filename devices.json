@@ -279,6 +279,41 @@
     ]
   },
   {
+    "id": "vivo-t5",
+    "b": "vivo",
+    "n": "vivo T5",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-09-02",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "MediaTek Dimensity 7500 Turbo",
+    "ram": "6GB / 8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.83\" AMOLED cong, 1260x2800, 144Hz",
+    "cam": [
+      "50MP chính (OIS)",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "4K30",
+    "bat": 7050,
+    "chg": "44W có dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Bronze Hoàng Gia, Xanh Bạc",
+    "hl": [
+      "Pin 7.050mAh, màn AMOLED 144Hz độ sáng 3.000 nit",
+      "Chuẩn IP68/IP69 và MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.gsmarena.com/vivo_t5_5g_features_price_sale_date-news-74444.php"
+    ]
+  },
+  {
     "id": "poco-f9-ultra",
     "b": "Xiaomi",
     "n": "POCO F9 Ultra",
@@ -418,6 +453,40 @@
     ],
     "src": [
       "https://www.notebookcheck.net/iQoo-launches-new-flagship-gaming-smartphone-with-Dimensity-9500M-SoC.1371995.0.html"
+    ]
+  },
+  {
+    "id": "iqoo-z11s",
+    "b": "vivo",
+    "n": "iQOO Z11S",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-08-18",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "MediaTek Dimensity 7500",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.83\" AMOLED, 1260x2800, 144Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 10000,
+    "chg": "44W có dây",
+    "ip": "IP69",
+    "wt": 225,
+    "dim": "",
+    "net": "5G",
+    "col": "Trắng Tuyết, Đen Đá, Floating Light",
+    "hl": [
+      "Pin 10.000mAh đầu tiên của iQOO, phát triển cùng CATL",
+      "Màn AMOLED 144Hz, độ dày 8,59mm"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/08/18/iqoo-z11s-debuts-as-brands-first-phone-with-10000mah-battery/"
     ]
   },
   {
@@ -563,6 +632,77 @@
     ]
   },
   {
+    "id": "vivo-s60",
+    "b": "vivo",
+    "n": "vivo S60",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-05-29",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8s Gen 3",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED phẳng, 1.5K, 144Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "50MP tele 3x"
+    ],
+    "fc": "50MP",
+    "vid": "4K",
+    "bat": 7200,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Starry Sea, Xanh Early Summer, Midsummer Night",
+    "hl": [
+      "Snapdragon 8s Gen 3, pin 7.200mAh sạc 90W",
+      "Camera tele periscope 50MP zoom 3x, selfie 50MP"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/05/29/vivos-new-s60-and-s60-vitality-edition-phones-have-144hz-display-50mp-selfie-camera/"
+    ]
+  },
+  {
+    "id": "vivo-s60-vitality-edition",
+    "b": "vivo",
+    "n": "vivo S60 Vitality Edition",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-05-29",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "MediaTek Dimensity 7500",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 1.5K, 144Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "4K",
+    "bat": 7200,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Starry Sea, Xanh Early Summer, Midsummer Night",
+    "hl": [
+      "Dimensity 7500, pin 7.200mAh sạc 90W",
+      "Selfie 50MP, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/05/29/vivos-new-s60-and-s60-vitality-edition-phones-have-144hz-display-50mp-selfie-camera/"
+    ]
+  },
+  {
     "id": "xiaomi-17t",
     "b": "Xiaomi",
     "n": "Xiaomi 17T",
@@ -664,6 +804,41 @@
     ],
     "src": [
       "https://www.gsmarena.com/xiaomi_redmi_k90_max_5g-14618.php"
+    ]
+  },
+  {
+    "id": "vivo-t5-pro",
+    "b": "vivo",
+    "n": "vivo T5 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-04-15",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 7s Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.83\" AMOLED LTPS, 1.5K, 144Hz",
+    "cam": [
+      "50MP chính (OIS)",
+      "2MP cảm biến độ sâu"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 9020,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 213,
+    "dim": "",
+    "net": "5G, Wi-Fi 6, NFC",
+    "col": "Đen Cosmic, Xanh Glacier",
+    "hl": [
+      "Pin 9.020mAh, sạc nhanh 90W",
+      "Màn AMOLED 144Hz đỉnh 5.000 nit, IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/04/15/vivo-t5-pro-launches-with-9020mah-battery-5000nits-oled-display/"
     ]
   },
   {
