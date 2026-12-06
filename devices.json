@@ -209,5 +209,40 @@
     "src": [
       "https://www.gizmochina.com/2026/11/20/huawei-osta-o1-pro-launches-specs-price/"
     ]
+  },
+  {
+    "id": "poco-x8-pro",
+    "b": "Xiaomi",
+    "n": "POCO X8 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-03",
+    "vn": "",
+    "cn": false,
+    "os": "HyperOS 3",
+    "chip": "MediaTek Dimensity 8500 Ultra",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 1.5K, 120Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "Camera góc siêu rộng"
+    ],
+    "fc": "",
+    "vid": "4K",
+    "bat": 6500,
+    "chg": "100W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 6, Bluetooth 6.0, NFC",
+    "col": "Vàng",
+    "hl": [
+      "Chip Dimensity 8500 Ultra 4nm, RAM LPDDR5x, bộ nhớ UFS 4.1",
+      "Pin silicon-carbon 6.500mAh, sạc nhanh 100W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Poco-X8-Pro-The-new-Yellow-Edition-combines-racing-design-with-high-end-technology.1310336.0.html"
+    ]
   }
 ]
