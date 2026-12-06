@@ -211,6 +211,40 @@
     ]
   },
   {
+    "id": "poco-c95-pro",
+    "b": "Xiaomi",
+    "n": "POCO C95 Pro",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-10-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HyperOS 3",
+    "chip": "MediaTek Helio G91-Ultra",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.9\" LCD, 1600x720, 120Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7500,
+    "chg": "45W có dây, 22.5W sạc ngược có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "4G, Bluetooth 5.4, NFC",
+    "col": "Đen, Xanh dương, Xanh lá",
+    "hl": [
+      "Pin 7.500mAh sạc nhanh 45W, màn hình 6,9 inch 120Hz",
+      "Có jack tai nghe 3,5mm, loa stereo, kháng bụi nước IP64"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/10/01/poco-c95-pro-launched-price-specifications/"
+    ]
+  },
+  {
     "id": "redmi-k100",
     "b": "Xiaomi",
     "n": "Redmi K100",
