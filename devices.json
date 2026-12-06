@@ -211,6 +211,112 @@
     ]
   },
   {
+    "id": "redmi-k100",
+    "b": "Xiaomi",
+    "n": "Redmi K100",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-10",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.83\" AMOLED, 2772x1280, 165Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 10000,
+    "chg": "100W có dây, 27W sạc ngược",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 10.000mAh sạc nhanh 100W, màn hình 165Hz độ sáng 3.500 nit",
+      "Chip Snapdragon 8 Elite kèm chip game Redmi D2, loa Bose"
+    ],
+    "src": [
+      "https://notebookcheck.net/Xiaomi-launches-affordable-phone-with-10-000mAh-battery-and-165Hz-AMOLED-display.1435173.0.html"
+    ]
+  },
+  {
+    "id": "redmi-note-17-pro-max",
+    "b": "Xiaomi",
+    "n": "Redmi Note 17 Pro Max",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-09",
+    "vn": "",
+    "cn": false,
+    "os": "Android, HyperOS 3",
+    "chip": "Snapdragon 6 Gen 5",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.83\" AMOLED, 2772x1280, 120Hz",
+    "cam": [
+      "50MP chính OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 10000,
+    "chg": "100W có dây, 27W sạc ngược",
+    "ip": "IP68/IP69",
+    "wt": 229,
+    "dim": "163.44 x 78.27 x 8.6 mm",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Phiên bản Pro Max đầu tiên của dòng Note, pin silicon-carbon ~10.000mAh",
+      "Kháng nước IP68/IP69 và sạc nhanh 100W"
+    ],
+    "src": [
+      "https://www.mi.com/global/product/redmi-note-17-pro-max-5g/specs/",
+      "https://www.mi.com/au/launch/redmi-note-17-series/"
+    ]
+  },
+  {
+    "id": "redmi-k100-pro-max",
+    "b": "Xiaomi",
+    "n": "Redmi K100 Pro Max",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-08-11",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, HyperOS",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.9\" AMOLED, 2608x1200, 185Hz",
+    "cam": [
+      "200MP chính",
+      "50MP tele 5x",
+      "50MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 9070,
+    "chg": "100W có dây",
+    "ip": "",
+    "wt": 238,
+    "dim": "163.5 x 78 x 8.5 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, hồng ngoại",
+    "col": "",
+    "hl": [
+      "Chip Snapdragon 8 Elite Gen 5 nguyên bản, màn hình 185Hz",
+      "Camera chính 200MP kèm tele periscope 50MP 5x, pin 9.070mAh"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-Redmi-K100-Pro-Max-Reviews-and-Specs.1391369.0.html"
+    ]
+  },
+  {
     "id": "redmi-note-17-pro",
     "b": "Xiaomi",
     "n": "Redmi Note 17 Pro",
