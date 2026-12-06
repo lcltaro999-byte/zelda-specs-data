@@ -844,6 +844,76 @@
     ]
   },
   {
+    "id": "iqoo-15r",
+    "b": "vivo",
+    "n": "iQOO 15R",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-02-24",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 8 Gen 5",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 1.5K, 144Hz, 5000 nits",
+    "cam": [
+      "50MP chính (Sony LYT-700V, OIS)",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "4K60",
+    "bat": 7600,
+    "chg": "100W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "7.9 mm dày (Dark Knight) / 8.1 mm (Triumph Silver)",
+    "net": "5G",
+    "col": "Dark Knight, Triumph Silver",
+    "hl": [
+      "Pin silicon-carbon 7.600mAh, sạc 100W",
+      "Snapdragon 8 Gen 5 và màn hình 144Hz, giá khởi điểm 44.999 Rs"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/02/24/iqoo-15r-launched-india-price-specifications/"
+    ]
+  },
+  {
+    "id": "vivo-v70",
+    "b": "vivo",
+    "n": "vivo V70",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-02-19",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "256GB",
+    "scr": "6.59\" OLED, 1.5K, 5000 nits",
+    "cam": [
+      "50MP chính (Sony LYT-700V, OIS)",
+      "50MP tele ZEISS (zoom đến 10x)"
+    ],
+    "fc": "50MP",
+    "vid": "4K60",
+    "bat": 6500,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Passion Red, Lemon Yellow",
+    "hl": [
+      "Camera tele ZEISS 50MP, selfie 50MP lấy nét tự động",
+      "Pin 6.500mAh, chống nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/02/19/vivo-v70-v70-elite-india-launch-price-specifications/"
+    ]
+  },
+  {
     "id": "iqoo-15-ultra",
     "b": "vivo",
     "n": "iQOO 15 Ultra",
@@ -947,6 +1017,41 @@
     ],
     "src": [
       "https://m.gsmarena.com/redmi_turbo_5_gets_a_dimensity_8500ultra_7560mah_battery-news-71326.php"
+    ]
+  },
+  {
+    "id": "iqoo-z11-turbo",
+    "b": "vivo",
+    "n": "iQOO Z11 Turbo",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-01-15",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 8 Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.59\" AMOLED, 1260x2750, 144Hz, 5000 nits",
+    "cam": [
+      "200MP chính (OIS)",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "4K",
+    "bat": 7600,
+    "chg": "100W có dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC, hồng ngoại",
+    "col": "Xanh, Hồng, Trắng, Đen",
+    "hl": [
+      "Camera chính 200MP, zoom quang 4x không suy hao",
+      "Pin 7.600mAh, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/01/15/iqoo-z11-turbo-launched-specs-pice/"
     ]
   },
   {
