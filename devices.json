@@ -279,6 +279,77 @@
     ]
   },
   {
+    "id": "poco-f9-ultra",
+    "b": "Xiaomi",
+    "n": "POCO F9 Ultra",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-01",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.9\" HyperRGB AMOLED, 2608x1200, 185Hz",
+    "cam": [
+      "200MP chính",
+      "50MP góc siêu rộng",
+      "tele periscope 5x"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 8050,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Đỏ anh đào đậm, Đen",
+    "hl": [
+      "Màn hình 6,9 inch 185Hz, camera chính 200MP",
+      "Pin 8.050mAh, sạc 100W có dây và 50W không dây"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Poco-launches-the-F9-Ultra-and-F9-Pro-with-185Hz-displays-and-200MP-cameras.1384652.0.html"
+    ]
+  },
+  {
+    "id": "poco-f9-pro",
+    "b": "Xiaomi",
+    "n": "POCO F9 Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-01",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" HyperRGB AMOLED, 185Hz",
+    "cam": [
+      "200MP chính",
+      "50MP tele 2.5x"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 6330,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Trắng, Xanh Aurora, Đen",
+    "hl": [
+      "Màn hình 6,59 inch 185Hz, camera chính 200MP",
+      "Pin 6.330mAh, sạc 100W có dây và 50W không dây"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Poco-launches-the-F9-Ultra-and-F9-Pro-with-185Hz-displays-and-200MP-cameras.1384652.0.html"
+    ]
+  },
+  {
     "id": "redmi-note-17-pro-max",
     "b": "Xiaomi",
     "n": "Redmi Note 17 Pro Max",
@@ -421,6 +492,42 @@
     ]
   },
   {
+    "id": "xiaomi-17t",
+    "b": "Xiaomi",
+    "n": "Xiaomi 17T",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-05-28",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HyperOS 3",
+    "chip": "MediaTek Dimensity 8500-Ultra",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 1.5K, 120Hz, 3500 nits",
+    "cam": [
+      "50MP chính",
+      "50MP tele 5x",
+      "12MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "67W có dây, 22.5W sạc ngược",
+    "ip": "IP68",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 6E, Bluetooth 6.0, NFC",
+    "col": "Tím, Trắng, Xanh, Đen",
+    "hl": [
+      "Camera Leica 50MP với tele periscope 5x",
+      "Pin 6.500mAh, sạc 67W, kháng nước IP68"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/05/28/xiaomi-17t-and-17t-pro-launched-globally-specs-price/"
+    ]
+  },
+  {
     "id": "xiaomi-17t-pro",
     "b": "Xiaomi",
     "n": "Xiaomi 17T Pro",
@@ -556,6 +663,41 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Xiaomi-Redmi-Turbo-5-Max-Reviews-and-Specs.1390241.0.html"
+    ]
+  },
+  {
+    "id": "redmi-turbo-5",
+    "b": "Xiaomi",
+    "n": "Redmi Turbo 5",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01-29",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "MediaTek Dimensity 8500-Ultra",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" OLED, 1.5K, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7560,
+    "chg": "100W có dây, 27W sạc ngược",
+    "ip": "IP69K",
+    "wt": 204,
+    "dim": "157.53 x 75.19 x 8.18 mm",
+    "net": "5G, Wi-Fi 6",
+    "col": "Trắng, Xanh lá nhạt, Đen",
+    "hl": [
+      "Chip Dimensity 8500-Ultra, màn hình 1.5K 120Hz",
+      "Pin 7.560mAh, sạc nhanh 100W"
+    ],
+    "src": [
+      "https://m.gsmarena.com/redmi_turbo_5_gets_a_dimensity_8500ultra_7560mah_battery-news-71326.php"
     ]
   },
   {
