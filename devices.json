@@ -957,6 +957,42 @@
     ]
   },
   {
+    "id": "honor-robot-phone",
+    "b": "Honor",
+    "n": "Honor Robot Phone",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-08-12",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8 Elite Gen 5, chip ảnh H1",
+    "ram": "12GB / 16GB",
+    "rom": "512GB / 1TB",
+    "scr": "6.31\" OLED, 2640x1216, 120Hz, 6800 nit",
+    "cam": [
+      "200MP chính 1/1.28 inch, OIS, trên gimbal 3 trục thu gập",
+      "50MP góc siêu rộng",
+      "200MP tele periscope 2.7x, OIS"
+    ],
+    "fc": "",
+    "vid": "4K120, ARRI LogC3",
+    "bat": 7060,
+    "chg": "120W có dây, 50W không dây",
+    "ip": "",
+    "wt": 248,
+    "dim": "9.59 mm dày",
+    "net": "",
+    "col": "Xám đậm, Bạc",
+    "hl": [
+      "Camera 200MP đặt trên cánh tay gimbal robot thu gập, chống rung và bám theo chủ thể",
+      "Snapdragon 8 Elite Gen 5, pin 7.060mAh, sạc nhanh 120W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/The-Robot-Phone-is-the-most-expensive-camera-flagship-to-date.1367441.0.html"
+    ]
+  },
+  {
     "id": "redmi-k100-pro-max",
     "b": "Xiaomi",
     "n": "Redmi K100 Pro Max",
@@ -2254,6 +2290,41 @@
     ],
     "src": [
       "https://www.honor.com/global/news/honor-magic-v6-launch/"
+    ]
+  },
+  {
+    "id": "honor-magicpad4",
+    "b": "Honor",
+    "n": "Honor MagicPad4",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-03-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, MagicOS 10",
+    "chip": "Snapdragon 8 Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "12.3\" OLED, 3K, 165Hz, 2400 nit",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "9MP",
+    "vid": "",
+    "bat": 10100,
+    "chg": "66W có dây",
+    "ip": "IP40",
+    "wt": 450,
+    "dim": "273.4 x 178.8 x 4.8 mm",
+    "net": "Wi-Fi 7, Bluetooth 6.0",
+    "col": "Xám, Trắng",
+    "hl": [
+      "Mỏng chỉ 4.8mm, nặng 450g, khung kim loại nguyên khối",
+      "Màn OLED 12.3 inch 3K 165Hz, 8 loa, chế độ máy tính để bàn"
+    ],
+    "src": [
+      "https://www.honor.com/global/tablets/honor-magicpad-4/",
+      "https://www.notebookcheck.net/A-mega-tablet-with-a-12.3-inch-OLED-screen-and-a-no-brainer-price-Honor-MagicPad-4-review.1303952.0.html"
     ]
   },
   {
