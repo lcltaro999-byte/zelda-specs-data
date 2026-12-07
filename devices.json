@@ -211,6 +211,40 @@
     ]
   },
   {
+    "id": "vivo-v80",
+    "b": "vivo",
+    "n": "vivo V80",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-10-06",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17, OriginOS 7",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "8GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.59\" AMOLED, 144Hz, 5000 nits",
+    "cam": [
+      "50MP tele (tuning ZEISS)"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 7200,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 203,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 7.200mAh sạc nhanh 90W",
+      "Màn hình AMOLED 144Hz, camera tele 50MP chuẩn ZEISS"
+    ],
+    "src": [
+      "https://www.91mobiles.com/hub/vivo-v80-launched-india-price-specifications/"
+    ]
+  },
+  {
     "id": "poco-c95-pro",
     "b": "Xiaomi",
     "n": "POCO C95 Pro",
@@ -276,6 +310,42 @@
     ],
     "src": [
       "https://notebookcheck.net/Xiaomi-launches-affordable-phone-with-10-000mAh-battery-and-165Hz-AMOLED-display.1435173.0.html"
+    ]
+  },
+  {
+    "id": "iqoo-16",
+    "b": "vivo",
+    "n": "iQOO 16",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-30",
+    "vn": "",
+    "cn": true,
+    "os": "Android 17, OriginOS 7",
+    "chip": "Snapdragon 8 Elite Extreme Gen 6",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.85\" AMOLED, 1440x3168, 165Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele 3x"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 8400,
+    "chg": "100W có dây, 40W không dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Chasing Light, Legend, Track",
+    "hl": [
+      "Chip Snapdragon 8 Elite Extreme Gen 6 tiến trình 2nm kèm chip chơi game Q4",
+      "Pin 8.400mAh, buồng tản nhiệt 8.500 mm²"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/iQOO-launches-phone-with-new-flagship-Snapdragon-chipset-and-up-to-1TB-storage.1411117.0.html"
     ]
   },
   {
@@ -1157,6 +1227,42 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/02/19/vivo-v70-v70-elite-india-launch-price-specifications/"
+    ]
+  },
+  {
+    "id": "vivo-v70-elite",
+    "b": "vivo",
+    "n": "vivo V70 Elite",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-02-19",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 8s Gen 3",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 1260x2750, 120Hz, HDR10+",
+    "cam": [
+      "50MP chính",
+      "50MP tele 3x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 194,
+    "dim": "157.5 x 74.3 x 7.6 mm",
+    "net": "5G, Wi-Fi 6, NFC, Bluetooth 5.4",
+    "col": "",
+    "hl": [
+      "Chip Snapdragon 8s Gen 3 mạnh nhất dòng V70",
+      "Pin silicon-carbon 6.500mAh, sạc 90W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Vivo-V70-Elite.1242144.0.html"
     ]
   },
   {
