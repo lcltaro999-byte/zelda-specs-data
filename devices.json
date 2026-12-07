@@ -1237,6 +1237,42 @@
     ]
   },
   {
+    "id": "oppo-find-x9s",
+    "b": "OPPO",
+    "n": "OPPO Find X9s",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-04-21",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 9500s",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 1256x2760, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele",
+      "50MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7025,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 202,
+    "dim": "156.98 x 73.93 x 7.99 mm",
+    "net": "5G",
+    "col": "Xám Midnight, Tím Lavender Sky, Cam Sunset",
+    "hl": [
+      "Bộ ba camera 50MP, có OIS cho camera chính và tele",
+      "Pin 7025mAh trong thân máy mỏng 7.99mm"
+    ],
+    "src": [
+      "https://www.gsmarena.com/oppo_find_x9s_and_find_x9s_pro_are_official_for_different_markets-news-72483.php"
+    ]
+  },
+  {
     "id": "vivo-t5-pro",
     "b": "vivo",
     "n": "vivo T5 Pro",
@@ -1975,6 +2011,42 @@
     "src": [
       "https://www.notebookcheck.net/Oppo-reveals-compact-Reno-15-Pro-Mini-with-200MP-camera-and-6-200mAh-battery.1199958.0.html",
       "https://www.notebookcheck.net/Oppo-Reno15-Pro-Mini.1240973.0.html"
+    ]
+  },
+  {
+    "id": "oppo-reno15",
+    "b": "OPPO",
+    "n": "OPPO Reno15",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-01-08",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 1256x2760, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele 3.5x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "4K60",
+    "bat": 6500,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 197,
+    "dim": "158 x 74.83 x 7.77 mm",
+    "net": "5G, Wi-Fi 6, NFC, eSIM",
+    "col": "Xanh Aurora, Xanh Twilight, Trắng Aurora",
+    "hl": [
+      "Camera tele 50MP zoom quang 3.5x có OIS",
+      "Pin 6500mAh, sạc nhanh 80W"
+    ],
+    "src": [
+      "https://www.oppo.com/en/smartphones/series-reno/reno15/specs/"
     ]
   },
   {
