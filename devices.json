@@ -1,40 +1,5 @@
 [
   {
-    "id": "motorola-signature-27",
-    "b": "Motorola",
-    "n": "Motorola Signature 27",
-    "t": "p",
-    "seg": "f",
-    "a": "2026-11",
-    "vn": "",
-    "cn": false,
-    "os": "Android 17",
-    "chip": "Snapdragon 8 Elite Extreme Gen 6",
-    "ram": "12GB / 16GB",
-    "rom": "256GB / 512GB",
-    "scr": "6.8\" Extreme AMOLED (tandem OLED), 1.5K, 120Hz",
-    "cam": [
-      "50MP chính Sony LYTIA 910",
-      "200MP tele periscope"
-    ],
-    "fc": "",
-    "vid": "",
-    "bat": 0,
-    "chg": "",
-    "ip": "IP68, IP69",
-    "wt": 227,
-    "dim": "162.01 x 77.04 x 7.99 mm",
-    "net": "5G, eSIM",
-    "col": "",
-    "hl": [
-      "Cảm biến sự kiện EVS đầu tiên cùng Action Shot",
-      "Loa Bang & Olufsen, 7 năm cập nhật hệ điều hành"
-    ],
-    "src": [
-      "https://www.phonearena.com/news/motorola-signature-27-official_id184398"
-    ]
-  },
-  {
     "id": "huawei-mate-90-air",
     "b": "Huawei",
     "n": "Huawei Mate 90 Air",
@@ -317,37 +282,38 @@
     ]
   },
   {
-    "id": "redmi-k100",
-    "b": "Xiaomi",
-    "n": "Redmi K100",
+    "id": "motorola-signature-27",
+    "b": "Motorola",
+    "n": "Motorola Signature 27",
     "t": "p",
-    "seg": "u",
-    "a": "2026-10",
+    "seg": "f",
+    "a": "2026-11",
     "vn": "",
-    "cn": true,
-    "os": "",
-    "chip": "Snapdragon 8 Elite",
+    "cn": false,
+    "os": "Android 17",
+    "chip": "Snapdragon 8 Elite Extreme Gen 6",
     "ram": "12GB / 16GB",
     "rom": "256GB / 512GB",
-    "scr": "6.83\" AMOLED, 2772x1280, 165Hz",
+    "scr": "6.8\" Extreme AMOLED (tandem OLED), 1.5K, 120Hz",
     "cam": [
-      "50MP chính"
+      "50MP chính Sony LYTIA 910",
+      "200MP tele periscope"
     ],
     "fc": "",
     "vid": "",
-    "bat": 10000,
-    "chg": "100W có dây, 27W sạc ngược",
-    "ip": "",
-    "wt": 0,
-    "dim": "",
-    "net": "5G",
+    "bat": 0,
+    "chg": "",
+    "ip": "IP68, IP69",
+    "wt": 227,
+    "dim": "162.01 x 77.04 x 7.99 mm",
+    "net": "5G, eSIM",
     "col": "",
     "hl": [
-      "Pin 10.000mAh sạc nhanh 100W, màn hình 165Hz độ sáng 3.500 nit",
-      "Chip Snapdragon 8 Elite kèm chip game Redmi D2, loa Bose"
+      "Cảm biến sự kiện EVS đầu tiên cùng Action Shot",
+      "Loa Bang & Olufsen, 7 năm cập nhật hệ điều hành"
     ],
     "src": [
-      "https://notebookcheck.net/Xiaomi-launches-affordable-phone-with-10-000mAh-battery-and-165Hz-AMOLED-display.1435173.0.html"
+      "https://www.phonearena.com/news/motorola-signature-27-official_id184398"
     ]
   },
   {
@@ -419,39 +385,37 @@
     ]
   },
   {
-    "id": "redmi-note-17-pro-max",
+    "id": "redmi-k100",
     "b": "Xiaomi",
-    "n": "Redmi Note 17 Pro Max",
+    "n": "Redmi K100",
     "t": "p",
-    "seg": "m",
-    "a": "2026-09",
+    "seg": "u",
+    "a": "2026-10",
     "vn": "",
-    "cn": false,
-    "os": "Android, HyperOS 3",
-    "chip": "Snapdragon 6 Gen 5",
-    "ram": "8GB / 12GB",
-    "rom": "128GB / 256GB / 512GB",
-    "scr": "6.83\" AMOLED, 2772x1280, 120Hz",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.83\" AMOLED, 2772x1280, 165Hz",
     "cam": [
-      "50MP chính OIS",
-      "8MP góc siêu rộng"
+      "50MP chính"
     ],
-    "fc": "32MP",
+    "fc": "",
     "vid": "",
     "bat": 10000,
     "chg": "100W có dây, 27W sạc ngược",
-    "ip": "IP68/IP69",
-    "wt": 229,
-    "dim": "163.44 x 78.27 x 8.6 mm",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
     "net": "5G",
     "col": "",
     "hl": [
-      "Phiên bản Pro Max đầu tiên của dòng Note, pin silicon-carbon ~10.000mAh",
-      "Kháng nước IP68/IP69 và sạc nhanh 100W"
+      "Pin 10.000mAh sạc nhanh 100W, màn hình 165Hz độ sáng 3.500 nit",
+      "Chip Snapdragon 8 Elite kèm chip game Redmi D2, loa Bose"
     ],
     "src": [
-      "https://www.mi.com/global/product/redmi-note-17-pro-max-5g/specs/",
-      "https://www.mi.com/au/launch/redmi-note-17-series/"
+      "https://notebookcheck.net/Xiaomi-launches-affordable-phone-with-10-000mAh-battery-and-165Hz-AMOLED-display.1435173.0.html"
     ]
   },
   {
@@ -815,6 +779,42 @@
     ]
   },
   {
+    "id": "redmi-note-17-pro-max",
+    "b": "Xiaomi",
+    "n": "Redmi Note 17 Pro Max",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-09",
+    "vn": "",
+    "cn": false,
+    "os": "Android, HyperOS 3",
+    "chip": "Snapdragon 6 Gen 5",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.83\" AMOLED, 2772x1280, 120Hz",
+    "cam": [
+      "50MP chính OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 10000,
+    "chg": "100W có dây, 27W sạc ngược",
+    "ip": "IP68/IP69",
+    "wt": 229,
+    "dim": "163.44 x 78.27 x 8.6 mm",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Phiên bản Pro Max đầu tiên của dòng Note, pin silicon-carbon ~10.000mAh",
+      "Kháng nước IP68/IP69 và sạc nhanh 100W"
+    ],
+    "src": [
+      "https://www.mi.com/global/product/redmi-note-17-pro-max-5g/specs/",
+      "https://www.mi.com/au/launch/redmi-note-17-series/"
+    ]
+  },
+  {
     "id": "iqoo-z11s",
     "b": "vivo",
     "n": "iQOO Z11S",
@@ -920,38 +920,6 @@
     ]
   },
   {
-    "id": "oppo-k15",
-    "b": "OPPO",
-    "n": "OPPO K15",
-    "t": "p",
-    "seg": "m",
-    "a": "2026-07",
-    "vn": "",
-    "cn": true,
-    "os": "Android 16, ColorOS 16",
-    "chip": "MediaTek Dimensity 7360 Super",
-    "ram": "12GB",
-    "rom": "256GB",
-    "scr": "6.59\" AMOLED",
-    "cam": [],
-    "fc": "",
-    "vid": "",
-    "bat": 8000,
-    "chg": "",
-    "ip": "",
-    "wt": 0,
-    "dim": "",
-    "net": "5G",
-    "col": "",
-    "hl": [
-      "Pin 8.000mAh trong tầm giá phổ thông",
-      "Chip Dimensity 7360 Super, ColorOS 16"
-    ],
-    "src": [
-      "https://www.gsmarena.com/oppo_k15_5g-14810.php"
-    ]
-  },
-  {
     "id": "redmi-note-17-pro",
     "b": "Xiaomi",
     "n": "Redmi Note 17 Pro",
@@ -984,6 +952,38 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Affordable-Redmi-Note-17-Pro-launches-with-bright-AMOLED-large-battery-and-new-SoC.1342460.0.html"
+    ]
+  },
+  {
+    "id": "oppo-k15",
+    "b": "OPPO",
+    "n": "OPPO K15",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-07",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 7360 Super",
+    "ram": "12GB",
+    "rom": "256GB",
+    "scr": "6.59\" AMOLED",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 8000,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 8.000mAh trong tầm giá phổ thông",
+      "Chip Dimensity 7360 Super, ColorOS 16"
+    ],
+    "src": [
+      "https://www.gsmarena.com/oppo_k15_5g-14810.php"
     ]
   },
   {
@@ -1092,42 +1092,6 @@
     "src": [
       "https://www.notebookcheck.net/Oppo-Reno16-F-5G-Reviews-and-Specs.1390228.0.html",
       "https://www.gizbot.com/mobile/news/oppo-reno-16-reno-16-pro-and-reno-16f-launched-globally-check-price-specifications-availability-126693.html"
-    ]
-  },
-  {
-    "id": "xiaomi-17t-pro",
-    "b": "Xiaomi",
-    "n": "Xiaomi 17T Pro",
-    "t": "p",
-    "seg": "f",
-    "a": "2026-05",
-    "vn": "",
-    "cn": false,
-    "os": "Android 16, HyperOS 3",
-    "chip": "MediaTek Dimensity 9500",
-    "ram": "12GB",
-    "rom": "512GB / 1TB",
-    "scr": "6.83\" AMOLED, 1280x2772, 144Hz",
-    "cam": [
-      "50MP chính, OIS",
-      "12MP góc siêu rộng",
-      "50MP tele 5x, OIS"
-    ],
-    "fc": "32MP",
-    "vid": "",
-    "bat": 7000,
-    "chg": "100W có dây, 50W không dây",
-    "ip": "IP68",
-    "wt": 219,
-    "dim": "162.2 x 77.5 x 8.25 mm",
-    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, eSIM",
-    "col": "",
-    "hl": [
-      "Chip Dimensity 9500, màn hình 144Hz và camera tele 5x Leica",
-      "Pin silicon-carbon 7.000mAh, sạc 100W có dây và 50W không dây"
-    ],
-    "src": [
-      "https://www.notebookcheck.net/Xiaomi-17T-Pro.1310951.0.html"
     ]
   },
   {
@@ -1337,6 +1301,146 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Oppo-Reno16-Pro-launches-with-one-200-MP-and-three-50-MP-cameras.1305844.0.html"
+    ]
+  },
+  {
+    "id": "honor-600-vitality",
+    "b": "Honor",
+    "n": "Honor 600 Vitality",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-05-25",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, MagicOS 10",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.57\" OLED, 2728x1264, 120Hz, 8000 nit",
+    "cam": [
+      "50MP chính OIS",
+      "12MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "80W có dây, 27W sạc ngược",
+    "ip": "IP68 / IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4, NFC, hồng ngoại",
+    "col": "Cam, Trắng, Đen",
+    "hl": [
+      "Pin 7.000mAh sạc nhanh 80W",
+      "Màn OLED 1.5K 120Hz sáng tới 8000 nit"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/05/25/honor-600-vitality-600-super-600-pro-launched-china/"
+    ]
+  },
+  {
+    "id": "honor-600-super",
+    "b": "Honor",
+    "n": "Honor 600 Super",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-05-25",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, MagicOS 10",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.57\" OLED, 2728x1264, 120Hz, 8000 nit",
+    "cam": [
+      "200MP chính OIS",
+      "12MP góc siêu rộng macro"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 8600,
+    "chg": "80W có dây, 27W sạc ngược",
+    "ip": "IP68 / IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4, NFC, hồng ngoại",
+    "col": "Lucky Star, Xanh Feather, Xanh táo, Đen",
+    "hl": [
+      "Camera chính 200MP có OIS",
+      "Pin 8.600mAh, sạc nhanh 80W"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/05/25/honor-600-vitality-600-super-600-pro-launched-china/"
+    ]
+  },
+  {
+    "id": "honor-play-80-plus",
+    "b": "Honor",
+    "n": "Honor Play 80 Plus",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-05-05",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, MagicOS 10",
+    "chip": "Snapdragon 4 Gen 4",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.61\" TFT LCD, 720x1604, 120Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 7500,
+    "chg": "45W có dây",
+    "ip": "",
+    "wt": 205,
+    "dim": "163.9 x 75.9 x 8.29 mm",
+    "net": "5G, Wi-Fi băng tần kép, Bluetooth 5.0",
+    "col": "Xanh ngọc, Đen, Vàng",
+    "hl": [
+      "Máy đầu tiên dùng Snapdragon 4 Gen 4",
+      "Pin 7.500mAh sạc nhanh 45W, giá từ 1.699 tệ"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/05/05/honor-play-80-plus-launched-price-specifications/"
+    ]
+  },
+  {
+    "id": "xiaomi-17t-pro",
+    "b": "Xiaomi",
+    "n": "Xiaomi 17T Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-05",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HyperOS 3",
+    "chip": "MediaTek Dimensity 9500",
+    "ram": "12GB",
+    "rom": "512GB / 1TB",
+    "scr": "6.83\" AMOLED, 1280x2772, 144Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "12MP góc siêu rộng",
+      "50MP tele 5x, OIS"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "IP68",
+    "wt": 219,
+    "dim": "162.2 x 77.5 x 8.25 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, eSIM",
+    "col": "",
+    "hl": [
+      "Chip Dimensity 9500, màn hình 144Hz và camera tele 5x Leica",
+      "Pin silicon-carbon 7.000mAh, sạc 100W có dây và 50W không dây"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-17T-Pro.1310951.0.html"
     ]
   },
   {
@@ -1728,41 +1832,6 @@
     ]
   },
   {
-    "id": "poco-x8-pro",
-    "b": "Xiaomi",
-    "n": "POCO X8 Pro",
-    "t": "p",
-    "seg": "m",
-    "a": "2026-03",
-    "vn": "",
-    "cn": false,
-    "os": "HyperOS 3",
-    "chip": "MediaTek Dimensity 8500 Ultra",
-    "ram": "8GB / 12GB",
-    "rom": "256GB / 512GB",
-    "scr": "6.59\" AMOLED, 1.5K, 120Hz",
-    "cam": [
-      "50MP chính, OIS",
-      "Camera góc siêu rộng"
-    ],
-    "fc": "",
-    "vid": "4K",
-    "bat": 6500,
-    "chg": "100W có dây",
-    "ip": "",
-    "wt": 0,
-    "dim": "",
-    "net": "5G, Wi-Fi 6, Bluetooth 6.0, NFC",
-    "col": "Vàng",
-    "hl": [
-      "Chip Dimensity 8500 Ultra 4nm, RAM LPDDR5x, bộ nhớ UFS 4.1",
-      "Pin silicon-carbon 6.500mAh, sạc nhanh 100W"
-    ],
-    "src": [
-      "https://www.notebookcheck.net/Poco-X8-Pro-The-new-Yellow-Edition-combines-racing-design-with-high-end-technology.1310336.0.html"
-    ]
-  },
-  {
     "id": "vivo-x300-ultra",
     "b": "vivo",
     "n": "vivo X300 Ultra",
@@ -1978,6 +2047,41 @@
     ]
   },
   {
+    "id": "poco-x8-pro",
+    "b": "Xiaomi",
+    "n": "POCO X8 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-03",
+    "vn": "",
+    "cn": false,
+    "os": "HyperOS 3",
+    "chip": "MediaTek Dimensity 8500 Ultra",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 1.5K, 120Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "Camera góc siêu rộng"
+    ],
+    "fc": "",
+    "vid": "4K",
+    "bat": 6500,
+    "chg": "100W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 6, Bluetooth 6.0, NFC",
+    "col": "Vàng",
+    "hl": [
+      "Chip Dimensity 8500 Ultra 4nm, RAM LPDDR5x, bộ nhớ UFS 4.1",
+      "Pin silicon-carbon 6.500mAh, sạc nhanh 100W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Poco-X8-Pro-The-new-Yellow-Edition-combines-racing-design-with-high-end-technology.1310336.0.html"
+    ]
+  },
+  {
     "id": "iqoo-15r",
     "b": "vivo",
     "n": "iQOO 15R",
@@ -2117,108 +2221,6 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/02/04/iqoo-15-ultra-gaming-phone-launched-specs-price/"
-    ]
-  },
-  {
-    "id": "honor-magic8-lite",
-    "b": "Honor",
-    "n": "Honor Magic8 Lite",
-    "t": "p",
-    "seg": "m",
-    "a": "2026-01",
-    "vn": "",
-    "cn": false,
-    "os": "",
-    "chip": "Snapdragon 6 Gen 4",
-    "ram": "8GB",
-    "rom": "512GB",
-    "scr": "6.79\" OLED, 1.5K, 120Hz, PWM 3840Hz, 6000 nits",
-    "cam": [
-      "108MP chính, OIS"
-    ],
-    "fc": "",
-    "vid": "",
-    "bat": 7500,
-    "chg": "66W có dây",
-    "ip": "",
-    "wt": 0,
-    "dim": "",
-    "net": "",
-    "col": "",
-    "hl": [
-      "Pin 7.500mAh dung lượng lớn, sạc 66W",
-      "Camera chính 108MP có OIS, màn OLED 120Hz"
-    ],
-    "src": [
-      "https://en.wikipedia.org/wiki/Honor_Magic8_Lite"
-    ]
-  },
-  {
-    "id": "oppo-a6-pro",
-    "b": "OPPO",
-    "n": "OPPO A6 Pro",
-    "t": "p",
-    "seg": "e",
-    "a": "2026-01",
-    "vn": "",
-    "cn": false,
-    "os": "",
-    "chip": "",
-    "ram": "",
-    "rom": "",
-    "scr": "6.75\" LCD",
-    "cam": [],
-    "fc": "",
-    "vid": "",
-    "bat": 7000,
-    "chg": "80W có dây",
-    "ip": "",
-    "wt": 0,
-    "dim": "",
-    "net": "5G",
-    "col": "",
-    "hl": [
-      "Pin 7.000mAh lớn",
-      "Sạc nhanh SuperVOOC 80W"
-    ],
-    "src": [
-      "https://m.gsmarena.com/newscomm-70952.php"
-    ]
-  },
-  {
-    "id": "oppo-reno15-f",
-    "b": "OPPO",
-    "n": "OPPO Reno15 F",
-    "t": "p",
-    "seg": "m",
-    "a": "2026-01",
-    "vn": "",
-    "cn": false,
-    "os": "Android 16, ColorOS 16",
-    "chip": "Snapdragon 6 Gen 1",
-    "ram": "",
-    "rom": "",
-    "scr": "6.57\" AMOLED",
-    "cam": [
-      "50MP chính",
-      "8MP góc siêu rộng",
-      "2MP macro"
-    ],
-    "fc": "",
-    "vid": "",
-    "bat": 0,
-    "chg": "",
-    "ip": "",
-    "wt": 0,
-    "dim": "",
-    "net": "5G",
-    "col": "",
-    "hl": [
-      "Bản Reno15 phổ thông ra mắt toàn cầu",
-      "Màn hình AMOLED 6,57 inch, chip Snapdragon 6 Gen 1"
-    ],
-    "src": [
-      "https://gagadget.com/en/690250-the-oppo-reno-15-series-goes-global-offering-four-models-with-amoled-displays-decent-cameras-and-high-protection-level/"
     ]
   },
   {
@@ -2607,6 +2609,143 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Poco-M8-Pro-5G-Xiaomi-s-new-midrange-smartphone-debuts-with-6-500-mAh-battery-and-120-Hz-AMOLED-display.1199031.0.html"
+    ]
+  },
+  {
+    "id": "honor-power-2",
+    "b": "Honor",
+    "n": "Honor Power 2",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-01-05",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, MagicOS 10",
+    "chip": "MediaTek Dimensity 8500 Elite",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.79\" OLED, 2600x1200, 8000 nit",
+    "cam": [
+      "50MP chính OIS",
+      "5MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 10080,
+    "chg": "80W có dây, 27W sạc ngược",
+    "ip": "IP68 / IP69K",
+    "wt": 216,
+    "dim": "",
+    "net": "5G, Wi-Fi 6, Bluetooth 6.0, hồng ngoại",
+    "col": "Đen, Trắng, Cam",
+    "hl": [
+      "Pin silicon-carbon 10.080mAh siêu lớn, dày chỉ 7,98mm",
+      "Màn OLED 8000 nit, chống nước bụi IP68/IP69K"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/01/05/honor-power-2-10080mah-battery-launch-specs-price/"
+    ]
+  },
+  {
+    "id": "honor-magic8-lite",
+    "b": "Honor",
+    "n": "Honor Magic8 Lite",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 6 Gen 4",
+    "ram": "8GB",
+    "rom": "512GB",
+    "scr": "6.79\" OLED, 1.5K, 120Hz, PWM 3840Hz, 6000 nits",
+    "cam": [
+      "108MP chính, OIS"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7500,
+    "chg": "66W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Pin 7.500mAh dung lượng lớn, sạc 66W",
+      "Camera chính 108MP có OIS, màn OLED 120Hz"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Honor_Magic8_Lite"
+    ]
+  },
+  {
+    "id": "oppo-a6-pro",
+    "b": "OPPO",
+    "n": "OPPO A6 Pro",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-01",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "",
+    "ram": "",
+    "rom": "",
+    "scr": "6.75\" LCD",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 7.000mAh lớn",
+      "Sạc nhanh SuperVOOC 80W"
+    ],
+    "src": [
+      "https://m.gsmarena.com/newscomm-70952.php"
+    ]
+  },
+  {
+    "id": "oppo-reno15-f",
+    "b": "OPPO",
+    "n": "OPPO Reno15 F",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "Snapdragon 6 Gen 1",
+    "ram": "",
+    "rom": "",
+    "scr": "6.57\" AMOLED",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 0,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Bản Reno15 phổ thông ra mắt toàn cầu",
+      "Màn hình AMOLED 6,57 inch, chip Snapdragon 6 Gen 1"
+    ],
+    "src": [
+      "https://gagadget.com/en/690250-the-oppo-reno-15-series-goes-global-offering-four-models-with-amoled-displays-decent-cameras-and-high-protection-level/"
     ]
   }
 ]
