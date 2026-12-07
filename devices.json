@@ -455,6 +455,116 @@
     ]
   },
   {
+    "id": "vivo-x500-pro-max",
+    "b": "vivo",
+    "n": "vivo X500 Pro Max",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-21",
+    "vn": "",
+    "cn": true,
+    "os": "Android 17, OriginOS 7",
+    "chip": "MediaTek Dimensity 9600 Pro",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.85\" AMOLED, 3168x1440, 144Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "200MP tele periscope"
+    ],
+    "fc": "50MP",
+    "vid": "4K240 chậm",
+    "bat": 8000,
+    "chg": "90W có dây, 40W không dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, NFC",
+    "col": "Xám, Đen, Cam, Trắng",
+    "hl": [
+      "Camera tele periscope 200MP Zeiss APO với cảm biến 1/1.4 inch",
+      "Pin 8000mAh, sạc nhanh 90W và sạc không dây 40W"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/09/21/vivo-x500-pro-and-x500-pro-max-debut-as-worlds-first-phones-with-2nm-dimensity-9600-pro/",
+      "https://www.notebookcheck.net/Vivo-X500-Pro-series-launches-with-new-flagship-SoC-tweaked-Zeiss-camera-setup-and-up-to-8-000mAh-battery.1404721.0.html"
+    ]
+  },
+  {
+    "id": "vivo-x500-pro",
+    "b": "vivo",
+    "n": "vivo X500 Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-21",
+    "vn": "",
+    "cn": true,
+    "os": "Android 17, OriginOS 7",
+    "chip": "MediaTek Dimensity 9600 Pro",
+    "ram": "12GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.36\" LTPO AMOLED, 2660x1216, 144Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "64MP tele 85mm"
+    ],
+    "fc": "50MP",
+    "vid": "4K240 chậm",
+    "bat": 6510,
+    "chg": "90W có dây, 40W không dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, NFC",
+    "col": "Đen, Cam, Trắng, Xám",
+    "hl": [
+      "Chip Dimensity 9600 Pro tiến trình 2nm, một trong những máy đầu tiên dùng chip này",
+      "Thiết kế nhỏ gọn 6.36 inch, màn hình 144Hz độ sáng đỉnh 2000 nit"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/09/21/vivo-x500-pro-and-x500-pro-max-debut-as-worlds-first-phones-with-2nm-dimensity-9600-pro/",
+      "https://www.notebookcheck.net/Vivo-X500-Pro-series-launches-with-new-flagship-SoC-tweaked-Zeiss-camera-setup-and-up-to-8-000mAh-battery.1404721.0.html"
+    ]
+  },
+  {
+    "id": "vivo-x500",
+    "b": "vivo",
+    "n": "vivo X500",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-21",
+    "vn": "",
+    "cn": true,
+    "os": "Android 17, OriginOS 7",
+    "chip": "MediaTek Dimensity 9600M",
+    "ram": "12GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.59\" AMOLED, 144Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "64MP tele"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7500,
+    "chg": "90W có dây, 40W không dây",
+    "ip": "IP68, IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, NFC",
+    "col": "Trắng, Xám, Đen",
+    "hl": [
+      "Pin 7500mAh cùng sạc nhanh 90W và sạc không dây 40W",
+      "Kháng nước, bụi IP68/IP69 trong thân máy nhỏ gọn 6.59 inch"
+    ],
+    "src": [
+      "https://www.gsmarena.com/vivo_x500_x500_pro_and_x500_pro_max_announced-news-74698.php"
+    ]
+  },
+  {
     "id": "vivo-t5",
     "b": "vivo",
     "n": "vivo T5",
