@@ -22,7 +22,8 @@
   {
     "brand": "Huawei",
     "year": 2026,
-    "status": "todo"
+    "status": "partial",
+    "left": 9
   },
   {
     "brand": "Samsung",

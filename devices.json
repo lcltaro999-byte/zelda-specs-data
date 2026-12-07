@@ -1413,6 +1413,79 @@
     ]
   },
   {
+    "id": "huawei-nova-16-ultra",
+    "b": "Huawei",
+    "n": "Huawei nova 16 Ultra",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-06-01",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 6.1",
+    "chip": "Kirin 9010S",
+    "ram": "",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.84\" LTPO OLED, 1320x2856, 1-120Hz",
+    "cam": [
+      "200MP chính RYYB, OIS",
+      "50MP tele periscope RYYB 3.7x, OIS",
+      "50MP góc siêu rộng macro"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "100W có dây, 50W không dây, 7.5W ngược",
+    "ip": "IP68, IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, vệ tinh Tiantong/BeiDou",
+    "col": "Đen Sao, Xanh Trời, Trắng",
+    "hl": [
+      "Camera chính 200MP RYYB và tele periscope 50MP",
+      "Pin 7.000mAh, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/06/01/huawei-nova-16-ultra-nova-16-pro-launched-price-specifications/",
+      "https://www.gsmarena.com/huawei_nova_16_ultra_arrives_with_200mp_main_cam_and_7000_mah_battery_-news-73063.php"
+    ]
+  },
+  {
+    "id": "huawei-nova-16-pro",
+    "b": "Huawei",
+    "n": "Huawei nova 16 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-06-01",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 6.1",
+    "chip": "Kirin 9010S",
+    "ram": "12GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.84\" LTPO OLED, 1320x2856, 1-120Hz",
+    "cam": [
+      "200MP chính",
+      "50MP tele periscope",
+      "50MP góc siêu rộng macro"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7000,
+    "chg": "100W có dây",
+    "ip": "IP65",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, vệ tinh BeiDou",
+    "col": "Đen Sao, Xanh Trời, Trắng, Tím Sương",
+    "hl": [
+      "Camera chính 200MP kèm tele periscope 50MP",
+      "Pin 7.000mAh, sạc nhanh 100W"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/06/01/huawei-nova-16-ultra-nova-16-pro-launched-price-specifications/"
+    ]
+  },
+  {
     "id": "vivo-s60-vitality-edition",
     "b": "vivo",
     "n": "vivo S60 Vitality Edition",
@@ -2007,6 +2080,79 @@
     ],
     "src": [
       "https://www.gsmarena.com/xiaomi_redmi_k90_max_5g-14618.php"
+    ]
+  },
+  {
+    "id": "huawei-pura-90-pro-max",
+    "b": "Huawei",
+    "n": "Huawei Pura 90 Pro Max",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-04-20",
+    "vn": "",
+    "cn": false,
+    "os": "HarmonyOS 6.1",
+    "chip": "Kirin 9030S",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.9\" LTPO OLED, 1308x2880, 120Hz",
+    "cam": [
+      "50MP chính RYYB, khẩu độ biến thiên f/1.4-f/4.0, OIS",
+      "40MP RYYB góc siêu rộng",
+      "200MP RYYB tele periscope 4x"
+    ],
+    "fc": "13MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "100W có dây, 80W không dây",
+    "ip": "IP68, IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, vệ tinh BeiDou",
+    "col": "Cam Đại Dương, Xanh Ngọc, Tím Hoàng Hôn, Vàng Bình Minh, Đen Obsidian",
+    "hl": [
+      "Camera tele periscope 200MP RYYB đầu tiên trên thế giới, zoom quang 4x",
+      "Kirin 9030S, pin 6.000mAh sạc nhanh 100W"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/04/20/huawei-launches-pura-90-pro-series-with-200mp-zoom-and-kirin-9030s/",
+      "https://www.gizmochina.com/2026/07/14/huawei-pura-90s-pro-and-pro-max-launch-globally-pro-max-features-industry-first-200mp-ryyb-telephoto-lofic-tech/"
+    ]
+  },
+  {
+    "id": "huawei-pura-90-pro",
+    "b": "Huawei",
+    "n": "Huawei Pura 90 Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-04-20",
+    "vn": "",
+    "cn": false,
+    "os": "HarmonyOS 6.1",
+    "chip": "Kirin 9030S",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.6\" OLED, 120Hz",
+    "cam": [
+      "50MP chính RYYB, khẩu độ biến thiên f/1.4-f/4.0, OIS",
+      "12.5MP RYYB góc siêu rộng",
+      "50MP tele periscope 4x"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 0,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, vệ tinh BeiDou",
+    "col": "Hồng Ổi, Cam Soda, Trắng Dừa, Đen Dâu",
+    "hl": [
+      "Camera chính 50MP RYYB khẩu độ biến thiên, tele periscope 4x",
+      "Kính Kunlun chống trầy, chip Kirin 9030S"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/04/20/huawei-launches-pura-90-pro-series-with-200mp-zoom-and-kirin-9030s/"
     ]
   },
   {
