@@ -1482,6 +1482,40 @@
     ]
   },
   {
+    "id": "oppo-pad-5-pro",
+    "b": "OPPO",
+    "n": "OPPO Pad 5 Pro",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-04-21",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "8GB / 12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "13.2\" LCD, 3392x2400, 144Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "4K30",
+    "bat": 13380,
+    "chg": "67W có dây",
+    "ip": "",
+    "wt": 672,
+    "dim": "",
+    "net": "Wi-Fi 7",
+    "col": "Dawn Gold, Mocha Brown, Monet Purple",
+    "hl": [
+      "Màn hình 13.2 inch 144Hz, mỏng chỉ 5,94 mm",
+      "Pin 13.380mAh cùng chip Snapdragon 8 Elite Gen 5"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Oppo-launches-new-flagship-tablet-with-large-display-and-powerful-chipset.1279556.0.html"
+    ]
+  },
+  {
     "id": "vivo-t5-pro",
     "b": "vivo",
     "n": "vivo T5 Pro",
