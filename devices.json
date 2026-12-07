@@ -455,6 +455,114 @@
     ]
   },
   {
+    "id": "oppo-find-x10-pro-max",
+    "b": "OPPO",
+    "n": "OPPO Find X10 Pro Max",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-22",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17, ColorOS 17",
+    "chip": "MediaTek Dimensity 9600 Pro",
+    "ram": "12GB / 16GB",
+    "rom": "512GB",
+    "scr": "6.78\" AMOLED, 2772x1272, 1-120Hz",
+    "cam": [
+      "200MP chính",
+      "200MP góc siêu rộng",
+      "200MP tele 3x"
+    ],
+    "fc": "50MP",
+    "vid": "8K30, 4K120",
+    "bat": 8000,
+    "chg": "80W có dây, 50W không dây",
+    "ip": "",
+    "wt": 235,
+    "dim": "161.3 x 76.6 x 8.4 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.2, NFC, eSIM",
+    "col": "Titanium Grey, Luna White",
+    "hl": [
+      "Ba camera 200MP gồm chính, góc siêu rộng và tele 3x",
+      "Chip Dimensity 9600 Pro, pin 8.000mAh, sạc 80W có dây"
+    ],
+    "src": [
+      "https://www.oppo.com/en/smartphones/series-find-x/find-x10-pro-max/specs/"
+    ]
+  },
+  {
+    "id": "oppo-find-x10",
+    "b": "OPPO",
+    "n": "OPPO Find X10",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-22",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17, ColorOS 17",
+    "chip": "MediaTek Dimensity 9600M",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.59\" AMOLED, 1272x2768, 144Hz",
+    "cam": [
+      "200MP chính",
+      "50MP góc siêu rộng",
+      "200MP tele 2.8x"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "80W có dây, 50W không dây",
+    "ip": "IP66, IP68, IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Ice Blue, Clear Orange, Light Titanium",
+    "hl": [
+      "Camera chính 200MP và tele periscope 200MP",
+      "Màn hình 144Hz, pin 8.000mAh, chuẩn IP69"
+    ],
+    "src": [
+      "https://www.gsmarena.com/oppo_find_x10_and_find_x10_e_are_official_too_here_are_their_specs_and_pricing_details-news-74716.php"
+    ]
+  },
+  {
+    "id": "oppo-find-x10-e",
+    "b": "OPPO",
+    "n": "OPPO Find X10 E",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-09-22",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17, ColorOS 17",
+    "chip": "MediaTek Dimensity 9500s",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 1256x2760, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele 3x"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7025,
+    "chg": "80W có dây, 50W không dây",
+    "ip": "IP66, IP68, IP69",
+    "wt": 203,
+    "dim": "156.98 x 73.93 x 7.99 mm",
+    "net": "5G",
+    "col": "Ice Blue, Light Titanium",
+    "hl": [
+      "Bộ ba camera 50MP, tele 3x chống rung OIS",
+      "Pin 7.025mAh, sạc 80W có dây và 50W không dây"
+    ],
+    "src": [
+      "https://www.gsmarena.com/oppo_find_x10_and_find_x10_e_are_official_too_here_are_their_specs_and_pricing_details-news-74716.php"
+    ]
+  },
+  {
     "id": "vivo-x500-pro-max",
     "b": "vivo",
     "n": "vivo X500 Pro Max",
@@ -847,6 +955,38 @@
     ]
   },
   {
+    "id": "oppo-k15",
+    "b": "OPPO",
+    "n": "OPPO K15",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-07",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 7360 Super",
+    "ram": "12GB",
+    "rom": "256GB",
+    "scr": "6.59\" AMOLED",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 8000,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 8.000mAh trong tầm giá phổ thông",
+      "Chip Dimensity 7360 Super, ColorOS 16"
+    ],
+    "src": [
+      "https://www.gsmarena.com/oppo_k15_5g-14810.php"
+    ]
+  },
+  {
     "id": "redmi-k90-ultra",
     "b": "Xiaomi",
     "n": "Redmi K90 Ultra",
@@ -915,6 +1055,43 @@
     ],
     "src": [
       "https://mobilemasr.com/en/blogs/vivo-x-fold6-official-june-26-2026"
+    ]
+  },
+  {
+    "id": "oppo-reno16-f",
+    "b": "OPPO",
+    "n": "OPPO Reno16 F",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-06-25",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 7300 Energy",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.57\" AMOLED, 1080x2372, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "50MP tele 3.5x"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 197,
+    "dim": "158.2 x 74.5 x 8.6 mm",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4, NFC",
+    "col": "",
+    "hl": [
+      "Camera tele 50MP zoom quang 3.5x ở tầm trung",
+      "Pin 7.000mAh, hỗ trợ thẻ microSD"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Oppo-Reno16-F-5G-Reviews-and-Specs.1390228.0.html",
+      "https://www.gizbot.com/mobile/news/oppo-reno-16-reno-16-pro-and-reno-16f-launched-globally-check-price-specifications-availability-126693.html"
     ]
   },
   {
@@ -1092,6 +1269,38 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/08/30/best-oppo-phones/"
+    ]
+  },
+  {
+    "id": "oppo-pad-6",
+    "b": "OPPO",
+    "n": "OPPO Pad 6",
+    "t": "t",
+    "seg": "u",
+    "a": "2026-05-25",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 9500s",
+    "ram": "8GB / 12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "12.1\" LCD 3K, 144Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 10420,
+    "chg": "67W có dây",
+    "ip": "",
+    "wt": 577,
+    "dim": "",
+    "net": "Wi-Fi",
+    "col": "Space Grey, Galaxy Silver",
+    "hl": [
+      "Màn hình 12.1 inch 3K 144Hz",
+      "Chip Dimensity 9500s, pin 10.420mAh"
+    ],
+    "src": [
+      "https://gadgets.beebom.com/news/oppo-pad-6-launched-in-china-specifications-pricing-availability"
     ]
   },
   {
@@ -1375,6 +1584,77 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/04/02/vivo-v70-fe-launched-specs-price/"
+    ]
+  },
+  {
+    "id": "oppo-k15-pro-plus",
+    "b": "OPPO",
+    "n": "OPPO K15 Pro+",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-04-01",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 9500s",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 2772x1272, 165Hz",
+    "cam": [
+      "50MP chính OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "100W có dây",
+    "ip": "IP68 / IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Hồng, Xám, Trắng",
+    "hl": [
+      "Màn hình 165Hz, pin silicon-carbon 8.000mAh",
+      "Có quạt tản nhiệt tích hợp, cảm biến vân tay siêu âm"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Oppo-K15-Pro-and-K15-Pro-launch-with-large-8-000-mAh-Si-C-battery-and-built-in-cooling-fan.1264118.0.html",
+      "https://www.gizmochina.com/2026/04/01/oppo-k15-pro-official-with-165hz-display-and-8000mah-battery/"
+    ]
+  },
+  {
+    "id": "oppo-k15-pro",
+    "b": "OPPO",
+    "n": "OPPO K15 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-04-01",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 8500",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 144Hz",
+    "cam": [
+      "50MP chính OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7500,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin silicon-carbon 7.500mAh, sạc 80W",
+      "Quạt tản nhiệt tích hợp, màn hình 144Hz"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Oppo-K15-Pro-and-K15-Pro-launch-with-large-8-000-mAh-Si-C-battery-and-built-in-cooling-fan.1264118.0.html"
     ]
   },
   {
