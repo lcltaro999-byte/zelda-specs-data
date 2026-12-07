@@ -887,6 +887,42 @@
     ]
   },
   {
+    "id": "huawei-mate-xt-2",
+    "b": "Huawei",
+    "n": "Huawei Mate XT 2",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-07",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 7",
+    "chip": "Kirin 9050 Pro",
+    "ram": "16GB",
+    "rom": "256GB / 1TB",
+    "scr": "10.2\" LTPO OLED gập ba, 3184x2232, 90Hz (bản 1TB 120Hz, màn hình riêng tư); màn phụ 2442x1140, 120Hz",
+    "cam": [
+      "50MP chính, khẩu độ biến thiên f/1.49-f/4.0",
+      "40MP góc siêu rộng",
+      "50MP tele 3.5x"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5600,
+    "chg": "66W có dây, 50W không dây",
+    "ip": "IP59",
+    "wt": 299,
+    "dim": "Dày 12.3 mm khi gập",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, 2 eSIM",
+    "col": "",
+    "hl": [
+      "Điện thoại gập ba màn hình 10.2 inch, gập vào trong bảo vệ màn hình tốt hơn",
+      "Chip Kirin 9050 Pro, đo điện tâm đồ ECG qua khung kim loại"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Huawei-Mate-XT-2-launches-as-10-2-inch-foldable-with-ECG-variable-aperture-and-privacy-display.1391917.0.html"
+    ]
+  },
+  {
     "id": "vivo-t5",
     "b": "vivo",
     "n": "vivo T5",
@@ -2156,6 +2192,78 @@
     ]
   },
   {
+    "id": "huawei-pura-90",
+    "b": "Huawei",
+    "n": "Huawei Pura 90",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-04-20",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS",
+    "chip": "Kirin 9010S",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.8\" LTPO OLED, 2856x1320, 1-120Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "12.5MP góc siêu rộng",
+      "50MP tele periscope 3.7x, OIS"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "IP68",
+    "wt": 0,
+    "dim": "Dày 7.0 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0",
+    "col": "",
+    "hl": [
+      "Camera tele periscope 50MP zoom quang 3.7x ở tầm giá cận cao cấp",
+      "Pin 6.500mAh, sạc nhanh 100W, kháng nước IP68"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Huawei-Pura-90-launches-with-a-powerful-telephoto-camera-at-mid-range-price.1278371.0.html"
+    ]
+  },
+  {
+    "id": "huawei-pura-x-max",
+    "b": "Huawei",
+    "n": "Huawei Pura X Max",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-04-20",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 6.1",
+    "chip": "Kirin 9030 Pro",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 1TB",
+    "scr": "7.7\" LTPO OLED gập ngang, 2584x1828, 120Hz; màn phụ 5.4\" 1848x1264, 1-120Hz",
+    "cam": [
+      "50MP chính, khẩu độ biến thiên f/1.4-f/4.0",
+      "12.5MP góc siêu rộng",
+      "50MP tele periscope 3.5x"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5300,
+    "chg": "66W có dây, 50W không dây",
+    "ip": "IP59",
+    "wt": 0,
+    "dim": "Dày 5.2 mm khi mở, 11.2 mm khi gập",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0",
+    "col": "",
+    "hl": [
+      "Điện thoại gập ngang tỉ lệ rộng đầu tiên, hỗ trợ bút M-Pen 3 Mini",
+      "Mỏng 5.2mm khi mở, pin 5.300mAh"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Huawei-unveils-Pura-X-Max-with-3-2-display-stylus-and-variable-aperture.1278338.0.html"
+    ]
+  },
+  {
     "id": "vivo-t5-pro",
     "b": "vivo",
     "n": "vivo T5 Pro",
@@ -2432,6 +2540,40 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/03/30/vivo-x300-ultra-launch-specs-price-camera-features/"
+    ]
+  },
+  {
+    "id": "huawei-enjoy-90-plus",
+    "b": "Huawei",
+    "n": "Huawei Enjoy 90 Plus",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-03-23",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 6",
+    "chip": "Kirin 8000",
+    "ram": "",
+    "rom": "128GB / 256GB",
+    "scr": "6.67\" LCD, HD+, 120Hz, 850 nit",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6620,
+    "chg": "40W có dây",
+    "ip": "IP65",
+    "wt": 212,
+    "dim": "Dày 8.32 mm",
+    "net": "4G/5G, Wi-Fi 7, Bluetooth 6.0, hồng ngoại",
+    "col": "",
+    "hl": [
+      "Pin lớn 6.620mAh, sạc 40W giá chỉ từ 1.499 tệ",
+      "Kháng bụi nước IP65, cảm biến vân tay cạnh bên"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/03/23/huawei-enjoy-90-and-enjoy-90-plus-launch-with-6620mah-battery/"
     ]
   },
   {
