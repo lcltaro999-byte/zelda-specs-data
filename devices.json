@@ -1025,6 +1025,76 @@
     ]
   },
   {
+    "id": "oppo-reno16-pro",
+    "b": "OPPO",
+    "n": "OPPO Reno16 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-05-25",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 9500s",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED LTPO, 120Hz, 3600 nits",
+    "cam": [
+      "200MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele 3.3x"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "80W có dây, 50W không dây",
+    "ip": "IP69",
+    "wt": 205,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC",
+    "col": "Xanh, Đen, Trắng",
+    "hl": [
+      "Camera chính 200MP kèm tele 3,3x",
+      "Pin 7.000mAh, sạc không dây 50W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Oppo-Reno16-Pro-launches-with-one-200-MP-and-three-50-MP-cameras.1305844.0.html"
+    ]
+  },
+  {
+    "id": "oppo-reno16",
+    "b": "OPPO",
+    "n": "OPPO Reno16",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-05-25",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 8550",
+    "ram": "",
+    "rom": "",
+    "scr": "6.32\" AMOLED, 1.5K, 120Hz",
+    "cam": [
+      "200MP chính"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 6700,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Tím, Đen",
+    "hl": [
+      "Máy nhỏ gọn 6,32 inch với camera chính 200MP",
+      "Pin 6.700mAh"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/08/30/best-oppo-phones/"
+    ]
+  },
+  {
     "id": "xiaomi-17t-pro",
     "b": "Xiaomi",
     "n": "Xiaomi 17T Pro",
@@ -1090,6 +1160,80 @@
     ],
     "src": [
       "https://www.gsmarena.com/xiaomi_redmi_k90_max_5g-14618.php"
+    ]
+  },
+  {
+    "id": "oppo-find-x9-ultra",
+    "b": "OPPO",
+    "n": "OPPO Find X9 Ultra",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-04-21",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.82\" AMOLED LTPO, QHD+, 144Hz, 3600 nits",
+    "cam": [
+      "200MP chính",
+      "50MP góc siêu rộng",
+      "200MP tele 3x",
+      "50MP tele periscope 10x"
+    ],
+    "fc": "50MP",
+    "vid": "8K30",
+    "bat": 7050,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "IP68/IP69",
+    "wt": 236,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 6, NFC",
+    "col": "Tundra Umber, Canyon Orange",
+    "hl": [
+      "Hai camera 200MP Hasselblad kèm tele periscope 10x quang học",
+      "Pin 7.050mAh sạc nhanh 100W có dây, 50W không dây"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Oppo-s-unveils-new-flagship-smartphone-with-impressive-camera-prowess.1279391.0.html",
+      "https://www.gizmochina.com/2026/08/30/best-oppo-phones/"
+    ]
+  },
+  {
+    "id": "oppo-find-x9s-pro",
+    "b": "OPPO",
+    "n": "OPPO Find X9s Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-04-21",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 9500",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.32\" OLED, 1.5K, 144Hz",
+    "cam": [
+      "200MP chính",
+      "50MP góc siêu rộng",
+      "200MP tele periscope 2.8x"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7025,
+    "chg": "80W có dây, 50W không dây",
+    "ip": "IP68/IP69",
+    "wt": 200,
+    "dim": "",
+    "net": "5G, Wi-Fi 7",
+    "col": "Xanh Wind Rider, Cam, Titan, Trắng",
+    "hl": [
+      "Flagship nhỏ gọn 6,32 inch với hai camera 200MP Hasselblad",
+      "Pin 7.025mAh, sạc 80W có dây và 50W không dây"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Super-compact-Oppo-Find-X9s-Pro-official-Two-200MP-cameras-7-025-battery-50W-wireless-charging.1279544.0.html"
     ]
   },
   {
@@ -1266,6 +1410,42 @@
     ],
     "src": [
       "https://www.mi.com/global/product/poco-x8-pro-max/specs/"
+    ]
+  },
+  {
+    "id": "oppo-find-n6",
+    "b": "OPPO",
+    "n": "OPPO Find N6",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-03-17",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "Trong 8.12\" OLED gập, 2248x2480, 1-120Hz; ngoài 6.62\" AMOLED",
+    "cam": [
+      "200MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele periscope 3x"
+    ],
+    "fc": "",
+    "vid": "4K120",
+    "bat": 6000,
+    "chg": "80W có dây, 50W không dây",
+    "ip": "IP56/IP58/IP59",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, NFC",
+    "col": "Stellar Titanium, Blossom Orange",
+    "hl": [
+      "Màn hình gập gần như không còn nếp gấp",
+      "Pin silicon-carbon 6.000mAh, camera 200MP Hasselblad"
+    ],
+    "src": [
+      "https://www.oppo.com/sg/newsroom/press/oppo-find-n6-zero-feel-crease-foldable-launch/"
     ]
   },
   {

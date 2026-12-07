@@ -12,7 +12,8 @@
   {
     "brand": "OPPO",
     "year": 2026,
-    "status": "todo"
+    "status": "partial",
+    "left": 15
   },
   {
     "brand": "Honor",
