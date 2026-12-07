@@ -17,7 +17,8 @@
   {
     "brand": "Honor",
     "year": 2026,
-    "status": "todo"
+    "status": "partial",
+    "left": 3
   },
   {
     "brand": "Huawei",
