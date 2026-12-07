@@ -1803,6 +1803,39 @@
     ]
   },
   {
+    "id": "oppo-a6",
+    "b": "OPPO",
+    "n": "OPPO A6",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-01-13",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "",
+    "rom": "",
+    "scr": "6.75\" IPS LCD, 720x1570, 120Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 7000,
+    "chg": "45W có dây",
+    "ip": "IP66, IP68, IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 7.000mAh sạc nhanh 45W",
+      "Kháng nước bụi IP69, màn hình 120Hz"
+    ],
+    "src": [
+      "https://www.gsmarena.com/oppo_a6_5g-14412.php",
+      "https://91mobilehub.com/oppo-a6-5g-launched-in-india-with-7000mah-battery/"
+    ]
+  },
+  {
     "id": "vivo-y500i",
     "b": "vivo",
     "n": "vivo Y500i",
@@ -1905,6 +1938,111 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/01/08/poco-m8-5g-launch-india-price-specifications/"
+    ]
+  },
+  {
+    "id": "oppo-reno15-pro-mini",
+    "b": "OPPO",
+    "n": "OPPO Reno15 Pro Mini",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-01-08",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 8450",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.32\" AMOLED, 120Hz",
+    "cam": [
+      "200MP chính",
+      "50MP tele",
+      "50MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "4K60",
+    "bat": 6200,
+    "chg": "80W có dây",
+    "ip": "IP69",
+    "wt": 187,
+    "dim": "151.2 x 72.4 x 8 mm",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Bản Pro nhỏ gọn đầu tiên của dòng Reno, màn hình 6,32 inch",
+      "Camera chính 200MP cùng pin 6.200mAh sạc nhanh 80W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Oppo-reveals-compact-Reno-15-Pro-Mini-with-200MP-camera-and-6-200mAh-battery.1199958.0.html",
+      "https://www.notebookcheck.net/Oppo-Reno15-Pro-Mini.1240973.0.html"
+    ]
+  },
+  {
+    "id": "oppo-reno15-f",
+    "b": "OPPO",
+    "n": "OPPO Reno15 F",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "Snapdragon 6 Gen 1",
+    "ram": "",
+    "rom": "",
+    "scr": "6.57\" AMOLED",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 0,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Bản Reno15 phổ thông ra mắt toàn cầu",
+      "Màn hình AMOLED 6,57 inch, chip Snapdragon 6 Gen 1"
+    ],
+    "src": [
+      "https://gagadget.com/en/690250-the-oppo-reno-15-series-goes-global-offering-four-models-with-amoled-displays-decent-cameras-and-high-protection-level/"
+    ]
+  },
+  {
+    "id": "oppo-a6-pro",
+    "b": "OPPO",
+    "n": "OPPO A6 Pro",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-01",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "",
+    "ram": "",
+    "rom": "",
+    "scr": "6.75\" LCD",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 7.000mAh lớn",
+      "Sạc nhanh SuperVOOC 80W"
+    ],
+    "src": [
+      "https://m.gsmarena.com/newscomm-70952.php"
     ]
   }
 ]
