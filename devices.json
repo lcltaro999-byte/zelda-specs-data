@@ -211,6 +211,112 @@
     ]
   },
   {
+    "id": "oppo-reno-17",
+    "b": "OPPO",
+    "n": "OPPO Reno 17",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-11-16",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.56\" LTPS, 1.5K, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele periscope"
+    ],
+    "fc": "50MP",
+    "vid": "4K60",
+    "bat": 8000,
+    "chg": "80W có dây",
+    "ip": "IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Encounter Cat, Ice Moon White, Cocoa Brown, First Snow White",
+    "hl": [
+      "Pin 8.000mAh cùng sạc nhanh 80W",
+      "Ba camera sau 50MP kèm tele periscope, quay 4K60 cả trước và sau"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/11/16/oppo-launches-reno-17-and-reno-17-pro-with-200mp-camera-and-rather-large-8000mah-battery/",
+      "https://notebookcheck.net/Oppo-Reno17-launched-with-8-000-mAh-battery-Snapdragon-chipset-and-four-50-MP-cameras.1451427.0.html"
+    ]
+  },
+  {
+    "id": "oppo-reno-17-pro",
+    "b": "OPPO",
+    "n": "OPPO Reno 17 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-11-16",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "MediaTek Dimensity 8550 Super",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.32\" LTPS, 1.5K",
+    "cam": [
+      "200MP chính"
+    ],
+    "fc": "50MP",
+    "vid": "4K60",
+    "bat": 0,
+    "chg": "80W có dây",
+    "ip": "IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Encounter Cat, Ice Moon White, Cocoa Brown, First Snow White",
+    "hl": [
+      "Camera chính 200MP, camera trước 50MP",
+      "Thân máy nhỏ gọn 6.32 inch, sạc nhanh 80W"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/11/16/oppo-launches-reno-17-and-reno-17-pro-with-200mp-camera-and-rather-large-8000mah-battery/"
+    ]
+  },
+  {
+    "id": "motorola-signature-27",
+    "b": "Motorola",
+    "n": "Motorola Signature 27",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-11",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17",
+    "chip": "Snapdragon 8 Elite Extreme Gen 6",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.8\" Extreme AMOLED (tandem OLED), 1.5K, 120Hz",
+    "cam": [
+      "50MP chính Sony LYTIA 910",
+      "200MP tele periscope"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 0,
+    "chg": "",
+    "ip": "IP68, IP69",
+    "wt": 227,
+    "dim": "162.01 x 77.04 x 7.99 mm",
+    "net": "5G, eSIM",
+    "col": "",
+    "hl": [
+      "Cảm biến sự kiện EVS đầu tiên cùng Action Shot",
+      "Loa Bang & Olufsen, 7 năm cập nhật hệ điều hành"
+    ],
+    "src": [
+      "https://www.phonearena.com/news/motorola-signature-27-official_id184398"
+    ]
+  },
+  {
     "id": "vivo-v80",
     "b": "vivo",
     "n": "vivo V80",
