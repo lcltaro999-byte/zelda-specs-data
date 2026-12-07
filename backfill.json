@@ -27,7 +27,8 @@
   {
     "brand": "Samsung",
     "year": 2026,
-    "status": "todo"
+    "status": "partial",
+    "left": 4
   },
   {
     "brand": "realme",

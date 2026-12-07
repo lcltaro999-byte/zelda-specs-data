@@ -704,6 +704,75 @@
     ]
   },
   {
+    "id": "galaxy-tab-s12-ultra",
+    "b": "Samsung",
+    "n": "Galaxy Tab S12 Ultra",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-09-30",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17, One UI 9",
+    "chip": "MediaTek Dimensity 9500",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "14.6\" Dynamic AMOLED 2X, 2960x1848, 120Hz, 1600 nit",
+    "cam": [
+      "13MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "12MP góc siêu rộng",
+    "vid": "",
+    "bat": 11600,
+    "chg": "45W có dây",
+    "ip": "IP68",
+    "wt": 692,
+    "dim": "độ dày 5.1 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, hỗ trợ S Pen",
+    "col": "Xám, Bạc",
+    "hl": [
+      "Màn hình 14.6 inch AMOLED 120Hz, mỏng chỉ 5.1mm",
+      "Chip Dimensity 9500 và pin 11.600mAh, kháng nước IP68"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/09/30/samsung-galaxy-tab-s12-ultra-tab-s12-plus-price-specs/"
+    ]
+  },
+  {
+    "id": "galaxy-tab-s12-plus",
+    "b": "Samsung",
+    "n": "Galaxy Tab S12+",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-09-30",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17, One UI 9",
+    "chip": "MediaTek Dimensity 9500",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "12.6\", 2800x1752, 120Hz, 1600 nit",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "12MP góc siêu rộng",
+    "vid": "",
+    "bat": 10600,
+    "chg": "45W có dây",
+    "ip": "IP68",
+    "wt": 553,
+    "dim": "độ dày 5.3 mm",
+    "net": "5G, Wi-Fi 6E, Bluetooth 6.0, hỗ trợ S Pen",
+    "col": "Xám, Bạc",
+    "hl": [
+      "Màn hình 12.6 inch 120Hz, thân máy mỏng 5.3mm",
+      "Pin 10.600mAh, sạc 45W, kháng nước IP68"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/09/30/samsung-galaxy-tab-s12-ultra-tab-s12-plus-price-specs/"
+    ]
+  },
+  {
     "id": "honor-magic9-pro-max",
     "b": "Honor",
     "n": "Honor Magic9 Pro Max",
@@ -1207,6 +1276,43 @@
     ]
   },
   {
+    "id": "galaxy-s26-fe",
+    "b": "Samsung",
+    "n": "Galaxy S26 FE",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-08-27",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17, One UI 9",
+    "chip": "Exynos 2500",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.7\" Dynamic AMOLED 2X, 1080x2340, 120Hz",
+    "cam": [
+      "50MP chính",
+      "12MP góc siêu rộng",
+      "8MP tele 3x"
+    ],
+    "fc": "12MP",
+    "vid": "",
+    "bat": 4900,
+    "chg": "45W có dây, 15W không dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, NFC",
+    "col": "Pistachio, Blueberry, Graphite",
+    "hl": [
+      "Chip Exynos 2500 3nm, màn hình 6.7 inch 120Hz",
+      "Pin 4.900mAh, sạc 45W, camera tele 3x"
+    ],
+    "src": [
+      "https://www.phonearena.com/news/the-samsung-galaxy-s26-fe-is-now-official-and-its-price-ends-the-fes-best-streak_id182870",
+      "https://www.notebookcheck.net/Samsung-officially-confirms-Galaxy-Tab-S12-and-Galaxy-S26-FE.1355643.0.html"
+    ]
+  },
+  {
     "id": "iqoo-z11s",
     "b": "vivo",
     "n": "iQOO Z11S",
@@ -1660,6 +1766,43 @@
     "src": [
       "https://www.notebookcheck.net/Oppo-Reno16-F-5G-Reviews-and-Specs.1390228.0.html",
       "https://www.gizbot.com/mobile/news/oppo-reno-16-reno-16-pro-and-reno-16f-launched-globally-check-price-specifications-availability-126693.html"
+    ]
+  },
+  {
+    "id": "galaxy-a27-5g",
+    "b": "Samsung",
+    "n": "Galaxy A27 5G",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-06-25",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, One UI 8.5",
+    "chip": "Snapdragon 6 Gen 3",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.7\" Super AMOLED, FHD+, 120Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "8MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "12MP",
+    "vid": "",
+    "bat": 5000,
+    "chg": "25W có dây",
+    "ip": "IP64",
+    "wt": 200,
+    "dim": "162.4 x 78.2 x 7.8 mm",
+    "net": "5G, Bluetooth 5.3, NFC, khe microSD",
+    "col": "Đen, Xanh dương, Xanh lá nhạt, Hồng nhạt",
+    "hl": [
+      "Snapdragon 6 Gen 3, camera chính 50MP có OIS",
+      "6 năm cập nhật Android và bảo mật"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/06/25/samsung-galaxy-a27-5g-launched-specs-price/",
+      "https://news.samsung.com/us/samsung-galaxy-a27-5g-immersive-display-awesome-intelligence-more-users/"
     ]
   },
   {
@@ -3632,6 +3775,41 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Vivo-Y500i-launches-as-entry-level-smartphone-with-50-MP-camera-and-large-7-200-mAh-battery.1202355.0.html"
+    ]
+  },
+  {
+    "id": "galaxy-a07-5g",
+    "b": "Samsung",
+    "n": "Galaxy A07 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-01-12",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, One UI 8",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB",
+    "rom": "128GB",
+    "scr": "6.7\" PLS LCD, 720x1600, 120Hz, 800 nit",
+    "cam": [
+      "50MP chính",
+      "2MP cảm biến độ sâu"
+    ],
+    "fc": "8MP",
+    "vid": "1080p30",
+    "bat": 6000,
+    "chg": "",
+    "ip": "IP54",
+    "wt": 199,
+    "dim": "167.4 x 77.4 x 8.2 mm",
+    "net": "5G, Wi-Fi, USB-C, khe microSD",
+    "col": "Tím nhạt, Đen",
+    "hl": [
+      "Pin 6.000mAh, màn hình 120Hz giá rẻ",
+      "Kháng bụi nước IP54, 6 năm cập nhật Android"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/01/12/samsung-galaxy-a07-5g-launch-specs-price/"
     ]
   },
   {
