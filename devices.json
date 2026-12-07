@@ -2364,6 +2364,42 @@
     ]
   },
   {
+    "id": "oppo-reno15-pro-max",
+    "b": "OPPO",
+    "n": "OPPO Reno15 Pro Max",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-01-08",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 8450",
+    "ram": "12GB",
+    "rom": "512GB",
+    "scr": "6.78\" AMOLED, 1272x2772, 120Hz",
+    "cam": [
+      "200MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele 3.5x"
+    ],
+    "fc": "50MP",
+    "vid": "4K60",
+    "bat": 6500,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 205,
+    "dim": "161.26 x 76.46 x 7.65 mm",
+    "net": "5G, Wi-Fi 6, NFC, eSIM",
+    "col": "Nâu Dusk, Vàng Aura",
+    "hl": [
+      "Camera chính 200MP chống rung OIS 2 trục cùng tele 50MP zoom quang 3.5x",
+      "Pin 6500mAh, sạc nhanh SUPERVOOC 80W"
+    ],
+    "src": [
+      "https://www.oppo.com/en/smartphones/series-reno/reno15-pro-max/specs/"
+    ]
+  },
+  {
     "id": "oppo-reno15-f",
     "b": "OPPO",
     "n": "OPPO Reno15 F",
