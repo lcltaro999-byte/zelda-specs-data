@@ -526,6 +526,114 @@
     ]
   },
   {
+    "id": "huawei-mate-90",
+    "b": "Huawei",
+    "n": "Huawei Mate 90",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-10-01",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 7",
+    "chip": "Kirin 9030",
+    "ram": "12GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.75\", OLED hai lớp, màn phẳng",
+    "cam": [
+      "50MP chính, OIS, khẩu độ f/1.4-f/4.0",
+      "40MP góc siêu rộng",
+      "50MP tele 4x, OIS"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 6600,
+    "chg": "66W có dây, 50W không dây",
+    "ip": "IP68 / IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, NFC, vệ tinh BeiDou",
+    "col": "Xanh, Hồng, Trắng, Đen",
+    "hl": [
+      "Pin 6.600mAh, sạc 66W, kháng nước IP68/IP69",
+      "Camera chính RYYB khẩu độ thay đổi, tele 4x"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/10/01/huawei-mate-90-launches-in-china-with-kirin-9030-a-6600mah-battery-and-66w-charging/"
+    ]
+  },
+  {
+    "id": "huawei-mate-90-pro",
+    "b": "Huawei",
+    "n": "Huawei Mate 90 Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-10-01",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 7",
+    "chip": "Kirin 9035",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.75\", OLED hai lớp, màn phẳng, 12.000 nit",
+    "cam": [
+      "50MP chính, OIS, khẩu độ f/1.4-f/4.0",
+      "40MP góc siêu rộng",
+      "50MP tele 4x, OIS"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 6600,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "IP68 / IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, NFC, vệ tinh BeiDou",
+    "col": "Xanh lục bảo, Cam hổ phách, Trắng, Đen",
+    "hl": [
+      "Chip Kirin 9035 đầu tiên, màn hình sáng tới 12.000 nit",
+      "Pin 6.600mAh, sạc nhanh 100W, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/10/01/huawei-mate-90-pro-launches-with-kirin-9035-variable-aperture-camera-and-6600mah-battery/"
+    ]
+  },
+  {
+    "id": "huawei-mate-90-pro-max",
+    "b": "Huawei",
+    "n": "Huawei Mate 90 Pro Max",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-10-01",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 7",
+    "chip": "Kirin 9050 Pro",
+    "ram": "12GB / 16GB",
+    "rom": "512GB / 1TB",
+    "scr": "6.9\" OLED hai lớp, 1320x2848, LTPO 1-120Hz, 12.000 nit",
+    "cam": [
+      "50MP chính, OIS, khẩu độ f/1.4-f/4.0",
+      "40MP góc siêu rộng",
+      "200MP tele periscope, OIS"
+    ],
+    "fc": "13MP",
+    "vid": "4K",
+    "bat": 6800,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "IP68 / IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, eSIM, vệ tinh BeiDou",
+    "col": "Vàng hồng, Xanh ngọc, Trắng, Đen",
+    "hl": [
+      "Camera tele periscope 200MP, hỗ trợ module 1 inch Ruiying Z10",
+      "Kirin 9050 Pro, pin 6.800mAh, sạc 100W"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/10/01/huawei-mate-90-pro-max-launched-price-specifications/"
+    ]
+  },
+  {
     "id": "redmi-k100",
     "b": "Xiaomi",
     "n": "Redmi K100",
