@@ -1805,6 +1805,42 @@
     ]
   },
   {
+    "id": "huawei-nova-16z",
+    "b": "Huawei",
+    "n": "Huawei nova 16z",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-06-01",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 6.1",
+    "chip": "Kirin 8020",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.7\" OLED, FHD+, 120Hz, PWM 2160Hz",
+    "cam": [
+      "50MP chính",
+      "12MP tele RYYB, OIS",
+      "Cảm biến màu Red Maple"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "100W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, NFC, vệ tinh BeiDou",
+    "col": "Trắng, Xanh lá, Đen",
+    "hl": [
+      "Pin 6.000mAh sạc nhanh 100W",
+      "Tele RYYB 12MP có OIS, selfie 50MP, nhắn tin vệ tinh BeiDou"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/06/01/huawei-nova-16-nova-16z-launched-price-specifications/"
+    ]
+  },
+  {
     "id": "vivo-s60-vitality-edition",
     "b": "vivo",
     "n": "vivo S60 Vitality Edition",
