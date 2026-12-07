@@ -455,6 +455,79 @@
     ]
   },
   {
+    "id": "honor-magic9-pro-max",
+    "b": "Honor",
+    "n": "Honor Magic9 Pro Max",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-28",
+    "vn": "",
+    "cn": false,
+    "os": "MagicOS 11",
+    "chip": "Snapdragon 8 Elite Gen 6",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.8\" LTPO OLED, 1.5K, 120Hz",
+    "cam": [
+      "200MP chính",
+      "50MP góc siêu rộng",
+      "200MP tele periscope"
+    ],
+    "fc": "55MP",
+    "vid": "",
+    "bat": 8800,
+    "chg": "100W có dây, 80W không dây",
+    "ip": "IP68 / IP69 / IP69K",
+    "wt": 233,
+    "dim": "161.64 x 76.98 x 8.59 mm",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 8.800mAh, sạc 100W có dây và 80W không dây",
+      "Ba camera 200MP/50MP/200MP hợp tác ARRI"
+    ],
+    "src": [
+      "https://www.phonebunch.com/news/honor-magic-9-pro-max-magic-9-and-magic-9-super-edition-price-specifications-cn_9743.html",
+      "https://www.gizmochina.com/2026/09/27/honor-magic-9-series-full-specs-surface-for-all-three-phones-before-launch-day/"
+    ]
+  },
+  {
+    "id": "honor-magic9",
+    "b": "Honor",
+    "n": "Honor Magic9",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-28",
+    "vn": "",
+    "cn": true,
+    "os": "MagicOS 11",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.37\" LTPS OLED, 1.5K, 120Hz, 10000 nit",
+    "cam": [
+      "200MP chính",
+      "50MP góc siêu rộng",
+      "200MP tele 3.5x"
+    ],
+    "fc": "55MP",
+    "vid": "4K",
+    "bat": 8000,
+    "chg": "80W có dây, 50W không dây",
+    "ip": "IP68 / IP69 / IP69K",
+    "wt": 209,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC",
+    "col": "Vàng, Trắng, Đen, Xanh ô liu",
+    "hl": [
+      "Camera chính và tele đều 200MP, hợp tác ARRI",
+      "Pin 8.000mAh, màn hình sáng tối đa 10.000 nit"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/09/28/honor-magic9-is-here-with-dual-200mp-arri-cameras-and-a-200mm-teleconverter/"
+    ]
+  },
+  {
     "id": "oppo-find-x10-e",
     "b": "OPPO",
     "n": "OPPO Find X10 E",
@@ -1899,6 +1972,73 @@
     "src": [
       "https://www.notebookcheck.net/Oppo-K15-Pro-and-K15-Pro-launch-with-large-8-000-mAh-Si-C-battery-and-built-in-cooling-fan.1264118.0.html",
       "https://www.gizmochina.com/2026/04/01/oppo-k15-pro-official-with-165hz-display-and-8000mah-battery/"
+    ]
+  },
+  {
+    "id": "honor-play-80-pro",
+    "b": "Honor",
+    "n": "Honor Play 80 Pro",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-04-01",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, MagicOS 9",
+    "chip": "Snapdragon 6s Gen 3",
+    "ram": "6GB / 8GB / 12GB",
+    "rom": "256GB",
+    "scr": "6.8\" LCD, 720x1610",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "45W có dây",
+    "ip": "IP65",
+    "wt": 207,
+    "dim": "166.89 x 76.8 x 8.24 mm",
+    "net": "5G",
+    "col": "Xanh, Trắng, Đen",
+    "hl": [
+      "Pin 7.000mAh, sạc 45W",
+      "Màn hình lớn 6,8 inch, giá phổ thông"
+    ],
+    "src": [
+      "https://www.gsmarena.com/honor_play_80_pro_is_official_with_7000_mah_battery-news-72202.php",
+      "https://www.notebookcheck.net/Honor-launches-affordable-smartphone-with-6-8-inch-display-and-7-000-mAh-battery.1264707.0.html"
+    ]
+  },
+  {
+    "id": "honor-x80i",
+    "b": "Honor",
+    "n": "Honor X80i",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-04-01",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, MagicOS 10",
+    "chip": "Dimensity 6500 Elite",
+    "ram": "12GB",
+    "rom": "512GB",
+    "scr": "6.6\" AMOLED, 120Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 7000,
+    "chg": "45W có dây",
+    "ip": "IP66",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 7.000mAh, sạc 45W",
+      "Màn hình AMOLED 120Hz, chống nước bụi IP66"
+    ],
+    "src": [
+      "https://www.gsmarena.com/honor_x80i_5g-14579.php"
     ]
   },
   {
