@@ -317,6 +317,147 @@
     ]
   },
   {
+    "id": "honor-x8e-4g",
+    "b": "Honor",
+    "n": "Honor X8e 4G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-10-29",
+    "vn": "",
+    "cn": false,
+    "os": "MagicOS 10, Android 16",
+    "chip": "Snapdragon 685",
+    "ram": "6GB",
+    "rom": "256GB",
+    "scr": "6.87\" TFT LCD, 1592x720, 120Hz, 1020 nit",
+    "cam": [
+      "108MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "1080p",
+    "bat": 7700,
+    "chg": "45W có dây",
+    "ip": "IP68 / IP69 / IP69K",
+    "wt": 218.5,
+    "dim": "168.3 x 78.54 x 8.3 mm",
+    "net": "4G, Wi-Fi 5, Bluetooth 4.2, NFC, 2 SIM",
+    "col": "Cam, Vàng sa mạc, Đen",
+    "hl": [
+      "Pin 7.700mAh, sạc nhanh 45W",
+      "Kháng nước IP68/IP69/IP69K, màn 120Hz"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/10/29/honor-x8e-launched-price-specs/"
+    ]
+  },
+  {
+    "id": "honor-win-2",
+    "b": "Honor",
+    "n": "Honor Win 2",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-10-21",
+    "vn": "",
+    "cn": true,
+    "os": "MagicOS 11, Android 17",
+    "chip": "Snapdragon 8 Elite Extreme Gen 6",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.89\" LTPS OLED, 2K, 185Hz",
+    "cam": [
+      "200MP chính",
+      "12MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 10100,
+    "chg": "100W có dây, 80W không dây",
+    "ip": "IP68 / IP69 / IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "Đỏ xanh, Đen",
+    "hl": [
+      "Chip Snapdragon 8 Elite Extreme Gen 6, quạt tản nhiệt kép",
+      "Pin 10.100mAh, sạc nhanh 100W"
+    ],
+    "src": [
+      "https://www.androidauthority.com/honor-win-2-series-12000mah-battery-3725933/",
+      "https://www.gizmochina.com/2026/10/19/honor-win-2-win-rt-2-win-turbo-2-key-specs-leak-ahead-of-launch/"
+    ]
+  },
+  {
+    "id": "honor-win-rt-2",
+    "b": "Honor",
+    "n": "Honor Win RT 2",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-10-21",
+    "vn": "",
+    "cn": true,
+    "os": "MagicOS 11, Android 17",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.89\" LTPS OLED, 2K, 185Hz",
+    "cam": [
+      "200MP chính",
+      "12MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 12070,
+    "chg": "90W có dây",
+    "ip": "IP68 / IP69 / IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "Đỏ xanh, Đen",
+    "hl": [
+      "Pin 12.070mAh, sạc nhanh 90W",
+      "Màn hình 2K 185Hz, camera chính 200MP OIS"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/10/21/honor-win-rt-2-win-turbo-2-launched-price-specifications/",
+      "https://www.androidauthority.com/honor-win-2-series-12000mah-battery-3725933/"
+    ]
+  },
+  {
+    "id": "honor-win-turbo-2",
+    "b": "Honor",
+    "n": "Honor Win Turbo 2",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-10-21",
+    "vn": "",
+    "cn": true,
+    "os": "MagicOS 11, Android 17",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "8GB / 12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.89\" LTPS OLED, 2K, 185Hz, 10000 nit",
+    "cam": [
+      "50MP chính",
+      "12MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "4K",
+    "bat": 12070,
+    "chg": "90W có dây, 27W sạc ngược có dây",
+    "ip": "IP68 / IP69 / IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "Đỏ xanh, Đen",
+    "hl": [
+      "Pin 12.070mAh, sạc nhanh 90W",
+      "Màn hình 2K 185Hz, không có quạt tản nhiệt"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/10/21/honor-win-rt-2-win-turbo-2-launched-price-specifications/"
+    ]
+  },
+  {
     "id": "vivo-v80",
     "b": "vivo",
     "n": "vivo V80",
@@ -885,6 +1026,40 @@
     "src": [
       "https://www.mi.com/global/product/redmi-note-17-pro-max-5g/specs/",
       "https://www.mi.com/au/launch/redmi-note-17-series/"
+    ]
+  },
+  {
+    "id": "honor-600s-5g",
+    "b": "Honor",
+    "n": "Honor 600S 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-08-28",
+    "vn": "",
+    "cn": false,
+    "os": "MagicOS 10, Android 16",
+    "chip": "Snapdragon 4 Gen 4",
+    "ram": "6GB / 8GB",
+    "rom": "128GB",
+    "scr": "6.87\" TFT LCD, 1592x720, 120Hz, 1020 nit",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "1080p",
+    "bat": 8100,
+    "chg": "45W có dây",
+    "ip": "IP68 / IP69 / IP69K",
+    "wt": 216.5,
+    "dim": "168.3 x 78.54 x 8.3 mm",
+    "net": "5G, NFC",
+    "col": "Vàng sa mạc, Tím sương, Đen nhung",
+    "hl": [
+      "Pin 8.100mAh, sạc nhanh 45W",
+      "Kháng nước IP68/IP69/IP69K, chống rơi 2,5m"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/08/28/honor-600s-5g-launched-price-specifications/"
     ]
   },
   {
