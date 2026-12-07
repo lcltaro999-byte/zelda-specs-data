@@ -1095,6 +1095,40 @@
     ]
   },
   {
+    "id": "honor-x80-pro-max",
+    "b": "Honor",
+    "n": "Honor X80 Pro Max",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-06-22",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, MagicOS 10",
+    "chip": "Snapdragon 6 Gen 5",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 512GB",
+    "scr": "6.8\" LTPS AMOLED, 1280x2788, 120Hz, 10.000 nit",
+    "cam": [
+      "50MP chính, OIS"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 11000,
+    "chg": "90W có dây, 27W sạc ngược có dây",
+    "ip": "IP68, IP69, IP69K",
+    "wt": 203,
+    "dim": "8 mm dày",
+    "net": "5G",
+    "col": "Cam, Đỏ, Đen, Moon Shadow",
+    "hl": [
+      "Pin 11.000mAh cực lớn cùng sạc nhanh 90W",
+      "Màn hình AMOLED 10.000 nit, kháng nước IP68/IP69/IP69K"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Honor-launches-new-affordable-smartphone-with-massive-11-000-mAh-battery.1326598.0.html"
+    ]
+  },
+  {
     "id": "vivo-s60-vitality-edition",
     "b": "vivo",
     "n": "vivo S60 Vitality Edition",
@@ -1477,6 +1511,42 @@
     "src": [
       "https://www.gsmarena.com/honor_600_pro-review-2960.php",
       "https://www.phonearena.com/phones/Honor-600-Pro_id12963"
+    ]
+  },
+  {
+    "id": "honor-600",
+    "b": "Honor",
+    "n": "Honor 600",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-04-22",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "",
+    "rom": "",
+    "scr": "6.57\", 1264x2728, 120Hz, 8.000 nit",
+    "cam": [
+      "200MP chính, OIS",
+      "12MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "80W có dây, 27W sạc ngược có dây",
+    "ip": "IP68, IP69, IP69K",
+    "wt": 190,
+    "dim": "7.8 mm dày",
+    "net": "5G",
+    "col": "Cam, Trắng vàng, Đen",
+    "hl": [
+      "Camera chính 200MP và camera selfie 50MP",
+      "Pin 7.000mAh, sạc nhanh 80W, kháng nước IP69K"
+    ],
+    "src": [
+      "https://www.honor.com/global/news/honor-600-series-launch/",
+      "https://www.honor.com/global/phones/honor-600/"
     ]
   },
   {
@@ -2327,6 +2397,42 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Honor-Magic8-RSR.1240428.0.html"
+    ]
+  },
+  {
+    "id": "honor-magic8-pro-air",
+    "b": "Honor",
+    "n": "Honor Magic8 Pro Air",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-01-19",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, MagicOS 10",
+    "chip": "MediaTek Dimensity 9500",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.31\" LTPO OLED, 1216x2640, 120Hz, 6.000 nit",
+    "cam": [
+      "50MP chính, OIS",
+      "50MP góc siêu rộng",
+      "64MP tele 3.2x, OIS"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 5500,
+    "chg": "80W có dây, có sạc không dây",
+    "ip": "IP68, IP69",
+    "wt": 155,
+    "dim": "150.5 x 71.9 x 6.1 mm",
+    "net": "5G, Wi-Fi 7, NFC, Bluetooth 6.0",
+    "col": "",
+    "hl": [
+      "Thân máy chỉ dày 6.1mm, nặng 155g nhưng pin 5.500mAh",
+      "Camera tele 64MP zoom quang 3.2x cùng chip Dimensity 9500"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Honor-Magic8-Pro-Air.1240487.0.html"
     ]
   },
   {
