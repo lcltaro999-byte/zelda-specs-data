@@ -1100,6 +1100,42 @@
     ]
   },
   {
+    "id": "galaxy-a07s",
+    "b": "Samsung",
+    "n": "Galaxy A07s",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-09-07",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, One UI 8",
+    "chip": "MediaTek Helio G99+",
+    "ram": "4GB / 6GB",
+    "rom": "64GB / 128GB / 256GB",
+    "scr": "6.7\" PLS LCD, 720x1600, 90Hz",
+    "cam": [
+      "50MP chính",
+      "2MP chiều sâu"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5000,
+    "chg": "25W có dây",
+    "ip": "IP54",
+    "wt": 188,
+    "dim": "167.4 x 77.4 x 7.6 mm",
+    "net": "4G, Wi-Fi 5, Bluetooth 5.3",
+    "col": "",
+    "hl": [
+      "Giá rẻ, có jack tai nghe 3.5mm và khe microSD",
+      "Pin 5000mAh, cam kết 6 năm cập nhật hệ điều hành"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Samsung-Galaxy-A07s-Reviews-and-Specs.1412499.0.html",
+      "https://nokiamob.net/2026/09/08/samsung-galaxy-a07s-launched-specs-features-and-6-year-os-updates/"
+    ]
+  },
+  {
     "id": "vivo-t5",
     "b": "vivo",
     "n": "vivo T5",
@@ -1239,6 +1275,42 @@
     "src": [
       "https://www.mi.com/global/product/redmi-note-17-pro-max-5g/specs/",
       "https://www.mi.com/au/launch/redmi-note-17-series/"
+    ]
+  },
+  {
+    "id": "galaxy-a18",
+    "b": "Samsung",
+    "n": "Galaxy A18",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-09",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17, One UI 9",
+    "chip": "Samsung Exynos 1610",
+    "ram": "4GB",
+    "rom": "128GB",
+    "scr": "6.7\" AMOLED, 1080x2340, 90Hz",
+    "cam": [
+      "50MP chính",
+      "5MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "13MP",
+    "vid": "1080p30",
+    "bat": 5000,
+    "chg": "25W có dây",
+    "ip": "",
+    "wt": 196,
+    "dim": "164.4 x 77.9 x 7.7 mm",
+    "net": "4G, Wi-Fi 5, Bluetooth 5.3, NFC",
+    "col": "",
+    "hl": [
+      "Màn hình AMOLED 6.7 inch 90Hz ở phân khúc phổ thông",
+      "Pin 5000mAh sạc 25W, camera chính 50MP có OIS"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Samsung-Galaxy-A18-Reviews-and-Specs.1454571.0.html"
     ]
   },
   {
