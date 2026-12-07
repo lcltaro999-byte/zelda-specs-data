@@ -1275,6 +1275,112 @@
     ]
   },
   {
+    "id": "huawei-pura-90s-pro-max",
+    "b": "Huawei",
+    "n": "Huawei Pura 90s Pro Max",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-07-14",
+    "vn": "",
+    "cn": false,
+    "os": "EMUI 16.0",
+    "chip": "Kirin 9030S",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.9\" LTPO OLED, 1308x2880, 1-120Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "40MP góc siêu rộng",
+      "200MP tele 4x, OIS"
+    ],
+    "fc": "13MP",
+    "vid": "4K",
+    "bat": 6000,
+    "chg": "100W có dây, không dây (SuperCharge)",
+    "ip": "IP68/IP69",
+    "wt": 230.5,
+    "dim": "164 x 77.1 x 8.1 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NearLink, NFC",
+    "col": "Vàng hồng, Cam, Tím, Đen than chì",
+    "hl": [
+      "Camera tele 200MP zoom quang 4x, khẩu độ chính biến thiên",
+      "Kháng nước IP68/IP69, pin 6.000mAh sạc 100W"
+    ],
+    "src": [
+      "https://consumer.huawei.com/en/phones/pura90s-pro-max/specs/"
+    ]
+  },
+  {
+    "id": "huawei-pura-90s-pro",
+    "b": "Huawei",
+    "n": "Huawei Pura 90s Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-07-14",
+    "vn": "",
+    "cn": false,
+    "os": "EMUI 16.0",
+    "chip": "",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.6\" LTPO OLED, 1256x2760, 1-120Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "12.5MP góc siêu rộng",
+      "50MP tele macro 4x, OIS"
+    ],
+    "fc": "13MP",
+    "vid": "4K",
+    "bat": 6000,
+    "chg": "66W có dây, không dây",
+    "ip": "IP68/IP69",
+    "wt": 213.5,
+    "dim": "157.8 x 74.5 x 8.2 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NearLink, NFC",
+    "col": "Hồng ổi, Cam, Trắng dừa, Đen dâu",
+    "hl": [
+      "Màn hình LTPO 6.6 inch gọn nhẹ chỉ 213,5g",
+      "Tele macro 50MP zoom quang 4x, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://consumer.huawei.com/en/phones/pura90s-pro/specs/"
+    ]
+  },
+  {
+    "id": "huawei-matepad-air-2026",
+    "b": "Huawei",
+    "n": "Huawei MatePad Air 2026",
+    "t": "t",
+    "seg": "u",
+    "a": "2026-07-14",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "",
+    "ram": "",
+    "rom": "",
+    "scr": "12\" OLED, 2800x1840, 144Hz, 1200 nit",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "12MP",
+    "vid": "",
+    "bat": 10100,
+    "chg": "",
+    "ip": "",
+    "wt": 509,
+    "dim": "5.3 mm dày",
+    "net": "Wi-Fi 7",
+    "col": "",
+    "hl": [
+      "Màn OLED 12 inch 144Hz phủ PaperMatte chống chói",
+      "Thân nhôm mỏng 5.3mm, nhẹ 509g, 6 loa"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Huawei-MatePad-Air-2026-launches-with-144-Hz-OLED-Display-in-ultra-thin-body.1342453.0.html"
+    ]
+  },
+  {
     "id": "oppo-k15",
     "b": "OPPO",
     "n": "OPPO K15",
@@ -1519,6 +1625,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/06/01/huawei-nova-16-ultra-nova-16-pro-launched-price-specifications/"
+    ]
+  },
+  {
+    "id": "huawei-nova-16",
+    "b": "Huawei",
+    "n": "Huawei nova 16",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-06-01",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS",
+    "chip": "Kirin 9010S",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.68\" OLED, 1280x2800, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele 3.3x, OIS"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "100W có dây",
+    "ip": "IP65",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, vệ tinh BeiDou",
+    "col": "Xanh trong, Xà cừ ánh cầu vồng, Trắng trời, Đen đêm sao",
+    "hl": [
+      "Pin 7.000mAh sạc nhanh 100W",
+      "Camera tele RYYB 50MP zoom 3.3x, selfie 50MP"
+    ],
+    "src": [
+      "https://www.gsmarena.com/huawei_nova_16_and_16_pro_announced_with_7000mah_batteries_50mp_ryyb_periscopes-news-73064.php"
     ]
   },
   {
@@ -2574,6 +2715,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/03/23/huawei-enjoy-90-and-enjoy-90-plus-launch-with-6620mah-battery/"
+    ]
+  },
+  {
+    "id": "huawei-enjoy-90-pro-max",
+    "b": "Huawei",
+    "n": "Huawei Enjoy 90 Pro Max",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-03-23",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 6",
+    "chip": "Kirin 8000",
+    "ram": "",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.84\" LTPO OLED, 1.5K, 4000 nit",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 8500,
+    "chg": "40W có dây",
+    "ip": "",
+    "wt": 232,
+    "dim": "8 mm dày",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 8.500mAh dùng video gần 30 giờ",
+      "Màn hình OLED 6.84 inch sáng 4.000 nit, giá từ 1.699 NDT"
+    ],
+    "src": [
+      "https://www.huaweicentral.com/huawei-enjoy-90-pro-max-with-8500mah-battery-launched/amp/",
+      "https://propakistani.pk/2026/03/24/huawei-enjoy-90-pro-max-launched-with-a-monster-battery-that-can-play-videos-for-nearly-30-hours/amp/"
     ]
   },
   {
