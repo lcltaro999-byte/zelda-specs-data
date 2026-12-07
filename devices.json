@@ -1240,6 +1240,40 @@
     ]
   },
   {
+    "id": "huawei-matepad-pro-12-2026",
+    "b": "Huawei",
+    "n": "Huawei MatePad Pro 12 2026",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-08-04",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 6.1",
+    "chip": "Kirin T93 / Kirin T93A",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "12\" OLED, 3036x1952, 1600 nit",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "12MP",
+    "vid": "4K",
+    "bat": 10400,
+    "chg": "66W có dây",
+    "ip": "",
+    "wt": 439,
+    "dim": "264.2 x 172.9 x 4.7 mm",
+    "net": "Wi-Fi, Bluetooth 6.0, USB 3.1, DisplayPort 1.2",
+    "col": "Hồng vàng, Xanh, Trắng, Bạc, Xám",
+    "hl": [
+      "Thân kim loại mỏng 4,7mm, nặng chỉ 439g",
+      "Màn OLED 12 inch, pin 10.400mAh, 4 loa"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Huawei-officially-launches-new-flagship-OLED-tablet.1360537.0.html"
+    ]
+  },
+  {
     "id": "redmi-note-17-pro",
     "b": "Xiaomi",
     "n": "Redmi Note 17 Pro",
@@ -2648,6 +2682,40 @@
     ]
   },
   {
+    "id": "huawei-enjoy-90-m-plus",
+    "b": "Huawei",
+    "n": "Huawei Enjoy 90m Plus",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-04",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 6",
+    "chip": "Kirin 8000",
+    "ram": "",
+    "rom": "128GB / 256GB",
+    "scr": "6.67\" LCD, HD+, 120Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6620,
+    "chg": "40W có dây",
+    "ip": "",
+    "wt": 212,
+    "dim": "Dày 8.32 mm",
+    "net": "Wi-Fi 7, Bluetooth 6.0",
+    "col": "Đen, Trắng, Cam",
+    "hl": [
+      "Pin 6.620mAh, sạc 40W",
+      "Có phím X tuỳ chỉnh mở nhanh ứng dụng"
+    ],
+    "src": [
+      "https://m.gsmarena.com/huawei_enjoy_90m_plus_features_official_listing-news-72321.php"
+    ]
+  },
+  {
     "id": "vivo-x300-ultra",
     "b": "vivo",
     "n": "vivo X300 Ultra",
@@ -2750,6 +2818,40 @@
     "src": [
       "https://www.huaweicentral.com/huawei-enjoy-90-pro-max-with-8500mah-battery-launched/amp/",
       "https://propakistani.pk/2026/03/24/huawei-enjoy-90-pro-max-launched-with-a-monster-battery-that-can-play-videos-for-nearly-30-hours/amp/"
+    ]
+  },
+  {
+    "id": "huawei-enjoy-90",
+    "b": "Huawei",
+    "n": "Huawei Enjoy 90",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-03-23",
+    "vn": "",
+    "cn": true,
+    "os": "HarmonyOS 6",
+    "chip": "Kirin 8000A",
+    "ram": "",
+    "rom": "128GB / 256GB",
+    "scr": "6.67\" LCD, 720x1604",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6620,
+    "chg": "",
+    "ip": "",
+    "wt": 212,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Giá từ 1.299 tệ cho bản 128GB",
+      "Pin lớn 6.620mAh, chạy HarmonyOS 6"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/03/23/huawei-enjoy-90-and-enjoy-90-plus-launch-with-6620mah-battery/"
     ]
   },
   {
