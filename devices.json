@@ -840,6 +840,41 @@
     ]
   },
   {
+    "id": "moto-g47-power",
+    "b": "Motorola",
+    "n": "Moto G47 Power",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-10",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 8GB",
+    "rom": "128GB",
+    "scr": "6.67\" IPS LCD, 720x1604, 120Hz, 1050 nit",
+    "cam": [
+      "108MP chính",
+      "2MP macro"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "30W có dây",
+    "ip": "",
+    "wt": 215,
+    "dim": "166.2 x 76.5 x 8.9 mm",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 7.000mAh, Motorola nêu tới 78 giờ sử dụng",
+      "Camera chính 108MP ở phân khúc phổ thông"
+    ],
+    "src": [
+      "https://www.gsmarena.com/motorola_moto_g47_power-15023.php"
+    ]
+  },
+  {
     "id": "iqoo-16",
     "b": "vivo",
     "n": "iQOO 16",
@@ -2088,6 +2123,41 @@
     ]
   },
   {
+    "id": "moto-g77-power",
+    "b": "Motorola",
+    "n": "Moto G77 Power",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-07-08",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 6400",
+    "ram": "8GB",
+    "rom": "128GB",
+    "scr": "6.72\" LCD, Full HD+, 120Hz, 1050 nit",
+    "cam": [
+      "50MP chính Sony LYTIA 600, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "2K",
+    "bat": 7000,
+    "chg": "30W có dây, 6W sạc ngược có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Bluetooth 5.4",
+    "col": "Xám, Xanh dương, Đỏ fuchsia, Xanh lá",
+    "hl": [
+      "Pin 7.000mAh, Motorola nêu tới 59 giờ dùng",
+      "Camera chính có OIS, đạt chuẩn MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/07/05/moto-g77-power-full-specifications-revealed/"
+    ]
+  },
+  {
     "id": "oppo-k15",
     "b": "OPPO",
     "n": "OPPO K15",
@@ -3266,6 +3336,111 @@
     ],
     "src": [
       "https://www.gsmarena.com/motorola_moto_g37-14646.php"
+    ]
+  },
+  {
+    "id": "moto-g87",
+    "b": "Motorola",
+    "n": "Moto G87",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-04-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 6400",
+    "ram": "4GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" AMOLED, 1272x2772, 120Hz, 5000 nit",
+    "cam": [
+      "200MP chính, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5200,
+    "chg": "30W có dây",
+    "ip": "IP66 / IP68 / IP69",
+    "wt": 183,
+    "dim": "164.58 x 77.37 x 7.38 mm",
+    "net": "5G, Wi-Fi 6, NFC, Bluetooth 5.4",
+    "col": "",
+    "hl": [
+      "Camera chính 200MP có OIS ở tầm giá 399 euro",
+      "Màn hình AMOLED 5000 nit, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/04/29/moto-g87-launched-200mp-camera-android-16/"
+    ]
+  },
+  {
+    "id": "moto-edge-70-pro",
+    "b": "Motorola",
+    "n": "Moto Edge 70 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-04-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 8500 Extreme",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.8\" AMOLED, 1272x2772, 144Hz, 5200 nit",
+    "cam": [
+      "50MP chính, OIS",
+      "50MP góc siêu rộng",
+      "50MP tele periscope"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin silicon-carbon 6.500mAh, sạc 90W",
+      "Màn hình AMOLED 144Hz, độ sáng đỉnh 5.200 nit"
+    ],
+    "src": [
+      "https://www.gsmarena.com/motorola_edge_70_pro_5g-14620.php"
+    ]
+  },
+  {
+    "id": "moto-g37-power",
+    "b": "Motorola",
+    "n": "Moto G37 Power",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-04-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.67\" IPS LCD, 720x1604, 120Hz, 1050 nit",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "30W có dây, 6W sạc ngược có dây",
+    "ip": "",
+    "wt": 215,
+    "dim": "166.2 x 76.5 x 8.8 mm",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 7.000mAh dùng được hơn 2 ngày",
+      "Màn hình 120Hz giá phổ thông"
+    ],
+    "src": [
+      "https://www.gsmarena.com/motorola_moto_g37_power-14647.php"
     ]
   },
   {
@@ -5194,6 +5369,42 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Realme-Neo8-debuts-with-an-8-000mAh-battery-and-PC-Mode-to-take-on-handhelds.1210032.0.html"
+    ]
+  },
+  {
+    "id": "moto-x70-air-pro",
+    "b": "Motorola",
+    "n": "Moto X70 Air Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-01-20",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, Hello UX",
+    "chip": "Snapdragon 8 Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.8\" AMOLED, 1.5K, 165Hz, 6200 nit",
+    "cam": [
+      "50MP chính Sony LYT-828, OIS",
+      "50MP góc siêu rộng, AF",
+      "50MP tele 3x Sony LYT-600, OIS"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 5200,
+    "chg": "90W có dây, 50W không dây",
+    "ip": "IP68 / IP69",
+    "wt": 186,
+    "dim": "6.99 mm dày",
+    "net": "5G, Wi-Fi 7, NFC",
+    "col": "Đen mực, Vàng ngô đồng",
+    "hl": [
+      "Thân máy chỉ dày 6.99mm nhưng pin silicon-carbon 5.200mAh",
+      "Ba camera 50MP, sạc nhanh 90W; bản Trung Quốc của Motorola Signature"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/01/20/moto-x70-air-pro-price-specifications-revealed-before-launch/"
     ]
   },
   {
