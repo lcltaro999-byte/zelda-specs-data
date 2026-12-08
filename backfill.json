@@ -52,7 +52,8 @@
   {
     "brand": "Motorola",
     "year": 2026,
-    "status": "todo"
+    "status": "partial",
+    "left": 6
   },
   {
     "brand": "Nubia",

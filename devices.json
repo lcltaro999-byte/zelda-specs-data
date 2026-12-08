@@ -2472,6 +2472,43 @@
     ]
   },
   {
+    "id": "motorola-edge-2026",
+    "b": "Motorola",
+    "n": "Motorola Edge 2026",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-06-02",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 7450",
+    "ram": "8GB",
+    "rom": "128GB",
+    "scr": "6.3\" AMOLED, 2640x1216, 120Hz, HDR10+",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng/macro",
+      "10MP tele 3x"
+    ],
+    "fc": "50MP",
+    "vid": "4K",
+    "bat": 5000,
+    "chg": "60W có dây, 15W không dây",
+    "ip": "IP68/IP69",
+    "wt": 160.5,
+    "dim": "152.3 x 71.98 x 7.22 mm",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4, NFC",
+    "col": "Martini Olive",
+    "hl": [
+      "Thiết kế nhỏ gọn 6.3 inch, nhẹ 160g",
+      "Ba camera 50MP, tele 3x và kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/06/02/motorola-edge-2026-launched-specs-price/",
+      "https://www.91mobiles.com/motorola-edge-2026-5g-price-in-india"
+    ]
+  },
+  {
     "id": "huawei-nova-16-ultra",
     "b": "Huawei",
     "n": "Huawei nova 16 Ultra",
@@ -3055,6 +3092,39 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Xiaomi-17T-Pro.1310951.0.html"
+    ]
+  },
+  {
+    "id": "motorola-razr-ultra-2026",
+    "b": "Motorola",
+    "n": "Motorola Razr Ultra 2026",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-04-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "16GB",
+    "rom": "512GB",
+    "scr": "6.96\" AMOLED gập, 2992x1224; màn phụ 4.0\" AMOLED, 1272x1080",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 5000,
+    "chg": "68W có dây, 30W không dây, 5W ngược",
+    "ip": "",
+    "wt": 199,
+    "dim": "171.48 x 73.99 x 7.19 mm (mở)",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Điện thoại gập vỏ sò cao cấp màn hình 7 inch",
+      "Snapdragon 8 Elite, pin 5.000mAh sạc 68W"
+    ],
+    "src": [
+      "https://www.phonearena.com/phones/Motorola-Razr-Ultra-2026_id12916",
+      "https://www.notebookcheck.net/Premium-Foldable-has-hardly-any-innovations-yet-still-impresses-Motorola-Razr-Ultra-2026-Razr-70-Ultra-Smartphone-Review.1353565.0.html"
     ]
   },
   {
