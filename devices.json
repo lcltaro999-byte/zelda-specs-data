@@ -1,5 +1,39 @@
 [
   {
+    "id": "nubia-s3",
+    "b": "Nubia",
+    "n": "Nubia S3",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-12-03",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Unisoc T8300",
+    "ram": "4GB",
+    "rom": "128GB, hỗ trợ microSD tới 1TB",
+    "scr": "6.8\" TFT HD+, 720x1600, 120Hz",
+    "cam": [
+      "50MP chính f/1.8"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 5000,
+    "chg": "18W có dây",
+    "ip": "IPX4, IP6X",
+    "wt": 202,
+    "dim": "168 x 77 x 8.6 mm",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.4, NFC, FeliCa, jack 3.5mm",
+    "col": "Đen, Trắng, Tím",
+    "hl": [
+      "Máy giá rẻ chỉ khoảng 160-200 USD, bán tại Nhật qua Rakuten Mobile và Y!mobile",
+      "Pin 5.000mAh, màn 120Hz, giữ jack tai nghe 3.5mm"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Affordable-6-8-inch-120-Hz-phone-unveiled-with-5-000-mAh-battery-and-headphone-jack.1466248.0.html"
+    ]
+  },
+  {
     "id": "huawei-mate-90-air",
     "b": "Huawei",
     "n": "Huawei Mate 90 Air",
@@ -2329,6 +2363,42 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/07/05/moto-g77-power-full-specifications-revealed/"
+    ]
+  },
+  {
+    "id": "nubia-neo-5-gt-special-edition",
+    "b": "Nubia",
+    "n": "Nubia Neo 5 GT Special Edition",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-07-08",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, MyOS 16",
+    "chip": "MediaTek Dimensity 7400",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.8\" AMOLED, 1224x2720, 144Hz, 4500 nit",
+    "cam": [
+      "50MP chính",
+      "2MP phụ"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 6210,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Đen, Bạc",
+    "hl": [
+      "Tản nhiệt kép chất lỏng và quạt AquaCore",
+      "Pin 6.210mAh, sạc 80W, màn 144Hz"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/ZTE-launches-new-special-edition-gaming-smartphone-with-a-built-in-cooling-fan.1341390.0.html",
+      "https://www.zte.com.cn/global/about/news/nubia-Neo-5-GT-Special-Edition-Debuts-with-the-First-and-Only-Liquid-and-Air-Dual-Active-Cooling-System-in-Its-Class.html"
     ]
   },
   {
