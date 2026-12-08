@@ -1768,6 +1768,42 @@
     ]
   },
   {
+    "id": "galaxy-m47-5g",
+    "b": "Samsung",
+    "n": "Galaxy M47 5G",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-06-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, One UI 8.5",
+    "chip": "Snapdragon 6 Gen 3",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.7\" Super AMOLED, 1080x2340, 120Hz",
+    "cam": [
+      "50MP chính",
+      "5MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "12MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "45W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.2, NFC",
+    "col": "Đỏ Rogue, Xanh Blaze",
+    "hl": [
+      "Pin 6.000mAh sạc nhanh 45W",
+      "Màn hình Super AMOLED 120Hz, kính Gorilla Glass Victus+"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Samsung-officially-launches-new-Galaxy-M-series-phone-with-6-000mAh-battery.1330822.0.html"
+    ]
+  },
+  {
     "id": "vivo-x-fold6",
     "b": "vivo",
     "n": "vivo X Fold6",
@@ -3282,6 +3318,41 @@
     ],
     "src": [
       "https://www.mi.com/global/product/poco-x8-pro-max/specs/"
+    ]
+  },
+  {
+    "id": "galaxy-m17e-5g",
+    "b": "Samsung",
+    "n": "Galaxy M17e 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-03-17",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, One UI 8",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB",
+    "rom": "128GB",
+    "scr": "6.7\" LCD, HD+, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP đo độ sâu"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "25W có dây",
+    "ip": "IP54",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Bluetooth 5.3",
+    "col": "Xanh Blitz, Tím Vibe",
+    "hl": [
+      "Pin 6.000mAh, cập nhật phần mềm 6 năm",
+      "Màn hình 120Hz, kháng nước bụi IP54, có jack 3.5mm"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Samsung-launches-new-entry-level-smartphone-with-6-000-mAh-battery-and-6-years-of-updates.1252584.0.html"
     ]
   },
   {
