@@ -1490,6 +1490,41 @@
     ]
   },
   {
+    "id": "realme-16x-5g",
+    "b": "realme",
+    "n": "realme 16x 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-08-12",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, Realme UI 7",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB",
+    "rom": "128GB / 256GB",
+    "scr": "LCD, 720x1570, 144Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "45W có dây",
+    "ip": "IP65",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Nâu, Trắng",
+    "hl": [
+      "Pin 7.000mAh sạc nhanh 45W",
+      "Màn hình LCD 144Hz, chuẩn MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.androidpure.com/realme-16x-5g-india-launch-specs/",
+      "https://nokiamob.net/2026/08/12/realme-16x-5g-launched-in-india-massive-7000mah-battery-144hz-display/"
+    ]
+  },
+  {
     "id": "redmi-k100-pro-max",
     "b": "Xiaomi",
     "n": "Redmi K100 Pro Max",
