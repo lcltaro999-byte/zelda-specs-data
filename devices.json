@@ -3235,6 +3235,40 @@
     ]
   },
   {
+    "id": "motorola-moto-g37",
+    "b": "Motorola",
+    "n": "Motorola Moto G37",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-04-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB",
+    "rom": "64GB / 128GB / 256GB",
+    "scr": "6.67\" IPS LCD, 720x1604, 120Hz, HDR10",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5200,
+    "chg": "20W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "4G/5G, Wi-Fi",
+    "col": "",
+    "hl": [
+      "Màn hình 120Hz, pin 5.200mAh",
+      "Kính Gorilla Glass 7i, chuẩn MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.gsmarena.com/motorola_moto_g37-14646.php"
+    ]
+  },
+  {
     "id": "oneplus-ace-6-ultra",
     "b": "OnePlus",
     "n": "OnePlus Ace 6 Ultra",
@@ -3798,6 +3832,42 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Nord-6-OnePlus-reveals-price-and-features-of-new-mid-range-smartphone.1268799.0.html"
+    ]
+  },
+  {
+    "id": "motorola-moto-g-stylus-2026",
+    "b": "Motorola",
+    "n": "Motorola Moto G Stylus 2026",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-04-07",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Snapdragon 6 Gen 3",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.7\" AMOLED, 1220x2712, 120Hz, 5000 nit",
+    "cam": [
+      "50MP chính",
+      "13MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5200,
+    "chg": "68W có dây, 15W không dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, NFC",
+    "col": "",
+    "hl": [
+      "Bút stylus chủ động hỗ trợ lực nhấn và độ nghiêng",
+      "Màn hình AMOLED 120Hz, sạc nhanh 68W"
+    ],
+    "src": [
+      "https://www.androidheadlines.com/motorola-moto-g-stylus-2026-price",
+      "https://www.techtweak.tech/phones/motorola/moto-g-stylus-2026"
     ]
   },
   {
@@ -5582,6 +5652,42 @@
     ],
     "src": [
       "https://www.notebookcheck.net/OnePlus-Turbo-6V-now-official-to-surpass-Redmi-Note-15-Pro-Plus-with-9-000-mAh-battery-and-144-Hz-AMOLED-display.1199813.0.html"
+    ]
+  },
+  {
+    "id": "motorola-moto-g-power-2026",
+    "b": "Motorola",
+    "n": "Motorola Moto G Power 2026",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-01-08",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "8GB",
+    "rom": "128GB",
+    "scr": "6.8\" LCD, 1080x2388, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5200,
+    "chg": "30W có dây",
+    "ip": "IP68/IP69",
+    "wt": 208,
+    "dim": "166.6 x 77.1 x 8.7 mm",
+    "net": "5G, Wi-Fi, NFC",
+    "col": "Evening Blue, Cashmere",
+    "hl": [
+      "Pin 5.200mAh, màn hình 6.8 inch 120Hz",
+      "Camera selfie 32MP, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.tomsguide.com/phones/motorola-phones/motorola-moto-g-power-2026-review",
+      "https://www.phonearena.com/reviews/motorola-moto-g-power-2026-review_id7821"
     ]
   },
   {
