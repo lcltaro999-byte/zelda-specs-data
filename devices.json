@@ -2437,6 +2437,41 @@
     ]
   },
   {
+    "id": "nothing-phone-4b",
+    "b": "Nothing",
+    "n": "Nothing Phone (4b)",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-07-07",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, Nothing OS 4.1",
+    "chip": "Snapdragon 6 Gen 4",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.77\" LTPS AMOLED, 1080x2344, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "4K30",
+    "bat": 5200,
+    "chg": "33W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 6, Bluetooth 6.0, NFC",
+    "col": "Xanh, Đen, Trắng, Đỏ (chỉ Ấn Độ)",
+    "hl": [
+      "Giao diện Glyph Bar và nút Essential Key cho công cụ AI",
+      "Pin 5.200mAh (bản Ấn Độ 6.000mAh), cam kết 3 năm cập nhật Android"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Nothing-Phone-4b-launches-with-a-120Hz-AMOLED-display-Snapdragon-processor-and-up-to-a-6-000mAh-battery.1336537.0.html"
+    ]
+  },
+  {
     "id": "oppo-k15",
     "b": "OPPO",
     "n": "OPPO K15",
@@ -5253,6 +5288,78 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/03/05/realme-narzo-power-launched-price-specifications/"
+    ]
+  },
+  {
+    "id": "nothing-phone-4a-pro",
+    "b": "Nothing",
+    "n": "Nothing Phone (4a) Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-03-05",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, Nothing OS 4.1",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.83\" AMOLED, 1260x2800, 144Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele 3.5x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5080,
+    "chg": "50W có dây",
+    "ip": "IP65",
+    "wt": 210,
+    "dim": "163.6 x 76.6 x 7.9 mm",
+    "net": "5G, Wi-Fi 6E, Bluetooth 5.4, NFC, eSIM",
+    "col": "",
+    "hl": [
+      "Màn hình AMOLED 6,83 inch 144Hz, kính Gorilla Glass 7i",
+      "Camera tele 3,5x và thân máy mỏng 7,9mm"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Nothing-Phone-4a-Pro.1251537.0.html"
+    ]
+  },
+  {
+    "id": "nothing-phone-4a",
+    "b": "Nothing",
+    "n": "Nothing Phone (4a)",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-03-05",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, Nothing OS 4.1",
+    "chip": "Snapdragon 7s Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" AMOLED, 1224x2720, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele 3.5x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5080,
+    "chg": "50W có dây",
+    "ip": "IP64",
+    "wt": 204.5,
+    "dim": "163.9 x 77.5 x 8.5 mm",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4, NFC",
+    "col": "",
+    "hl": [
+      "Thiết kế trong suốt đặc trưng, màn AMOLED 120Hz",
+      "Camera tele 3,5x có OIS, sạc nhanh 50W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Nothing-Phone-4a.1247711.0.html"
     ]
   },
   {
