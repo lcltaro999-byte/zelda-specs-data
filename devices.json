@@ -3107,6 +3107,42 @@
     ]
   },
   {
+    "id": "lenovo-legion-y70-2026",
+    "b": "Lenovo",
+    "n": "Lenovo Legion Y70 (2026)",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-05-19",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16",
+    "chip": "Snapdragon 8 Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.8\" LTPO AMOLED, 144Hz, 7000 nits",
+    "cam": [
+      "50MP chính (Sony LYT-710, OIS)",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 224,
+    "dim": "",
+    "net": "5G, eSIM, Dual SIM",
+    "col": "Trắng, Đen",
+    "hl": [
+      "Pin 8.000mAh, sạc nhanh 90W có hỗ trợ bypass charging",
+      "Màn hình 144Hz độ sáng đỉnh 7.000 nits, tản nhiệt VC"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Lenovo-revives-its-Legion-gaming-smartphone-series-with-the-Y70-2026.1300449.0.html",
+      "https://www.gsmarena.com/lenovo_legion_y70_5g_(2026)-14666.php"
+    ]
+  },
+  {
     "id": "red-magic-11s-pro",
     "b": "Nubia",
     "n": "Red Magic 11S Pro",
@@ -4602,6 +4638,71 @@
     ]
   },
   {
+    "id": "lenovo-legion-y700-gen-5",
+    "b": "Lenovo",
+    "n": "Lenovo Legion Y700 Gen 5",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-03-18",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "16GB / 24GB",
+    "rom": "512GB / 1TB",
+    "scr": "8.8\" 3K, 3040x1904, 165Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 9000,
+    "chg": "2 cổng USB-C",
+    "ip": "",
+    "wt": 360,
+    "dim": "",
+    "net": "Wi-Fi, USB-C kép",
+    "col": "",
+    "hl": [
+      "Snapdragon 8 Elite Gen 5, tản nhiệt lỏng Coldfront",
+      "Bản Trung Quốc có RAM/ROM cao hơn bản quốc tế (tới 24GB/1TB)"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Lenovo-launches-new-compact-gaming-tablet-with-more-memory-than-its-global-counterpart.1253475.0.html",
+      "https://www.gizmochina.com/2026/03/04/lenovo-confirms-xiaoxin-pro-13-and-legion-y700-2026-launch-date-here-are-the-specs-we-know/"
+    ]
+  },
+  {
+    "id": "lenovo-xiaoxin-pad-pro-13",
+    "b": "Lenovo",
+    "n": "Lenovo Xiaoxin Pad Pro 13",
+    "t": "t",
+    "seg": "u",
+    "a": "2026-03-18",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "",
+    "rom": "",
+    "scr": "13\" 3.5K PureSight Pro",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 10200,
+    "chg": "45W",
+    "ip": "",
+    "wt": 0,
+    "dim": "6.2 mm dày",
+    "net": "Wi-Fi",
+    "col": "",
+    "hl": [
+      "Loa JBL 4 loa, Dolby Vision và Dolby Atmos",
+      "Hỗ trợ bàn phím 2-in-1 và bút Lenovo Tab Pen Plus"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/03/04/lenovo-confirms-xiaoxin-pro-13-and-legion-y700-2026-launch-date-here-are-the-specs-we-know/"
+    ]
+  },
+  {
     "id": "oppo-find-n6",
     "b": "OPPO",
     "n": "OPPO Find N6",
@@ -5186,6 +5287,39 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Poco-X8-Pro-The-new-Yellow-Edition-combines-racing-design-with-high-end-technology.1310336.0.html"
+    ]
+  },
+  {
+    "id": "lenovo-legion-tab-gen-5",
+    "b": "Lenovo",
+    "n": "Lenovo Legion Tab Gen 5",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-03",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "8.8\" 3K, 3040x1904, 165Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 9000,
+    "chg": "2 cổng USB-C",
+    "ip": "",
+    "wt": 360,
+    "dim": "",
+    "net": "Wi-Fi, USB-C kép",
+    "col": "",
+    "hl": [
+      "Bản quốc tế của Legion Y700 Gen 5, ra mắt tại MWC 2026",
+      "Màn 8.8 inch 165Hz, pin 9.000mAh"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Lenovo-launches-new-compact-gaming-tablet-with-more-memory-than-its-global-counterpart.1253475.0.html",
+      "https://www.gizmochina.com/2026/03/04/lenovo-confirms-xiaoxin-pro-13-and-legion-y700-2026-launch-date-here-are-the-specs-we-know/"
     ]
   },
   {

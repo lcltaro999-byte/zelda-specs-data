@@ -67,7 +67,8 @@
   {
     "brand": "Lenovo",
     "year": 2026,
-    "status": "todo"
+    "status": "partial",
+    "left": 2
   },
   {
     "brand": "ZTE",
