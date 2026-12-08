@@ -419,6 +419,40 @@
     ]
   },
   {
+    "id": "ipad-mini-a20-pro",
+    "b": "Apple",
+    "n": "iPad mini A20 Pro",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-10-26",
+    "vn": "",
+    "cn": false,
+    "os": "iPadOS 27.2",
+    "chip": "Apple A20 Pro",
+    "ram": "12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "8.5\" OLED Super Retina XDR, 2316x1512, 60Hz",
+    "cam": [
+      "12MP chính"
+    ],
+    "fc": "12MP",
+    "vid": "4K60",
+    "bat": 0,
+    "chg": "35W có dây",
+    "ip": "IP67",
+    "wt": 254,
+    "dim": "195 x 133 x 5.3 mm",
+    "net": "Wi-Fi 7, Bluetooth 6, 5G (bản Cellular), Touch ID",
+    "col": "Midnight, Starlight",
+    "hl": [
+      "Chip A20 Pro với 12GB RAM, lần đầu iPad mini dùng màn hình OLED.",
+      "Hỗ trợ Apple Pencil Pro và kháng nước, bụi IP67."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/IPad_Mini_(A20_Pro)"
+    ]
+  },
+  {
     "id": "honor-win-2",
     "b": "Honor",
     "n": "Honor Win 2",
@@ -1199,6 +1233,43 @@
     "src": [
       "https://www.gizmochina.com/2026/09/21/vivo-x500-pro-and-x500-pro-max-debut-as-worlds-first-phones-with-2nm-dimensity-9600-pro/",
       "https://www.notebookcheck.net/Vivo-X500-Pro-series-launches-with-new-flagship-SoC-tweaked-Zeiss-camera-setup-and-up-to-8-000mAh-battery.1404721.0.html"
+    ]
+  },
+  {
+    "id": "iphone-duo",
+    "b": "Apple",
+    "n": "iPhone Duo",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-09-09",
+    "vn": "",
+    "cn": false,
+    "os": "iOS 27.1",
+    "chip": "Apple A20 Pro",
+    "ram": "12GB",
+    "rom": "256GB / 512GB / 1TB / 2TB",
+    "scr": "7.6\" màn hình gập trong + 5.4\" màn hình ngoài, ProMotion, 3000 nits",
+    "cam": [
+      "48MP chính",
+      "48MP góc siêu rộng",
+      "12MP tele 2x"
+    ],
+    "fc": "12MP",
+    "vid": "4K120",
+    "bat": 4883,
+    "chg": "Sạc nhanh USB-C 60W (50% trong 20 phút), MagSafe và Qi2 không dây",
+    "ip": "IP68",
+    "wt": 254,
+    "dim": "117.8 x 84.1 x 11.3 mm (gập); 117.8 x 164.6 x 5.2 mm (mở)",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, vệ tinh",
+    "col": "Night Sky, Star White",
+    "hl": [
+      "iPhone gập đầu tiên của Apple với màn hình trong 7.6 inch.",
+      "Chip A20 Pro 2nm, RAM 12GB, Touch ID cạnh bên."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/IPhone_Duo",
+      "https://en.wikipedia.org/wiki/List_of_iPhone_models"
     ]
   },
   {
@@ -4171,6 +4242,109 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/03/04/vivo-x300-fe-launched-price-specifications/"
+    ]
+  },
+  {
+    "id": "iphone-17e",
+    "b": "Apple",
+    "n": "iPhone 17e",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-03-02",
+    "vn": "",
+    "cn": false,
+    "os": "iOS 26.3",
+    "chip": "Apple A19",
+    "ram": "8GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.1\" OLED Super Retina XDR, 1200 nits",
+    "cam": [
+      "48MP chính, zoom quang học 2x"
+    ],
+    "fc": "12MP",
+    "vid": "4K60",
+    "bat": 4005,
+    "chg": "30W có dây, MagSafe/Qi2 15W không dây",
+    "ip": "IP68",
+    "wt": 169,
+    "dim": "146.7 x 71.5 x 7.8 mm",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.3",
+    "col": "Đen, Trắng, Hồng nhạt",
+    "hl": [
+      "Chip A19 và modem C1X, bộ nhớ khởi điểm 256GB.",
+      "Hỗ trợ MagSafe và kháng nước IP68."
+    ],
+    "src": [
+      "https://www.apple.com/newsroom/2026/03/apple-introduces-iphone-17e/",
+      "https://en.wikipedia.org/wiki/IPhone_17e"
+    ]
+  },
+  {
+    "id": "ipad-air-13-m4",
+    "b": "Apple",
+    "n": "iPad Air 13 M4",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-03-02",
+    "vn": "",
+    "cn": false,
+    "os": "iPadOS 26",
+    "chip": "Apple M4",
+    "ram": "12GB",
+    "rom": "128GB / 256GB / 512GB / 1TB",
+    "scr": "13\" Liquid Retina, 2732x2048, 600 nits",
+    "cam": [
+      "12MP chính"
+    ],
+    "fc": "12MP",
+    "vid": "",
+    "bat": 0,
+    "chg": "",
+    "ip": "",
+    "wt": 616,
+    "dim": "",
+    "net": "Wi-Fi 7, Bluetooth 6, 5G (bản Cellular)",
+    "col": "",
+    "hl": [
+      "Chip M4 và 12GB RAM, nhanh hơn khoảng 30% so với bản M3.",
+      "Hỗ trợ Apple Pencil Pro và Wi-Fi 7."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/IPad_Air_(8th_generation)"
+    ]
+  },
+  {
+    "id": "ipad-air-11-m4",
+    "b": "Apple",
+    "n": "iPad Air 11 M4",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-03-02",
+    "vn": "",
+    "cn": false,
+    "os": "iPadOS 26",
+    "chip": "Apple M4",
+    "ram": "12GB",
+    "rom": "128GB / 256GB / 512GB / 1TB",
+    "scr": "11\" Liquid Retina, 2360x1640, 500 nits",
+    "cam": [
+      "12MP chính"
+    ],
+    "fc": "12MP",
+    "vid": "",
+    "bat": 0,
+    "chg": "",
+    "ip": "",
+    "wt": 464,
+    "dim": "",
+    "net": "Wi-Fi 7, Bluetooth 6, 5G (bản Cellular)",
+    "col": "",
+    "hl": [
+      "Chip M4 và 12GB RAM, nhanh hơn khoảng 30% so với bản M3.",
+      "Hỗ trợ Apple Pencil Pro và Wi-Fi 7."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/IPad_Air_(8th_generation)"
     ]
   },
   {
