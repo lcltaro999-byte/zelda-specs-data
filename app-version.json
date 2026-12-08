@@ -1,9 +1,11 @@
 {
-  "code": 5,
-  "version": "1.4",
+  "code": 6,
+  "version": "1.5",
   "size": "3,8 MB",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-specs-data/main/Zelda-Specs.apk",
   "notes": [
+    "Cập nhật ngay trong app: tải bản mới có hiện %, không cần mở trình duyệt",
+    "Tải xong tự mở trình cài đặt, chỉ cần bấm Cài đặt",
     "Gửi ảnh thông số máy (dọc 9:16 hoặc vuông) cho khách qua Zalo",
     "Tư vấn chọn máy theo nhu cầu: chụp ảnh, game, pin, sạc, zoom…",
     "Lịch máy sắp ra mắt, bấm chuông để được nhắc",
