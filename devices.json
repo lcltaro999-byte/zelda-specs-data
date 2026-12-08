@@ -492,6 +492,40 @@
     ]
   },
   {
+    "id": "realme-p4s-lite",
+    "b": "realme",
+    "n": "realme P4s Lite",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-10-05",
+    "vn": "",
+    "cn": false,
+    "os": "Realme UI (Android)",
+    "chip": "Unisoc T7250",
+    "ram": "4GB",
+    "rom": "64GB / 128GB",
+    "scr": "6.75\" LCD, 1570x720, 120Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "1080p30",
+    "bat": 7000,
+    "chg": "15W có dây",
+    "ip": "IP64",
+    "wt": 215,
+    "dim": "166.5 x 78.2 x 9 mm",
+    "net": "4G, Wi-Fi 5, Bluetooth 5.2, USB-C, jack 3.5mm",
+    "col": "Đen, Bạc",
+    "hl": [
+      "Pin 7.000mAh dung lượng lớn",
+      "Màn hình 120Hz, kháng bụi nước IP64"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/10/05/realme-p4s-lite-launched-price-specifications/"
+    ]
+  },
+  {
     "id": "poco-c95-pro",
     "b": "Xiaomi",
     "n": "POCO C95 Pro",
@@ -1382,6 +1416,41 @@
     "src": [
       "https://www.phonearena.com/news/the-samsung-galaxy-s26-fe-is-now-official-and-its-price-ends-the-fes-best-streak_id182870",
       "https://www.notebookcheck.net/Samsung-officially-confirms-Galaxy-Tab-S12-and-Galaxy-S26-FE.1355643.0.html"
+    ]
+  },
+  {
+    "id": "realme-c100i",
+    "b": "realme",
+    "n": "realme C100i",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-08-27",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, Realme UI 6.0",
+    "chip": "Unisoc T7250",
+    "ram": "4GB",
+    "rom": "64GB",
+    "scr": "6.8\" LCD, HD+, 120Hz",
+    "cam": [
+      "8MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "15W có dây",
+    "ip": "IP64",
+    "wt": 210,
+    "dim": "166.5 x 78.2 x 8.7 mm",
+    "net": "4G",
+    "col": "Đen, Bạc",
+    "hl": [
+      "Pin 6.500mAh, đạt chuẩn bền MIL-STD-810H",
+      "Màn hình 120Hz giá rẻ"
+    ],
+    "src": [
+      "https://gadgets.beebom.com/news/realme-c100i-launched-in-india-key-specs-price-sale-date",
+      "https://www.croma.com/unboxed/realme-c100i-launched-india-price-specifications"
     ]
   },
   {
