@@ -1837,6 +1837,41 @@
     ]
   },
   {
+    "id": "sony-xperia-10-viii",
+    "b": "Sony",
+    "n": "Sony Xperia 10 VIII",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-08-25",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Snapdragon 6 Gen 3",
+    "ram": "8GB",
+    "rom": "128GB, hỗ trợ microSD",
+    "scr": "6.1\" OLED, 1080x2340, 120Hz",
+    "cam": [
+      "50MP chính",
+      "13MP góc siêu rộng"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5000,
+    "chg": "30W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Trắng, Xám, Tím lilac",
+    "hl": [
+      "Màn hình OLED 120Hz sáng hơn khoảng 50% so với Xperia 10 VII",
+      "Cam kết 4 bản nâng cấp Android và vá bảo mật đến 2032"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Sony-launches-new-midrange-smartphone-with-minor-upgrades-and-wild-price.1377773.0.html"
+    ]
+  },
+  {
     "id": "iqoo-z11s",
     "b": "vivo",
     "n": "iQOO Z11S",
@@ -3383,6 +3418,42 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/05/27/red-magic-11s-pro-launched-globally-specs-price/"
+    ]
+  },
+  {
+    "id": "sony-xperia-1-viii",
+    "b": "Sony",
+    "n": "Sony Xperia 1 VIII",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-05-13",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "",
+    "rom": "256GB / 1TB",
+    "scr": "6.5\" OLED, 1080x2340, 120Hz",
+    "cam": [
+      "48MP chính",
+      "48MP góc siêu rộng",
+      "48MP tele"
+    ],
+    "fc": "12MP",
+    "vid": "",
+    "bat": 5000,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "4 màu, thiết kế ORE",
+    "hl": [
+      "Ba camera 48MP, cảm biến tele lớn gấp 4 lần Xperia 1 VII",
+      "Giữ jack tai nghe 3.5mm, nút chụp riêng, pin 5.000mAh"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Sony-Xperia-1-VIII-launches-with-multiple-camera-improvements-and-multi-day-battery-life.1295007.0.html"
     ]
   },
   {
