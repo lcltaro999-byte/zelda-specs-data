@@ -1948,6 +1948,40 @@
     ]
   },
   {
+    "id": "realme-p4r",
+    "b": "realme",
+    "n": "realme P4R 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-06-10",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.8\" LCD, 720x1570, 144Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "45W có dây",
+    "ip": "IP65",
+    "wt": 224,
+    "dim": "166.4 x 78.2 x 8.8 mm",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.3",
+    "col": "Lavender Glare, Titanium Glare, Silver Glare",
+    "hl": [
+      "Pin 8.000mAh sạc nhanh 45W",
+      "Màn 6.8 inch 144Hz, chuẩn MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/06/10/realme-p4r-5g-launched-india-price-specifications/"
+    ]
+  },
+  {
     "id": "huawei-nova-16-ultra",
     "b": "Huawei",
     "n": "Huawei nova 16 Ultra",
@@ -2368,6 +2402,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/05/25/honor-600-vitality-600-super-600-pro-launched-china/"
+    ]
+  },
+  {
+    "id": "realme-16t",
+    "b": "realme",
+    "n": "realme 16T 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-05-22",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, realme UI 7",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.8\" LCD, 144Hz",
+    "cam": [
+      "50MP chính",
+      "2MP phụ"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "45W có dây",
+    "ip": "IP69",
+    "wt": 224,
+    "dim": "dày dưới 9 mm",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 8.000mAh dùng tới 3 ngày",
+      "Màn 144Hz, kháng nước bụi IP69, chuẩn quân đội"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/05/22/realme-16t-5g-india-launch-8000mah-battery-price-specs/"
     ]
   },
   {
@@ -2939,6 +3008,42 @@
     ]
   },
   {
+    "id": "realme-16",
+    "b": "realme",
+    "n": "realme 16 5G",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-04-02",
+    "vn": "2026-01-29",
+    "cn": false,
+    "os": "Android 15, realme UI 7",
+    "chip": "MediaTek Dimensity 6400 Turbo",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.57\" AMOLED, 1080x2372, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP đơn sắc"
+    ],
+    "fc": "50MP",
+    "vid": "1080p",
+    "bat": 7000,
+    "chg": "60W có dây",
+    "ip": "IP66/IP68/IP69",
+    "wt": 183,
+    "dim": "158.3 x 75.1 x 8.1 mm",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4",
+    "col": "White Swan, Black Cloud",
+    "hl": [
+      "Pin 7.000mAh, sạc 60W, kháng nước IP69",
+      "Màn AMOLED 120Hz, selfie 50MP"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/04/02/realme-16-5g-launched-specs-price/",
+      "https://www.gizmochina.com/2026/01/30/realme-16-5g-series-launch-vietnam/"
+    ]
+  },
+  {
     "id": "oppo-k15-pro",
     "b": "OPPO",
     "n": "OPPO K15 Pro",
@@ -3250,6 +3355,40 @@
     ]
   },
   {
+    "id": "realme-p4-lite",
+    "b": "realme",
+    "n": "realme P4 Lite 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-03-19",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, realme UI 7",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB",
+    "rom": "64GB / 128GB",
+    "scr": "6.8\" IPS LCD, 720x1570, 144Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "1080p30",
+    "bat": 7000,
+    "chg": "15W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.3",
+    "col": "",
+    "hl": [
+      "Pin 7.000mAh, màn 144Hz giá rẻ",
+      "Chuẩn MIL-STD-810H, có jack tai nghe 3.5mm"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/03/19/realme-p4-lite-5g-india-launch-price-specs/"
+    ]
+  },
+  {
     "id": "oppo-find-n6",
     "b": "OPPO",
     "n": "OPPO Find N6",
@@ -3389,6 +3528,106 @@
     "src": [
       "https://m.gsmarena.com/iqoo_z11x_5g_is_here_with_dimensity_7400_turbo_soc_and_7200mah_battery_-news-71923.php",
       "https://www.notebookcheck.net/Vivo-iQOO-Z11x.1304686.0.html"
+    ]
+  },
+  {
+    "id": "realme-note-80",
+    "b": "realme",
+    "n": "realme Note 80",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-03-09",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, realme UI",
+    "chip": "Unisoc T7250",
+    "ram": "4GB",
+    "rom": "64GB / 128GB",
+    "scr": "6.74\" LCD, 720x1600, 90Hz",
+    "cam": [
+      "8MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "1080p30",
+    "bat": 6300,
+    "chg": "15W có dây",
+    "ip": "IP54",
+    "wt": 197,
+    "dim": "dày 7.94 mm",
+    "net": "4G, Wi-Fi 5, Bluetooth 5.2",
+    "col": "Glacier Blue, Storm Black",
+    "hl": [
+      "Pin 6.300mAh, thân mỏng 7.94mm",
+      "Chuẩn MIL-STD-810H, có jack tai nghe 3.5mm"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/03/09/realme-note-80-launched-specs-price/"
+    ]
+  },
+  {
+    "id": "realme-c83",
+    "b": "realme",
+    "n": "realme C83",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-03-07",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, realme UI 7",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB",
+    "rom": "64GB / 128GB",
+    "scr": "6.8\" IPS LCD, 720x1570, 144Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "15W có dây",
+    "ip": "IP64",
+    "wt": 212,
+    "dim": "166.3 x 78.1 x 8.4 mm",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.3",
+    "col": "Blooming Purple, Sprouting Green",
+    "hl": [
+      "Pin 7.000mAh, màn 6.8 inch 144Hz",
+      "Có jack tai nghe 3.5mm, chuẩn MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/03/07/realme-c83-5g-launched-7000mah-battery-dimensity-6300-144hz-display-price/"
+    ]
+  },
+  {
+    "id": "realme-narzo-power",
+    "b": "realme",
+    "n": "realme Narzo Power",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-03-05",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, realme UI 7",
+    "chip": "MediaTek Dimensity 7400 Ultra",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.8\" AMOLED cong, 144Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 10001,
+    "chg": "80W có dây, 27W sạc ngược",
+    "ip": "IP66/IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Titan Silver, Titan Blue",
+    "hl": [
+      "Pin khổng lồ 10.001mAh sạc nhanh 80W",
+      "Màn AMOLED cong 144Hz, chip AI HyperVision+"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/03/05/realme-narzo-power-launched-price-specifications/"
     ]
   },
   {
@@ -3743,6 +3982,42 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Xiaomi-Redmi-Turbo-5-Max-Reviews-and-Specs.1390241.0.html"
+    ]
+  },
+  {
+    "id": "realme-neo8",
+    "b": "realme",
+    "n": "realme Neo8",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-01-22",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8 Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 1TB",
+    "scr": "6.78\" OLED, 1.5K, 165Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "50MP tele 3.5x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "80W có dây",
+    "ip": "IP66/IP68/IP69",
+    "wt": 0,
+    "dim": "dày 8.3 mm",
+    "net": "5G",
+    "col": "Cyber Purple, Origin White, Mecha Gray",
+    "hl": [
+      "Pin 8.000mAh silicon-carbon sạc 80W",
+      "Snapdragon 8 Gen 5, màn 165Hz, lưng trong suốt có đèn RGB"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Realme-Neo8-debuts-with-an-8-000mAh-battery-and-PC-Mode-to-take-on-handhelds.1210032.0.html"
     ]
   },
   {
@@ -4132,6 +4407,113 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Poco-M8-Pro-5G-Xiaomi-s-new-midrange-smartphone-debuts-with-6-500-mAh-battery-and-120-Hz-AMOLED-display.1199031.0.html"
+    ]
+  },
+  {
+    "id": "realme-16-pro-plus",
+    "b": "realme",
+    "n": "realme 16 Pro+",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-01-06",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, realme UI 7",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.8\" AMOLED, 1280x2800, 144Hz",
+    "cam": [
+      "200MP chính",
+      "50MP tele 3.5x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "4K60",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "ip": "IP68/IP69",
+    "wt": 203,
+    "dim": "162.5 x 76.3 x 8.5 mm",
+    "net": "5G, Wi-Fi 6, NFC, hồng ngoại",
+    "col": "Master Gold, Pebble Grey, Hồng",
+    "hl": [
+      "Camera chính 200MP kèm tele 3.5x",
+      "Pin 7.000mAh sạc nhanh 80W, màn 144Hz"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Mega-phone-bargain-or-pretty-dazzler-Realme-16-Pro-smartphone-review.1293925.0.html",
+      "https://www.gizmochina.com/2025/12/17/realme-16-pro-plus-tenaa-listing-specifications/"
+    ]
+  },
+  {
+    "id": "realme-16-pro",
+    "b": "realme",
+    "n": "realme 16 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01-06",
+    "vn": "2026-01-29",
+    "cn": false,
+    "os": "Android 16, realme UI 7",
+    "chip": "MediaTek Dimensity 7300 Max",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" AMOLED, 1272x2772, 144Hz",
+    "cam": [
+      "200MP chính, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "4K30",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "ip": "IP68/IP69",
+    "wt": 192,
+    "dim": "162.6 x 77.6 x 7.75 mm",
+    "net": "5G, Wi-Fi 6, NFC",
+    "col": "Purple Orchid, Gray Gravel",
+    "hl": [
+      "Camera chính 200MP có OIS, selfie 50MP",
+      "Pin 7.000mAh, sạc 80W, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/01/30/realme-16-5g-series-launch-vietnam/",
+      "https://www.notebookcheck.net/Realme-16-Pro.1238090.0.html"
+    ]
+  },
+  {
+    "id": "realme-pad-3",
+    "b": "realme",
+    "n": "realme Pad 3",
+    "t": "t",
+    "seg": "m",
+    "a": "2026-01-06",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, realme UI 7",
+    "chip": "MediaTek Dimensity 7300-Max",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "11.61\" LCD, 2800x2000, 120Hz",
+    "cam": [
+      "8MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 12200,
+    "chg": "45W có dây",
+    "ip": "",
+    "wt": 578,
+    "dim": "255.6 x 187.0 x 6.6 mm",
+    "net": "Wi-Fi, 5G (bản 5G), Bluetooth 5.4",
+    "col": "",
+    "hl": [
+      "Pin 12.200mAh, màn 2.8K 120Hz",
+      "Hỗ trợ bút cảm ứng, khe microSD, loa 4 chiều"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/01/06/realme-pad-3-india-launch-price-specifications/"
     ]
   },
   {
