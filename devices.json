@@ -282,6 +282,41 @@
     ]
   },
   {
+    "id": "red-magic-12-pro",
+    "b": "Nubia",
+    "n": "Red Magic 12 Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-11-03",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17, Red Magic OS 12",
+    "chip": "Snapdragon 8 Elite Extreme Gen 6 + RedCore R5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.85\" OLED BOE X11, 1216x2688, 185Hz",
+    "cam": [
+      "50MP chính OIS",
+      "50MP góc siêu rộng"
+    ],
+    "fc": "16MP (dưới màn hình)",
+    "vid": "",
+    "bat": 8400,
+    "chg": "80W có dây, 80W không dây",
+    "ip": "IP68/IP69",
+    "wt": 223,
+    "dim": "163.03 x 75.96 x 8.55 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC",
+    "col": "Nightfreeze, Subzero, Skyfrost",
+    "hl": [
+      "Chip Snapdragon 8 Elite Extreme Gen 6 tiến trình 2nm, quạt tản nhiệt 25.500 vòng/phút",
+      "Pin 8400mAh, màn hình 185Hz sáng cực đại 5000 nit"
+    ],
+    "src": [
+      "https://global.redmagic.gg/pages/redmagic-12-pro-launch"
+    ]
+  },
+  {
     "id": "motorola-signature-27",
     "b": "Motorola",
     "n": "Motorola Signature 27",
@@ -872,6 +907,41 @@
     ],
     "src": [
       "https://www.gsmarena.com/motorola_moto_g47_power-15023.php"
+    ]
+  },
+  {
+    "id": "red-magic-12-pro-plus",
+    "b": "Nubia",
+    "n": "Red Magic 12 Pro+",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-10",
+    "vn": "",
+    "cn": true,
+    "os": "Red Magic OS 12",
+    "chip": "Snapdragon 8 Elite Extreme Gen 6 + RedCore R5",
+    "ram": "",
+    "rom": "",
+    "scr": "6.85\" OLED BOE X11, 1.5K, 185Hz, không khuyết",
+    "cam": [
+      "Camera chính",
+      "Camera góc siêu rộng"
+    ],
+    "fc": "Camera ẩn dưới màn hình",
+    "vid": "",
+    "bat": 8400,
+    "chg": "120W có dây, 80W không dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, NFC",
+    "col": "",
+    "hl": [
+      "Màn hình toàn diện không khuyết 185Hz, sáng cực đại 5000 nit",
+      "Tản nhiệt kép: quạt 25.500 vòng/phút và tản nhiệt nước"
+    ],
+    "src": [
+      "https://www.ifanr.com/1686916"
     ]
   },
   {
@@ -3037,6 +3107,41 @@
     ]
   },
   {
+    "id": "red-magic-11s-pro",
+    "b": "Nubia",
+    "n": "Red Magic 11S Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-05-18",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, Red Magic OS 11.5",
+    "chip": "Snapdragon 8 Elite Gen 5 Leading Version + RedCore R4",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.85\" OLED 1.5K, 144Hz",
+    "cam": [
+      "50MP chính OIS",
+      "50MP góc siêu rộng"
+    ],
+    "fc": "16MP (dưới màn hình)",
+    "vid": "",
+    "bat": 7500,
+    "chg": "80W có dây, 80W không dây",
+    "ip": "IPX8",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Nightfreeze, Subzero",
+    "hl": [
+      "Snapdragon 8 Elite Gen 5 bản Leading xung nhịp tới 4,74GHz",
+      "Tản nhiệt nước AquaCore và quạt 24.000 vòng/phút"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/05/27/red-magic-11s-pro-launched-globally-specs-price/"
+    ]
+  },
+  {
     "id": "oneplus-nord-ce6",
     "b": "OnePlus",
     "n": "OnePlus Nord CE6",
@@ -4775,6 +4880,106 @@
     ]
   },
   {
+    "id": "nubia-neo-5-gt",
+    "b": "Nubia",
+    "n": "Nubia Neo 5 GT",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-03-04",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "MediaTek Dimensity 7400",
+    "ram": "",
+    "rom": "",
+    "scr": "6.8\" AMOLED, 1.5K, 144Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 6210,
+    "chg": "80W có dây (EU 45W)",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "3 màu",
+    "hl": [
+      "Quạt tản nhiệt tích hợp trong tầm giá",
+      "Màn hình AMOLED 144Hz sáng cực đại 4500 nit"
+    ],
+    "src": [
+      "https://www.nubia.com/en/news/nubia-neo-5-series-launches-at-mwc-barcelona-2026-with-the-only-built-in-fan-in-its-class.html"
+    ]
+  },
+  {
+    "id": "nubia-neo-5",
+    "b": "Nubia",
+    "n": "Nubia Neo 5",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-03-04",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Unisoc T9300",
+    "ram": "8GB",
+    "rom": "256GB",
+    "scr": "6.8\"",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 6050,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "3 màu",
+    "hl": [
+      "Giá từ 299 euro",
+      "Pin 6050mAh"
+    ],
+    "src": [
+      "https://www.nubia.com/en/news/nubia-neo-5-series-launches-at-mwc-barcelona-2026-with-the-only-built-in-fan-in-its-class.html"
+    ]
+  },
+  {
+    "id": "nubia-neo-5-max",
+    "b": "Nubia",
+    "n": "Nubia Neo 5 Max",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-03-04",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "",
+    "ram": "",
+    "rom": "",
+    "scr": "7.5\"",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 0,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Màn hình lớn 7,5 inch cho giải trí",
+      "Thuộc dòng Neo 5 ra mắt tại MWC 2026"
+    ],
+    "src": [
+      "https://www.nubia.com/en/news/nubia-neo-5-series-launches-at-mwc-barcelona-2026-with-the-only-built-in-fan-in-its-class.html"
+    ]
+  },
+  {
     "id": "iphone-17e",
     "b": "Apple",
     "n": "iPhone 17e",
@@ -5405,6 +5610,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/01/20/moto-x70-air-pro-price-specifications-revealed-before-launch/"
+    ]
+  },
+  {
+    "id": "red-magic-11-air",
+    "b": "Nubia",
+    "n": "Red Magic 11 Air",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-01-20",
+    "vn": "",
+    "cn": false,
+    "os": "Red Magic OS 11",
+    "chip": "Snapdragon 8 Elite + RedCore R4",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.85\" OLED, 1216x2688, 144Hz",
+    "cam": [
+      "50MP chính OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "ip": "IP54",
+    "wt": 207,
+    "dim": "163.82 x 76.54 x 7.85 mm",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4, NFC",
+    "col": "Black Phantom, White Prism",
+    "hl": [
+      "Mỏng 7,85mm nhưng vẫn có quạt tản nhiệt chủ động",
+      "Pin 7000mAh, màn hình 144Hz sáng 1800 nit"
+    ],
+    "src": [
+      "https://global.redmagic.gg/pages/redmagic-11-air-specs"
     ]
   },
   {
