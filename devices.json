@@ -1976,6 +1976,40 @@
     ]
   },
   {
+    "id": "oneplus-n6",
+    "b": "OnePlus",
+    "n": "OnePlus N6",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-06-30",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OxygenOS 16",
+    "chip": "MediaTek Dimensity 6360 Apex",
+    "ram": "4GB / 6GB",
+    "rom": "128GB",
+    "scr": "6.8\" IPS LCD, 720x1570, 120Hz, 1200 nit",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "45W có dây",
+    "ip": "IP65",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 8.000mAh sạc nhanh 45W, dùng khoảng 3 ngày",
+      "Chuẩn bền MIL-STD-810H, hỗ trợ thẻ microSD"
+    ],
+    "src": [
+      "https://www.91mobiles.com/hub/oneplus-n6-launched-in-india-price-specifications-availability/"
+    ]
+  },
+  {
     "id": "galaxy-m47-5g",
     "b": "Samsung",
     "n": "Galaxy M47 5G",
@@ -2221,6 +2255,41 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Affordable-OnePlus-phone-launches-with-key-feature-missing-from-its-global-twin.1319201.0.html"
+    ]
+  },
+  {
+    "id": "oneplus-turbo-6x-pro",
+    "b": "OnePlus",
+    "n": "OnePlus Turbo 6X Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-06-10",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 7400 Super",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" OLED, 2772x1272, 144Hz, 3600 nit",
+    "cam": [
+      "50MP chính, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "80W có dây",
+    "ip": "IP68 / IP69",
+    "wt": 213,
+    "dim": "162.6 x 77.6 x 8.8 mm",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.4, NFC, hồng ngoại",
+    "col": "Cam, Đen",
+    "hl": [
+      "Pin 8.000mAh sạc nhanh 80W, có sạc bypass",
+      "Màn hình OLED 144Hz, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/06/10/oneplus-turbo-6x-turbo-6x-pro-launched-china-specifications-price/"
     ]
   },
   {
