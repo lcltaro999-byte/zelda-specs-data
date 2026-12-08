@@ -2787,6 +2787,40 @@
     ]
   },
   {
+    "id": "tecno-spark-50-pro",
+    "b": "TECNO",
+    "n": "TECNO Spark 50 Pro",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-06-16",
+    "vn": "",
+    "cn": false,
+    "os": "Android",
+    "chip": "MediaTek Helio G100 Ultimate",
+    "ram": "",
+    "rom": "",
+    "scr": "6.78\" LCD, 120Hz",
+    "cam": [
+      "50MP chính (Sony LYTIA 600)"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 6000,
+    "chg": "60W có dây",
+    "ip": "IP69",
+    "wt": 0,
+    "dim": "dày 7.8 mm",
+    "net": "",
+    "col": "Cam, Xanh đêm, Đen, Xám titan, Trắng",
+    "hl": [
+      "Thân máy mỏng 7.8mm, pin 6.000mAh sạc 60W",
+      "Chống nước IP69, RAM ảo tới 24GB nhờ Memory Fusion 4.0"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Tecno-Spark-50-Pro-arrives-with-7-8mm-profile-6000mAh-battery-and-IP69-waterproof-rating.1322571.0.html"
+    ]
+  },
+  {
     "id": "realme-p4r",
     "b": "realme",
     "n": "realme P4R 5G",
@@ -5879,6 +5913,77 @@
     ],
     "src": [
       "https://en.wikipedia.org/wiki/Pixel_10a"
+    ]
+  },
+  {
+    "id": "tecno-camon-50",
+    "b": "TECNO",
+    "n": "TECNO Camon 50",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-02-18",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS 16",
+    "chip": "MediaTek Helio G200",
+    "ram": "8GB",
+    "rom": "128GB",
+    "scr": "6.78\" AMOLED, Full HD+, 144Hz",
+    "cam": [
+      "50MP chính (Sony LYT700C)",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 6150,
+    "chg": "45W có dây",
+    "ip": "IP68, IP69, IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "4G, loa stereo Dolby Atmos",
+    "col": "",
+    "hl": [
+      "Màn AMOLED 144Hz phẳng, pin 6.150mAh",
+      "Chống nước bụi IP68/IP69/IP69K, có phím AI một chạm"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/02/18/tecno-launches-camon-50-and-camon-50-pro-with-144hz-amoled-screen-6150mah-battery/"
+    ]
+  },
+  {
+    "id": "tecno-camon-50-pro",
+    "b": "TECNO",
+    "n": "TECNO Camon 50 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-02-18",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS 16",
+    "chip": "MediaTek Helio G200",
+    "ram": "8GB",
+    "rom": "256GB",
+    "scr": "6.78\" AMOLED cong, Full HD+, 144Hz",
+    "cam": [
+      "50MP chính (Sony LYT700C)",
+      "8MP góc siêu rộng",
+      "50MP tele 3x OIS"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 6150,
+    "chg": "45W có dây",
+    "ip": "IP68, IP69, IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "4G, loa stereo Dolby Atmos",
+    "col": "",
+    "hl": [
+      "Camera tele 3x chống rung OIS, màn AMOLED cong 144Hz",
+      "Pin 6.150mAh; có thêm bản 5G dùng Dimensity 7400 Ultimate pin 6.500mAh (ra tháng 3/2026)"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/02/18/tecno-launches-camon-50-and-camon-50-pro-with-144hz-amoled-screen-6150mah-battery/"
     ]
   },
   {
