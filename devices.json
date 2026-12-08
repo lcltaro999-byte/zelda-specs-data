@@ -351,6 +351,74 @@
     ]
   },
   {
+    "id": "oneplus-ace-7-pro",
+    "b": "OnePlus",
+    "n": "OnePlus Ace 7 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-10-29",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB",
+    "rom": "256GB / 1TB",
+    "scr": "OLED, 2772x1272, 185Hz, 2000 nit",
+    "cam": [
+      "200MP chính, OIS",
+      "50MP tele 3.5x"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 9000,
+    "chg": "100W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7",
+    "hl": [
+      "Pin 9.000mAh kèm quạt tản nhiệt chủ động",
+      "Camera chính 200MP, tele 3.5x"
+    ],
+    "src": [
+      "https://notebookcheck.net/OnePlus-launches-new-sub-flagship-phone-series-with-9-000mAh-battery-and-185Hz-OLED-screen.1437349.0.html"
+    ]
+  },
+  {
+    "id": "oneplus-ace-7",
+    "b": "OnePlus",
+    "n": "OnePlus Ace 7",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-10-29",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8 Elite Gen 5 V",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "OLED, 2772x1272, 185Hz, 2000 nit",
+    "cam": [
+      "Camera chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 9000,
+    "chg": "100W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7",
+    "hl": [
+      "Pin 9.000mAh, màn hình OLED 185Hz",
+      "Quạt tản nhiệt chủ động cho chơi game"
+    ],
+    "src": [
+      "https://notebookcheck.net/OnePlus-launches-new-sub-flagship-phone-series-with-9-000mAh-battery-and-185Hz-OLED-screen.1437349.0.html"
+    ]
+  },
+  {
     "id": "honor-win-2",
     "b": "Honor",
     "n": "Honor Win 2",
@@ -455,6 +523,42 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/10/21/honor-win-rt-2-win-turbo-2-launched-price-specifications/"
+    ]
+  },
+  {
+    "id": "oneplus-16",
+    "b": "OnePlus",
+    "n": "OnePlus 16",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-10-12",
+    "vn": "",
+    "cn": true,
+    "os": "Android 17, ColorOS 17",
+    "chip": "Snapdragon 8 Elite Extreme Gen 6",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.78\" OLED, 165Hz (185Hz trong game)",
+    "cam": [
+      "200MP chính, OIS",
+      "50MP góc siêu rộng",
+      "50MP tele 3x, OIS"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 9000,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Tomorrow's Starlight, Dark Forest, Mars Masterpiece",
+    "hl": [
+      "Chip Snapdragon 8 Elite Extreme Gen 6 tiến trình 2nm",
+      "Pin 9.000mAh, sạc nhanh 100W và camera chính 200MP"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/OnePlus-16-launches-with-fastest-display-refresh-and-higher-price.1422061.0.html"
     ]
   },
   {
@@ -2086,6 +2190,40 @@
     ]
   },
   {
+    "id": "oneplus-turbo-6x",
+    "b": "OnePlus",
+    "n": "OnePlus Turbo 6X",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-06-10",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 7360 Super",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.72\" LCD, 1080x2400, 144Hz, 1000 nit",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "4K30",
+    "bat": 7000,
+    "chg": "45W có dây",
+    "ip": "IP64",
+    "wt": 208,
+    "dim": "8.55 mm dày",
+    "net": "5G, Wi-Fi 5, NFC",
+    "col": "Đen, Trắng, Xanh lá",
+    "hl": [
+      "Pin 7.000mAh, màn hình 144Hz",
+      "Giá từ 1.899 NDT, loa stereo"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Affordable-OnePlus-phone-launches-with-key-feature-missing-from-its-global-twin.1319201.0.html"
+    ]
+  },
+  {
     "id": "huawei-nova-16-ultra",
     "b": "Huawei",
     "n": "Huawei nova 16 Ultra",
@@ -2544,6 +2682,64 @@
     ]
   },
   {
+    "id": "oneplus-nord-ce6",
+    "b": "OnePlus",
+    "n": "OnePlus Nord CE6",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-05-07",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 7s Gen 4",
+    "ram": "",
+    "rom": "",
+    "scr": "6.78\" AMOLED, 1.5K, 144Hz, 1800 nit",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 8000,
+    "chg": "80W có dây",
+    "ip": "IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 8.000mAh, sạc 80W",
+      "Kháng nước bụi IP66/IP68/IP69/IP69K"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/OnePlus-officially-reveals-two-new-phones-for-the-affordable-segment.1278372.0.html"
+    ]
+  },
+  {
+    "id": "oneplus-nord-ce6-lite",
+    "b": "OnePlus",
+    "n": "OnePlus Nord CE6 Lite",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-05-07",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "MediaTek Dimensity 7400 Apex",
+    "scr": "144Hz",
+    "vid": "",
+    "bat": 7000,
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "hl": [
+      "Pin 7.000mAh, màn hình 144Hz",
+      "Chip Dimensity 7400 Apex"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/OnePlus-officially-reveals-two-new-phones-for-the-affordable-segment.1278372.0.html"
+    ]
+  },
+  {
     "id": "honor-play-80-plus",
     "b": "Honor",
     "n": "Honor Play 80 Plus",
@@ -2611,6 +2807,74 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Xiaomi-17T-Pro.1310951.0.html"
+    ]
+  },
+  {
+    "id": "oneplus-ace-6-ultra",
+    "b": "OnePlus",
+    "n": "OnePlus Ace 6 Ultra",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-04-28",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 9500",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 1TB",
+    "scr": "6.78\" AMOLED, 2772x1272, 165Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 8600,
+    "chg": "120W có dây",
+    "ip": "IP68/IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Ace Awakening, Metal Storm",
+    "hl": [
+      "Điện thoại chơi game Dimensity 9500, pin 8.600mAh",
+      "Sạc 120W, kháng nước IP68/IP69K"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/New-OnePlus-smartphone-combines-high-end-performance-with-huge-battery-life-for-439.1284962.0.html",
+      "https://www.notebookcheck.net/New-flagship-OnePlus-phone-doubles-down-on-battery-and-lag-free-gaming.1282920.0.html"
+    ]
+  },
+  {
+    "id": "oneplus-pad-4",
+    "b": "OnePlus",
+    "n": "OnePlus Pad 4",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-04-24",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "13.2\" IPS LCD, 3392x2400, 144Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 13380,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "Wi-Fi",
+    "col": "Dune Glow, Sage Mist",
+    "hl": [
+      "Chip Snapdragon 8 Elite Gen 5, màn hình 13.2 inch 3.4K 144Hz",
+      "Pin 13.380mAh, sạc 80W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/New-high-end-Android-tablet-officially-launches-as-OnePlus-reveals-pricing-and-features.1286405.0.html"
     ]
   },
   {
@@ -3077,6 +3341,41 @@
     ]
   },
   {
+    "id": "oneplus-nord-6",
+    "b": "OnePlus",
+    "n": "OnePlus Nord 6",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-04-08",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "256GB",
+    "scr": "6.78\" AMOLED, 2772x1272, 165Hz, 3600 nit",
+    "cam": [
+      "50MP chính (Sony Lytia 600)",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 9000,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 217,
+    "dim": "8.5 mm dày",
+    "net": "5G",
+    "col": "Fresh Mint, Pitch Black, Quick Silver",
+    "hl": [
+      "Pin 9.000mAh lớn nhất của dòng Nord",
+      "Màn hình AMOLED 165Hz sáng 3.600 nit"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Nord-6-OnePlus-reveals-price-and-features-of-new-mid-range-smartphone.1268799.0.html"
+    ]
+  },
+  {
     "id": "vivo-v70-fe",
     "b": "vivo",
     "n": "vivo V70 FE",
@@ -3353,6 +3652,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/03/30/vivo-x300-ultra-launch-specs-price-camera-features/"
+    ]
+  },
+  {
+    "id": "oneplus-15t",
+    "b": "OnePlus",
+    "n": "OnePlus 15T",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-03-24",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, ColorOS 16",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "up to 16GB",
+    "rom": "up to 1TB",
+    "scr": "6.32\" AMOLED, 1.5K, 165Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "50MP tele 3.5x, OIS"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 7500,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC",
+    "col": "Healing White Chocolate, Pure Cocoa, Relaxing Matcha",
+    "hl": [
+      "Flagship nhỏ gọn 6.32 inch pin 7.500mAh",
+      "Sạc 100W có dây, 50W không dây, kháng nước IP69K"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/03/24/oneplus-15t-launched-specs-price/"
     ]
   },
   {
@@ -4546,6 +4880,75 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Poco-M8-Pro-5G-Xiaomi-s-new-midrange-smartphone-debuts-with-6-500-mAh-battery-and-120-Hz-AMOLED-display.1199031.0.html"
+    ]
+  },
+  {
+    "id": "oneplus-turbo-6",
+    "b": "OnePlus",
+    "n": "OnePlus Turbo 6",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01-08",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 2772x1272, 165Hz, 1800 nit",
+    "cam": [
+      "50MP chính, OIS",
+      "2MP đơn sắc"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 9000,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 217,
+    "dim": "",
+    "net": "5G",
+    "col": "Đen, Bạc, Xanh lá",
+    "hl": [
+      "Pin 9.000mAh, màn hình AMOLED 165Hz",
+      "Snapdragon 8s Gen 4 giá từ 2.299 NDT"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/OnePlus-Turbo-6-launches-as-new-rival-Redmi-Turbo-4-Pro-and-Poco-F7-with-165-Hz-AMOLED-display-and-9-000-mAh-battery.1199930.0.html"
+    ]
+  },
+  {
+    "id": "oneplus-turbo-6v",
+    "b": "OnePlus",
+    "n": "OnePlus Turbo 6V",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01-08",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 7s Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 2772x1272, 144Hz, 1800 nit",
+    "cam": [
+      "50MP chính",
+      "2MP đơn sắc"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 9000,
+    "chg": "80W có dây",
+    "ip": "IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "hl": [
+      "Pin 9.000mAh, sạc 80W",
+      "Màn hình AMOLED 144Hz, kháng nước IP69K"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/OnePlus-Turbo-6V-now-official-to-surpass-Redmi-Note-15-Pro-Plus-with-9-000-mAh-battery-and-144-Hz-AMOLED-display.1199813.0.html"
     ]
   },
   {

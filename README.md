@@ -5,7 +5,7 @@ Tac vu tu dong hang tuan them may moi ra mat vao devices.json.
 
 ## Dinh dang moi may trong devices.json (mang JSON)
 id: ma rieng, chu thuong khong dau, gach noi (vd galaxy-s27-ultra)
-b: hang (Apple, Samsung, Xiaomi, OPPO, vivo, Google, OnePlus, realme, Honor, Huawei, Nothing, Sony, Motorola, TECNO, Infinix, ZTE, Nubia, Meizu, Lenovo, ASUS, Black Shark, LG, Sharp...)
+b: hang (Apple, Samsung, Xiaomi, OPPO, vivo, Google, OnePlus, realme, Honor, Huawei, Nothing, Sony, Motorola, TECNO, Infinix, Nokia, ZTE, Nubia, Meizu, Lenovo, ASUS, Black Shark, LG, Sharp...)
 n: ten may · t: "p" dien thoai / "t" may tinh bang · seg: "f" cao cap, "u" can cao cap, "m" tam trung, "e" pho thong
 a: ngay ra mat toan cau YYYY-MM-DD · vn: ngay len ke Viet Nam YYYY-MM-DD hoac YYYY-MM, "" neu chua co
 os, chip, ram, rom, scr (man hinh), cam (mang camera sau), fc (camera truoc), vid (quay phim)
