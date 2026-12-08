@@ -3128,6 +3128,113 @@
     ]
   },
   {
+    "id": "motorola-razr-fold",
+    "b": "Motorola",
+    "n": "Motorola Razr Fold",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-04-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, Hello UI",
+    "chip": "Snapdragon 8 Gen 5",
+    "ram": "16GB",
+    "rom": "512GB",
+    "scr": "8.1\" LTPO OLED trong 2K, độ sáng tối đa 6200 nits; màn ngoài 6.6\" 165Hz",
+    "cam": [
+      "50MP chính Sony LYTIA 828",
+      "50MP góc siêu rộng, macro",
+      "50MP tele periscope 3x"
+    ],
+    "fc": "32MP (ngoài) + 20MP (trong)",
+    "vid": "",
+    "bat": 6000,
+    "chg": "80W có dây, 50W không dây, 5W sạc ngược",
+    "ip": "IP48/IP49",
+    "wt": 243,
+    "dim": "",
+    "net": "5G, Wi-Fi, NFC, eSIM",
+    "col": "Pantone Blackened Blue, Pantone Lily White",
+    "hl": [
+      "Foldable kiểu sách đầu tiên của Motorola, màn trong 8.1 inch",
+      "Pin 6000mAh, sạc nhanh 80W"
+    ],
+    "src": [
+      "https://www.phonearena.com/news/motorola-razr-fold-european-price-confirmed-not-as-low-as-expected_id178662",
+      "https://9to5google.com/2026/04/29/motorola-launches-razr-fold-for-1899-confirms-release-date/"
+    ]
+  },
+  {
+    "id": "motorola-razr-plus-2026",
+    "b": "Motorola",
+    "n": "Motorola Razr Plus 2026",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-04-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Snapdragon 8s Gen 3",
+    "ram": "12GB",
+    "rom": "256GB",
+    "scr": "6.9\" LTPO pOLED gập; màn ngoài 4.0\"",
+    "cam": [
+      "50MP chính f/1.8 OIS",
+      "50MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 4500,
+    "chg": "45W có dây, 15W không dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, NFC, eSIM",
+    "col": "",
+    "hl": [
+      "Màn ngoài 4 inch dùng được nhiều ứng dụng",
+      "Chip Snapdragon 8s Gen 3, camera kép 50MP"
+    ],
+    "src": [
+      "https://www.gsmarena.com/motorola_razr+_2026-14639.php"
+    ]
+  },
+  {
+    "id": "motorola-razr-2026",
+    "b": "Motorola",
+    "n": "Motorola Razr 2026",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-04-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 7450X",
+    "ram": "8GB",
+    "rom": "256GB",
+    "scr": "6.9\" pOLED gập; màn ngoài 3.6\"",
+    "cam": [
+      "50MP chính f/1.7",
+      "50MP góc siêu rộng f/2.0"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 4800,
+    "chg": "30W có dây, 15W không dây",
+    "ip": "",
+    "wt": 188,
+    "dim": "",
+    "net": "5G, NFC, eSIM",
+    "col": "Hematite (Stone Gray), Sporting Green, Bright White, Violet Ice",
+    "hl": [
+      "Điện thoại gập vỏ sò giá dễ tiếp cận, pin 4800mAh",
+      "Camera kép 50MP, màn ngoài 3.6 inch"
+    ],
+    "src": [
+      "https://www.gsmarena.com/motorola_razr_2026-14640.php"
+    ]
+  },
+  {
     "id": "oneplus-ace-6-ultra",
     "b": "OnePlus",
     "n": "OnePlus Ace 6 Ultra",
@@ -4914,6 +5021,76 @@
     ]
   },
   {
+    "id": "motorola-moto-g67",
+    "b": "Motorola",
+    "n": "Motorola Moto G67",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-01-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB",
+    "rom": "",
+    "scr": "6.78\" AMOLED, 1.5K, 120Hz, Gorilla Glass 7i",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 5200,
+    "chg": "30W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Màn AMOLED 120Hz, pin 5200mAh",
+      "Đạt chuẩn bền MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.business-standard.com/technology/gadgets/motorola-moto-g67-g77-launched-specs-availability-126012900989_1.html"
+    ]
+  },
+  {
+    "id": "motorola-moto-g77",
+    "b": "Motorola",
+    "n": "Motorola Moto G77",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 6400",
+    "ram": "8GB",
+    "rom": "",
+    "scr": "6.78\" AMOLED, 1.5K, 120Hz, Gorilla Glass 7i",
+    "cam": [
+      "108MP chính",
+      "Camera phụ"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 5200,
+    "chg": "30W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Moto G đầu tiên có camera 108MP",
+      "Pin 5200mAh, đạt chuẩn MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.business-standard.com/technology/gadgets/motorola-moto-g67-g77-launched-specs-availability-126012900989_1.html"
+    ]
+  },
+  {
     "id": "realme-neo8",
     "b": "realme",
     "n": "realme Neo8",
@@ -5649,6 +5826,41 @@
     ],
     "src": [
       "https://gagadget.com/en/690250-the-oppo-reno-15-series-goes-global-offering-four-models-with-amoled-displays-decent-cameras-and-high-protection-level/"
+    ]
+  },
+  {
+    "id": "motorola-edge-70-fusion",
+    "b": "Motorola",
+    "n": "Motorola Edge 70 Fusion",
+    "t": "p",
+    "seg": "m",
+    "a": "2026",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Snapdragon 7s Gen 3 (bản Ấn Độ: Snapdragon 7s Gen 4)",
+    "ram": "8GB / 12GB",
+    "rom": "",
+    "scr": "6.78\" AMOLED cong, 1.5K, 144Hz",
+    "cam": [
+      "50MP chính Sony LYTIA 710 OIS",
+      "13MP góc siêu rộng, macro"
+    ],
+    "fc": "32MP",
+    "vid": "4K",
+    "bat": 7000,
+    "chg": "68W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, NFC",
+    "col": "",
+    "hl": [
+      "Pin 7000mAh (một số thị trường 5200mAh)",
+      "Màn AMOLED cong 144Hz, camera chính OIS"
+    ],
+    "src": [
+      "https://www.fonearena.com/blog/476538/motorola-edge-70-fusion-price-specifications.html"
     ]
   }
 ]
