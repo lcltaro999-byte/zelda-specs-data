@@ -2121,6 +2121,41 @@
     ]
   },
   {
+    "id": "zte-blade-a35e",
+    "b": "ZTE",
+    "n": "ZTE Blade A35e",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-08-04",
+    "vn": "",
+    "cn": false,
+    "os": "Android Go",
+    "chip": "Unisoc SC9863A",
+    "ram": "2GB",
+    "rom": "32GB / 64GB",
+    "scr": "6.52\" IPS LCD, 720x1600",
+    "cam": [
+      "8MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "1080p",
+    "bat": 5000,
+    "chg": "10W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "4G, Wi-Fi, FM radio",
+    "col": "",
+    "hl": [
+      "Máy phổ thông giá rẻ pin 5.000mAh",
+      "Hỗ trợ thẻ nhớ microSD, giắc tai nghe 3.5mm"
+    ],
+    "src": [
+      "https://eu.shi.com/product/49768557/ZTE-Blade-A35e-4G-Smartphone",
+      "https://www.oispice.com/zte-blade-a35e-overview-pros-and-cons/"
+    ]
+  },
+  {
     "id": "redmi-note-17-pro",
     "b": "Xiaomi",
     "n": "Redmi Note 17 Pro",
@@ -6652,6 +6687,41 @@
     ],
     "src": [
       "https://gagadget.com/en/690250-the-oppo-reno-15-series-goes-global-offering-four-models-with-amoled-displays-decent-cameras-and-high-protection-level/"
+    ]
+  },
+  {
+    "id": "zte-blade-v80-max",
+    "b": "ZTE",
+    "n": "ZTE Blade V80 Max",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Unisoc T7250",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.9\" IPS LCD, 720x1640, 120Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "22.5W có dây",
+    "ip": "",
+    "wt": 191,
+    "dim": "171.6 x 77.8 x 8.3 mm",
+    "net": "4G, NFC, Bluetooth 5.2",
+    "col": "",
+    "hl": [
+      "Pin 6.000mAh cùng màn hình 6.9 inch 120Hz",
+      "RAM 8GB, hỗ trợ thẻ nhớ microSD"
+    ],
+    "src": [
+      "https://andro-news.com/en/devices/zte-blade-v80-max-en/",
+      "https://clickmobile.ro/blog/en/zte-blade-v80-max"
     ]
   },
   {
