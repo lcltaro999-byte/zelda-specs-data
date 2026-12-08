@@ -1,11 +1,12 @@
 {
-  "code": 4,
-  "version": "1.3",
-  "size": "3,9 MB",
+  "code": 5,
+  "version": "1.4",
+  "size": "3,8 MB",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-specs-data/main/Zelda-Specs.apk",
   "notes": [
-    "Thanh tìm kiếm mới, gọn và dễ dùng hơn",
-    "Nút Sao chép thông tin máy, tự chỉnh được mẫu tin nhắn",
-    "Tự báo khi có bản mới của app"
+    "Gửi ảnh thông số máy (dọc 9:16 hoặc vuông) cho khách qua Zalo",
+    "Tư vấn chọn máy theo nhu cầu: chụp ảnh, game, pin, sạc, zoom…",
+    "Lịch máy sắp ra mắt, bấm chuông để được nhắc",
+    "Tra mã máy: SM-S938B, A3296, MYW93VN/A… biết đời máy và nơi bán"
   ]
 }
