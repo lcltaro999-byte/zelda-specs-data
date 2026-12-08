@@ -4020,6 +4020,41 @@
     ]
   },
   {
+    "id": "realme-p4-power",
+    "b": "realme",
+    "n": "realme P4 Power",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01-29",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, realme UI 7.0",
+    "chip": "MediaTek Dimensity 7400 Ultra",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.8\" AMOLED cong, 1280x2800, 144Hz, 6500 nit",
+    "cam": [
+      "50MP chính, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 10001,
+    "chg": "80W có dây, sạc ngược 27W",
+    "ip": "IP69",
+    "wt": 219,
+    "dim": "độ dày 9.0 mm",
+    "net": "5G",
+    "col": "Cam trong suốt, Xanh trong suốt, Bạc trong suốt",
+    "hl": [
+      "Pin silicon-carbon 10.001mAh, sạc nhanh 80W",
+      "Chống nước bụi IP66/IP68/IP69, màn hình 144Hz"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Realme-P4-Power-5G-Realme-s-new-mid-range-smartphone-debuts-with-gigantic-10-001-mAh-battery.1215290.0.html"
+    ]
+  },
+  {
     "id": "realme-neo8",
     "b": "realme",
     "n": "realme Neo8",
