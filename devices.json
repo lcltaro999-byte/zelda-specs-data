@@ -1769,6 +1769,114 @@
     ]
   },
   {
+    "id": "pixel-11-pro-fold",
+    "b": "Google",
+    "n": "Pixel 11 Pro Fold",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-08-12",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17",
+    "chip": "Google Tensor G6",
+    "ram": "16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "8.0\" LTPO OLED trong 2152x2076, 1-120Hz; màn phụ 6.5\" 2342x1080",
+    "cam": [
+      "48MP chính",
+      "10.5MP góc siêu rộng",
+      "10.8MP tele 5x"
+    ],
+    "fc": "10MP",
+    "vid": "",
+    "bat": 4806,
+    "chg": "30W có dây, 25W không dây Qi2.2",
+    "ip": "IP68",
+    "wt": 239,
+    "dim": "155.2 x 76.0 x 10.1 mm (gập)",
+    "net": "5G, Wi-Fi, NFC, Bluetooth",
+    "col": "Obsidian, Olive",
+    "hl": [
+      "Màn hình gập 8 inch với chip Tensor G6 và 16GB RAM.",
+      "Camera tele 5x và kháng nước IP68 trên điện thoại gập."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Pixel_11_Pro_Fold"
+    ]
+  },
+  {
+    "id": "pixel-11-pro-xl",
+    "b": "Google",
+    "n": "Pixel 11 Pro XL",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-08-12",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17",
+    "chip": "Google Tensor G6",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.8\" LTPO OLED, 2992x1344, 1-120Hz",
+    "cam": [
+      "50MP chính",
+      "48MP góc siêu rộng",
+      "48MP tele 5x"
+    ],
+    "fc": "42MP",
+    "vid": "8K30",
+    "bat": 5115,
+    "chg": "45W có dây, 25W không dây Qi2.2",
+    "ip": "IP68",
+    "wt": 226,
+    "dim": "162.7 x 76.5 x 8.5 mm",
+    "net": "5G, Wi-Fi, NFC, Bluetooth",
+    "col": "Canyon, Olive, Fog, Obsidian",
+    "hl": [
+      "Màn hình QHD+ 6.8 inch độ sáng đỉnh 3600 nit.",
+      "Pin 5115mAh, sạc nhanh 45W và Qi2.2 25W."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Pixel_11_Pro"
+    ]
+  },
+  {
+    "id": "pixel-11",
+    "b": "Google",
+    "n": "Pixel 11",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-08-12",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17",
+    "chip": "Google Tensor G6",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.3\" OLED, 1080x2424, 60-120Hz",
+    "cam": [
+      "48MP chính",
+      "13MP góc siêu rộng",
+      "10.8MP tele 5x"
+    ],
+    "fc": "10.5MP",
+    "vid": "4K60",
+    "bat": 4985,
+    "chg": "30W có dây, 25W không dây Qi2.2",
+    "ip": "IP68",
+    "wt": 197,
+    "dim": "152.4 x 71.1 x 7.6 mm",
+    "net": "5G, Wi-Fi, NFC, Bluetooth 6.0",
+    "col": "Hibiscus, Frost, Pistachio, Obsidian",
+    "hl": [
+      "Chip Tensor G6 3nm cùng modem MediaTek.",
+      "Có camera tele 5x ngay trên bản thường."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Pixel_11"
+    ]
+  },
+  {
     "id": "redmi-k100-pro-max",
     "b": "Xiaomi",
     "n": "Redmi K100 Pro Max",
@@ -4557,6 +4665,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/02/19/vivo-v70-v70-elite-india-launch-price-specifications/"
+    ]
+  },
+  {
+    "id": "pixel-10a",
+    "b": "Google",
+    "n": "Pixel 10a",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-02-18",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Google Tensor G4",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.3\" pOLED, 1080x2424, 60-120Hz",
+    "cam": [
+      "48MP chính",
+      "13MP góc siêu rộng"
+    ],
+    "fc": "13MP",
+    "vid": "4K60",
+    "bat": 5100,
+    "chg": "30W có dây, 10W không dây",
+    "ip": "IP68",
+    "wt": 180,
+    "dim": "153.9 x 73.0 x 9.0 mm",
+    "net": "5G, Wi-Fi 6E, NFC, Bluetooth 6.0",
+    "col": "Berry, Lavender, Fog, Obsidian",
+    "hl": [
+      "Pin 5100mAh, độ sáng đỉnh 3000 nit.",
+      "Được hỗ trợ cập nhật hệ điều hành 7 năm."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Pixel_10a"
     ]
   },
   {
