@@ -2578,6 +2578,40 @@
     ]
   },
   {
+    "id": "lenovo-tab-plus-gen-2",
+    "b": "Lenovo",
+    "n": "Lenovo Tab Plus Gen 2",
+    "t": "t",
+    "seg": "m",
+    "a": "2026-06-16",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 7400",
+    "ram": "6GB / 8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "12.1\" LCD, 2560x1600, 120Hz, 800 nit",
+    "cam": [
+      "13MP chính, lấy nét tự động"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 10200,
+    "chg": "45W có dây",
+    "ip": "",
+    "wt": 775,
+    "dim": "278.8 x 181.1 x 6.8 mm",
+    "net": "Wi-Fi 6, Bluetooth 5.4, microSD tới 2TB",
+    "col": "Trắng",
+    "hl": [
+      "Hệ thống loa JBL 9 loa, Dolby Atmos, chân đế xoay 360 độ",
+      "Pin 10.200mAh, sạc 45W, hỗ trợ 2 đời Android"
+    ],
+    "src": [
+      "https://news.lenovo.com/pressroom/press-releases/tab-plus-gen-2-smarter-more-immersive-entertainment/"
+    ]
+  },
+  {
     "id": "realme-p4r",
     "b": "realme",
     "n": "realme P4R 5G",
