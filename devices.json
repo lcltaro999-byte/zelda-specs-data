@@ -1450,6 +1450,75 @@
     ]
   },
   {
+    "id": "lenovo-yoga-tab-plus-gen-2",
+    "b": "Lenovo",
+    "n": "Lenovo Yoga Tab Plus Gen 2",
+    "t": "t",
+    "seg": "f",
+    "a": "2026-09-03",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "13\" LTPS, 3840x2560, 144Hz, 1100 nits",
+    "cam": [
+      "13MP chính",
+      "2MP macro"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 12700,
+    "chg": "68W có dây",
+    "ip": "",
+    "wt": 605,
+    "dim": "291.78 x 200.35 x 6.09 mm",
+    "net": "Wi-Fi 7, Bluetooth 6.0",
+    "col": "",
+    "hl": [
+      "Màn hình 13 inch 4K 144Hz, hỗ trợ Dolby Vision",
+      "Pin 12.700mAh, cam kết 7 năm cập nhật Android"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Lenovo-releases-flagship-Android-tablet-with-12-700mAh-battery-Snapdragon-8-Elite-and-4K-display.1390938.0.html"
+    ]
+  },
+  {
+    "id": "lenovo-yoga-tab-gen-2",
+    "b": "Lenovo",
+    "n": "Lenovo Yoga Tab Gen 2",
+    "t": "t",
+    "seg": "u",
+    "a": "2026-09-03",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17",
+    "chip": "MediaTek Dimensity 9500s",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "11.1\" 3840x2560, 144Hz, 1100 nits",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 11000,
+    "chg": "68W có dây",
+    "ip": "",
+    "wt": 480,
+    "dim": "250.6 x 172.98 mm",
+    "net": "Wi-Fi 7, Bluetooth 6.0",
+    "col": "Xanh Cosmic, Seashell",
+    "hl": [
+      "Màn hình 11,1 inch độ phân giải 4K, 144Hz",
+      "Pin 11.000mAh, sạc 68W, hỗ trợ bàn phím pogo"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Lenovo-packs-a-4K-144-Hz-display-and-11-000-mAh-battery-into-a-compact-Android-tablet.1387258.0.html"
+    ]
+  },
+  {
     "id": "vivo-t5",
     "b": "vivo",
     "n": "vivo T5",
@@ -4842,6 +4911,38 @@
     "src": [
       "https://m.gsmarena.com/iqoo_z11x_5g_is_here_with_dimensity_7400_turbo_soc_and_7200mah_battery_-news-71923.php",
       "https://www.notebookcheck.net/Vivo-iQOO-Z11x.1304686.0.html"
+    ]
+  },
+  {
+    "id": "lenovo-idea-tab-pro-gen-2",
+    "b": "Lenovo",
+    "n": "Lenovo Idea Tab Pro Gen 2",
+    "t": "t",
+    "seg": "u",
+    "a": "2026-03-10",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "",
+    "rom": "128GB / 256GB",
+    "scr": "13\", 144Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 10200,
+    "chg": "",
+    "ip": "",
+    "wt": 598,
+    "dim": "296.5 x 191.9 x 6.2 mm",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Màn hình 13 inch 144Hz, mỏng 6,2mm",
+      "Pin 10.200mAh, hỗ trợ mở rộng microSD"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Lenovo-releases-new-lightweight-tablet-with-144-Hz-display.1246675.0.html"
     ]
   },
   {
