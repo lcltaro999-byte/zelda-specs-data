@@ -6264,6 +6264,42 @@
     ]
   },
   {
+    "id": "tecno-pova-curve-2-5g",
+    "b": "TECNO",
+    "n": "TECNO Pova Curve 2 5G",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-02-13",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS 16",
+    "chip": "MediaTek Dimensity 7100",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" AMOLED cong, 1080x2364, 144Hz",
+    "cam": [
+      "50MP chính",
+      "2MP phụ"
+    ],
+    "fc": "13MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "45W có dây",
+    "ip": "IP65",
+    "wt": 195,
+    "dim": "",
+    "net": "5G, NFC, IR blaster",
+    "col": "Storm Titanium, Melting Silver, Mystic Purple",
+    "hl": [
+      "Pin 8.000mAh trong thân máy chỉ dày 7,42mm",
+      "Màn hình AMOLED cong 144Hz, độ sáng tối đa 4.500 nits"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/02/13/tecno-pova-curve-2-5g-launch-specifications-price/",
+      "https://www.gsmarena.com/tecno_pova_curve_2_5g-14384.php"
+    ]
+  },
+  {
     "id": "iqoo-15-ultra",
     "b": "vivo",
     "n": "iQOO 15 Ultra",
