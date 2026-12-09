@@ -8164,6 +8164,181 @@
     ]
   },
   {
+    "id": "redmi-note-15r",
+    "b": "Xiaomi",
+    "n": "Redmi Note 15R",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-08-23",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, HyperOS 2.2",
+    "chip": "Snapdragon 6s Gen 3",
+    "ram": "",
+    "rom": "",
+    "scr": "6.9\" IPS LCD, FHD+, 144Hz",
+    "cam": [
+      "50MP chính",
+      "Cảm biến phụ"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "33W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, Bluetooth, USB-C",
+    "col": "Đen carbon, Tím",
+    "hl": [
+      "Bản dành riêng thị trường Trung Quốc",
+      "Pin 7000mAh, màn hình 144Hz"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Redmi_15"
+    ]
+  },
+  {
+    "id": "poco-m7",
+    "b": "Xiaomi",
+    "n": "POCO M7",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-08-13",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2.2",
+    "chip": "Snapdragon 685",
+    "ram": "6GB / 8GB",
+    "rom": "",
+    "scr": "6.9\" IPS LCD, FHD+, 144Hz",
+    "cam": [
+      "50MP chính",
+      "Cảm biến phụ"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "33W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "4G, Wi-Fi, Bluetooth, USB-C",
+    "col": "Tím, Xám, Xanh lá",
+    "hl": [
+      "Pin 7000mAh dung lượng lớn",
+      "Màn hình 6.9 inch 144Hz"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Redmi_15"
+    ]
+  },
+  {
+    "id": "poco-m7-plus",
+    "b": "Xiaomi",
+    "n": "POCO M7 Plus",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-08-13",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2.2",
+    "chip": "Snapdragon 6s Gen 3",
+    "ram": "4GB / 6GB / 8GB",
+    "rom": "",
+    "scr": "6.9\" IPS LCD, FHD+, 144Hz",
+    "cam": [
+      "50MP chính",
+      "Cảm biến phụ"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "33W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, Bluetooth, USB-C",
+    "col": "Tím, Xám, Trắng",
+    "hl": [
+      "Hỗ trợ 5G với Snapdragon 6s Gen 3",
+      "Pin 7000mAh, màn hình 144Hz"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Redmi_15"
+    ]
+  },
+  {
+    "id": "redmi-15-5g",
+    "b": "Xiaomi",
+    "n": "Redmi 15 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-08-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2.2",
+    "chip": "Snapdragon 6s Gen 3",
+    "ram": "4GB / 6GB / 8GB",
+    "rom": "",
+    "scr": "6.9\" IPS LCD, FHD+, 144Hz",
+    "cam": [
+      "50MP chính",
+      "Cảm biến phụ"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "33W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, Bluetooth, USB-C",
+    "col": "Đen, Xám, Xanh",
+    "hl": [
+      "Pin 7000mAh Si/C siêu lớn",
+      "Màn hình 6.9 inch tần số quét 144Hz"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Redmi_15"
+    ]
+  },
+  {
+    "id": "redmi-15",
+    "b": "Xiaomi",
+    "n": "Redmi 15",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-08-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2.2",
+    "chip": "Snapdragon 685",
+    "ram": "6GB / 8GB",
+    "rom": "",
+    "scr": "6.9\" IPS LCD, FHD+, 144Hz",
+    "cam": [
+      "50MP chính",
+      "Cảm biến phụ"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "33W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "4G, Wi-Fi, Bluetooth, USB-C",
+    "col": "Đen, Xanh, Trắng",
+    "hl": [
+      "Pin 7000mAh dùng lâu cả ngày",
+      "Màn hình lớn 6.9 inch 144Hz"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Redmi_15"
+    ]
+  },
+  {
     "id": "redmi-turbo-4-pro",
     "b": "Xiaomi",
     "n": "Redmi Turbo 4 Pro",
