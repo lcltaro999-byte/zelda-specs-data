@@ -8018,5 +8018,149 @@
     "src": [
       "https://www.fonearena.com/blog/476538/motorola-edge-70-fusion-price-specifications.html"
     ]
+  },
+  {
+    "id": "poco-f8-pro",
+    "b": "Xiaomi",
+    "n": "POCO F8 Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-11-26",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HyperOS 3",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB",
+    "rom": "",
+    "scr": "6.59\" AMOLED, 1156x2510, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele 2.5x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 6210,
+    "chg": "100W có dây",
+    "ip": "IP68",
+    "wt": 199,
+    "dim": "",
+    "net": "",
+    "col": "Xanh, Đen, Bạc Titan",
+    "hl": [
+      "Snapdragon 8 Elite, pin 6.210mAh sạc 100W",
+      "Loa Bose, màn hình AMOLED 120Hz"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-Poco-F8-Pro-Review-with-strong-performance-large-battery-and-Bose-sound.1188687.0.html"
+    ]
+  },
+  {
+    "id": "poco-f8-ultra",
+    "b": "Xiaomi",
+    "n": "POCO F8 Ultra",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-11-26",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HyperOS 3",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "",
+    "scr": "6.9\" AMOLED, 1200x2608, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele 5x"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 6500,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "IP68",
+    "wt": 218,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Snapdragon 8 Elite Gen 5, tele tiềm vọng 5x",
+      "Pin 6.500mAh, sạc 100W có dây và 50W không dây"
+    ],
+    "src": [
+      "https://www.business-standard.com/technology/tech-news/poco-f8-ultra-and-f8-pro-unveiled-with-bose-tuned-speakers-full-specs-here-125112600706_1.html"
+    ]
+  },
+  {
+    "id": "redmi-k90-pro-max",
+    "b": "Xiaomi",
+    "n": "Redmi K90 Pro Max",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-10-23",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, HyperOS 3",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.9\" OLED, 1200x2608, 120Hz, 3500 nits",
+    "cam": [
+      "50MP chính",
+      "50MP tele",
+      "50MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7560,
+    "chg": "100W có dây, 50W không dây, 22.5W sạc ngược không dây",
+    "ip": "IP68",
+    "wt": 218,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Snapdragon 8 Elite Gen 5, pin 7.560mAh sạc nhanh 100W",
+      "Loa 2.1 kênh âm thanh Bose, màn hình 2K 120Hz"
+    ],
+    "src": [
+      "https://www.91mobiles.com/xiaomi-redmi-k90-pro-max-price-in-india"
+    ]
+  },
+  {
+    "id": "xiaomi-17-pro",
+    "b": "Xiaomi",
+    "n": "Xiaomi 17 Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-09-25",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, HyperOS 3",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.3\" LTPO AMOLED, 120Hz, 3500 nits",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6300,
+    "chg": "100W có dây, 50W không dây, 22.5W sạc ngược không dây",
+    "ip": "",
+    "wt": 192,
+    "dim": "151.1 x 71.8 x 8 mm",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Snapdragon 8 Elite Gen 5, cụm camera Leica 3 ống kính 50MP",
+      "Màn hình phụ AMOLED 2,9 inch ở mặt lưng"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Xiaomi_17"
+    ]
   }
 ]
