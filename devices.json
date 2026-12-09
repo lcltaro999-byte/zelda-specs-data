@@ -245,6 +245,41 @@
     ]
   },
   {
+    "id": "sharp-aquos-sense11",
+    "b": "Sharp",
+    "n": "Sharp Aquos sense11",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-11-17",
+    "vn": "",
+    "cn": false,
+    "os": "Android 17",
+    "chip": "Snapdragon 7s Gen 3",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.2\" Pro IGZO OLED, 2340x1080, 240Hz",
+    "cam": [
+      "50.3MP chính OIS",
+      "50.3MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5000,
+    "chg": "36W có dây",
+    "ip": "IP68",
+    "wt": 157,
+    "dim": "",
+    "net": "5G, Wi-Fi 6E, NFC, Bluetooth 5.2",
+    "col": "Đồng, Vàng, Bạc, Đen",
+    "hl": [
+      "Màn hình Pro IGZO OLED 6.2 inch tần số quét tới 240Hz",
+      "Nhỏ gọn chỉ 157g, hỗ trợ thẻ microSD tới 2TB"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Japanese-brand-announces-compact-phone-with-240Hz-OLED-display-2TB-expandable-storage-and-Android-17.1452097.0.html"
+    ]
+  },
+  {
     "id": "oppo-reno-17-pro",
     "b": "OPPO",
     "n": "OPPO Reno 17 Pro",
@@ -2329,6 +2364,40 @@
     ]
   },
   {
+    "id": "sharp-aquos-wish6",
+    "b": "Sharp",
+    "n": "Sharp Aquos wish6",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-08-05",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB",
+    "rom": "128GB",
+    "scr": "6.6\" LCD, 1000 nits",
+    "cam": [
+      "50.1MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5000,
+    "chg": "27W có dây",
+    "ip": "",
+    "wt": 189,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 5000mAh, chip Dimensity 6300 phổ thông",
+      "Máy mỏng 8.33mm, nặng 189g"
+    ],
+    "src": [
+      "https://www.kimovil.com/en/where-to-buy-sharp-aquos-wish-6"
+    ]
+  },
+  {
     "id": "huawei-matepad-pro-12-2026",
     "b": "Huawei",
     "n": "Huawei MatePad Pro 12 2026",
@@ -3061,6 +3130,42 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Tecno-Spark-50-Pro-arrives-with-7-8mm-profile-6000mAh-battery-and-IP69-waterproof-rating.1322571.0.html"
+    ]
+  },
+  {
+    "id": "sharp-aquos-r11",
+    "b": "Sharp",
+    "n": "Sharp Aquos R11",
+    "t": "p",
+    "seg": "f",
+    "a": "2026-06-16",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "12GB",
+    "rom": "512GB",
+    "scr": "6.5\" Pro IGZO OLED, 2340x1080, 3600 nits",
+    "cam": [
+      "50.3MP chính",
+      "50.3MP góc siêu rộng",
+      "38.5MP tele"
+    ],
+    "fc": "50.3MP",
+    "vid": "",
+    "bat": 5100,
+    "chg": "36W có dây",
+    "ip": "IP68",
+    "wt": 195,
+    "dim": "156 x 74 x 8.9 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0",
+    "col": "Xanh navy, Vàng ngà, Đỏ đất nung",
+    "hl": [
+      "Camera Leica ba ống kính với zoom tự động bằng AI",
+      "Màn hình Pro IGZO OLED sáng tới 3600 nits"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/06/16/japanese-maker-sharp-announces-new-flagship-smartphone-with-snapdragon-8s-gen-4-and-leica-tuned-cameras/"
     ]
   },
   {
