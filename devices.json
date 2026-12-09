@@ -9050,6 +9050,42 @@
     ]
   },
   {
+    "id": "redmi-note-14-pro-5g",
+    "b": "Xiaomi",
+    "n": "Redmi Note 14 Pro 5G",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-01-10",
+    "vn": "",
+    "cn": false,
+    "os": "Xiaomi HyperOS",
+    "chip": "MediaTek Dimensity 7300-Ultra (4nm)",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.67\" AMOLED, 1220x2712, 120Hz, 3000 nits",
+    "cam": [
+      "200MP chính (OIS)",
+      "8MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "20MP",
+    "vid": "4K30",
+    "bat": 5110,
+    "chg": "45W có dây",
+    "ip": "IP68",
+    "wt": 190,
+    "dim": "162.3 x 74.4 x 8.4 mm",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4, NFC",
+    "col": "Đen, Xanh san hô, Tím oải hương, Vàng cát",
+    "hl": [
+      "Camera chính 200MP có chống rung OIS",
+      "Chống nước bụi IP68 và màn hình AMOLED 120Hz"
+    ],
+    "src": [
+      "https://www.mi.com/global/product/redmi-note-14-pro-5g/specs/"
+    ]
+  },
+  {
     "id": "redmi-turbo-4",
     "b": "Xiaomi",
     "n": "Redmi Turbo 4",
@@ -9117,6 +9153,42 @@
     ],
     "src": [
       "https://www.gizmochina.com/2025/01/13/redmi-note-14-note-14-pro-launched-globally/"
+    ]
+  },
+  {
+    "id": "poco-x7",
+    "b": "Xiaomi",
+    "n": "POCO X7",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 14, HyperOS",
+    "chip": "MediaTek Dimensity 7300-Ultra (4nm)",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.67\" AMOLED cong, 1220x2712, 120Hz, 3000 nits",
+    "cam": [
+      "50MP chính (OIS)",
+      "8MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "20MP",
+    "vid": "4K30",
+    "bat": 5110,
+    "chg": "45W có dây",
+    "ip": "IP68",
+    "wt": 190,
+    "dim": "162.3 x 74.4 x 8.4 mm",
+    "net": "5G, Wi-Fi 6, NFC",
+    "col": "Đen, Bạc, Xanh lá",
+    "hl": [
+      "Màn hình AMOLED cong 120Hz sáng 3000 nit",
+      "Chống nước bụi IP68, pin 5110mAh sạc 45W"
+    ],
+    "src": [
+      "https://www.mi.com/global/product/poco-x7/"
     ]
   }
 ]
