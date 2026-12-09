@@ -127,7 +127,8 @@
   {
     "brand": "vivo",
     "year": 2025,
-    "status": "todo"
+    "status": "partial",
+    "left": 40
   },
   {
     "brand": "OPPO",

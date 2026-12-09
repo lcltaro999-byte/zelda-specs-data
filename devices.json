@@ -8515,6 +8515,41 @@
     ]
   },
   {
+    "id": "vivo-y400",
+    "b": "vivo",
+    "n": "vivo Y400",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-08-04",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "Snapdragon 4 Gen 2",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.67\" AMOLED, 1080x2400, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP đo độ sâu"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 0,
+    "chg": "90W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi, Bluetooth 5.0",
+    "col": "Trắng, Xanh Ô liu",
+    "hl": [
+      "Màn hình AMOLED 120Hz sáng tới 1.800 nit",
+      "Sạc nhanh 90W, camera selfie 32MP"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Vivo_Y400"
+    ]
+  },
+  {
     "id": "redmi-15-5g",
     "b": "Xiaomi",
     "n": "Redmi 15 5G",
@@ -9045,6 +9080,41 @@
     "src": [
       "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14S.995640.0.html",
       "https://www.gizmochina.com/2025/03/14/redmi-quietly-launches-the-note-14s-because-its-basically-the-same-phone-as-before/"
+    ]
+  },
+  {
+    "id": "vivo-v50",
+    "b": "vivo",
+    "n": "vivo V50",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-02-17",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "Snapdragon 7 Gen 3",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.77\" AMOLED, 1080x2392, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "4K30",
+    "bat": 6000,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 189,
+    "dim": "163.29 x 76.72 x 7.39 mm",
+    "net": "5G, Wi-Fi, Bluetooth 5.4, NFC",
+    "col": "Xám Titan, Đỏ Hồng, Xanh Đêm",
+    "hl": [
+      "Pin 6000mAh sạc nhanh 90W",
+      "Camera Zeiss 50MP, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Vivo_V50"
     ]
   },
   {
