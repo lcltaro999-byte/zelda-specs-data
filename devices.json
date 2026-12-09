@@ -8798,6 +8798,42 @@
     ]
   },
   {
+    "id": "vivo-x200-fe",
+    "b": "vivo",
+    "n": "vivo X200 FE",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-06-23",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "MediaTek Dimensity 9300+",
+    "ram": "12GB",
+    "rom": "512GB",
+    "scr": "6.31\" LTPO AMOLED, 1.5K, 120Hz",
+    "cam": [
+      "50MP chính (Sony IMX921, OIS)",
+      "8MP góc siêu rộng",
+      "50MP tele 3x (IMX882)"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây",
+    "ip": "IP68, IP69",
+    "wt": 186,
+    "dim": "150.83 x 71.76 x 7.99 mm",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Máy nhỏ gọn dùng chip Dimensity 9300+ cùng pin 6.500mAh",
+      "Camera tinh chỉnh ZEISS với tele periscope 50MP, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Vivo-X200-FE-Vivo-releases-compact-flagship-killer-as-alternative-to-Samsung-Fan-Edition-smartphones.1045420.0.html"
+    ]
+  },
+  {
     "id": "xiaomi-civi-5-pro",
     "b": "Xiaomi",
     "n": "Xiaomi Civi 5 Pro",
