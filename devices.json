@@ -9119,6 +9119,41 @@
     ]
   },
   {
+    "id": "vivo-y29-4g",
+    "b": "vivo",
+    "n": "vivo Y29 4G",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-02-24",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "Snapdragon 685",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.68\" IPS LCD, 720x1608, 120Hz, 1000 nits",
+    "cam": [
+      "50MP chính",
+      "2MP đo độ sâu"
+    ],
+    "fc": "8MP",
+    "vid": "1080p30",
+    "bat": 6500,
+    "chg": "44W có dây",
+    "ip": "IP64",
+    "wt": 204,
+    "dim": "165.7 x 76.3 x 8.2 mm",
+    "net": "4G, Wi-Fi 5, NFC (tùy thị trường)",
+    "col": "Nâu, Trắng",
+    "hl": [
+      "Pin 6.500mAh sạc nhanh 44W",
+      "Chuẩn bền MIL-STD-810H, kháng bụi nước IP64"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Vivo_Y29"
+    ]
+  },
+  {
     "id": "vivo-v50",
     "b": "vivo",
     "n": "vivo V50",
