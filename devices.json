@@ -8515,6 +8515,41 @@
     ]
   },
   {
+    "id": "iqoo-z10-turbo-plus",
+    "b": "vivo",
+    "n": "iQOO Z10 Turbo+",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-08-07",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, OriginOS 5",
+    "chip": "MediaTek Dimensity 9400+",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 1260x2800, 144Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "90W có dây",
+    "ip": "IP65",
+    "wt": 212,
+    "dim": "dày 8.16 mm",
+    "net": "5G",
+    "col": "Xám, Trắng, Sa mạc",
+    "hl": [
+      "Pin 8.000mAh, sạc 90W, màn 144Hz sáng 5.500 nit",
+      "Chip Dimensity 9400+ kèm chip chơi game Q2 riêng của iQOO"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/iQOO-Z10-Turbo-launches-with-Dimensity-9400-chipset-and-a-massive-8-000-mAh-battery.1082343.0.html"
+    ]
+  },
+  {
     "id": "vivo-y400",
     "b": "vivo",
     "n": "vivo Y400",
@@ -8938,6 +8973,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2025/05/22/xiaomi-pad-7-ultra-is-official-with-a-14-inch-oled-screen-and-custom-xring-o1-chip/"
+    ]
+  },
+  {
+    "id": "iqoo-neo-10-pro-plus",
+    "b": "vivo",
+    "n": "iQOO Neo 10 Pro+",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-05-20",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 1TB",
+    "scr": "6.82\" LTPO AMOLED, 1440x3168, 144Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 6800,
+    "chg": "120W có dây",
+    "ip": "IP65",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Xanh",
+    "hl": [
+      "Snapdragon 8 Elite giá chỉ từ 2.799 NDT",
+      "Pin 6.800mAh, sạc 120W, màn 2K 144Hz"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Vivo-iQOO-Neo10-Pro-launches-with-Snapdragon-8-Elite-and-6-800-mAh-battery-at-mid-range-price.1020497.0.html"
     ]
   },
   {
