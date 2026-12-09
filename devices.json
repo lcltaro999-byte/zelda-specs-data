@@ -2539,6 +2539,41 @@
     ]
   },
   {
+    "id": "hmd-arc-2",
+    "b": "Nokia",
+    "n": "HMD Arc 2",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-07-09",
+    "vn": "",
+    "cn": false,
+    "os": "Android 14 Go",
+    "chip": "Unisoc 9863A",
+    "ram": "4GB",
+    "rom": "64GB",
+    "scr": "6.52\" IPS LCD, 576x1280, 60Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 5000,
+    "chg": "10W có dây",
+    "ip": "",
+    "wt": 184.5,
+    "dim": "166.4 x 76.9 x 8.95 mm",
+    "net": "4G, Wi-Fi 4, Bluetooth 5.2",
+    "col": "Vàng be",
+    "hl": [
+      "Máy phổ thông giá khoảng 61 euro, pin 5000mAh",
+      "Có jack tai nghe 3.5mm và radio FM"
+    ],
+    "src": [
+      "https://www.hmd.com/en_int/hmd-arc2/specs",
+      "https://www.gsmarena.com/hmd_arc_2_announced_with_updated_chipset_-news-73643.php"
+    ]
+  },
+  {
     "id": "moto-g77-power",
     "b": "Motorola",
     "n": "Moto G77 Power",
@@ -3693,6 +3728,42 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/05/22/realme-16t-5g-india-launch-8000mah-battery-price-specs/"
+    ]
+  },
+  {
+    "id": "hmd-vibe-2-5g",
+    "b": "Nokia",
+    "n": "HMD Vibe 2 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-05-21",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Unisoc T8200",
+    "ram": "4GB / 6GB",
+    "rom": "128GB",
+    "scr": "6.75\" IPS LCD, 720x1600, 120Hz",
+    "cam": [
+      "50MP chính",
+      "Cảm biến AI phụ"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "18W có dây",
+    "ip": "",
+    "wt": 210,
+    "dim": "168 x 77.7 x 8.6 mm",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.0",
+    "col": "Xanh Bắc Âu, Tím oải hương, Đỏ, Hồng đào",
+    "hl": [
+      "Pin 6000mAh lớn nhất phân khúc phổ thông",
+      "Màn hình 120Hz, hỗ trợ 5G và thẻ nhớ microSD tới 1TB"
+    ],
+    "src": [
+      "https://www.hmd.com/en_in/hmd-vibe2-5g/specs",
+      "https://gsmarena.com/hmd_vibe_2_5g_to_debut_on_may_21_with_a_6000mah_battery-news-72757.php"
     ]
   },
   {
@@ -6260,6 +6331,41 @@
     "src": [
       "https://www.notebookcheck.net/Lenovo-launches-new-compact-gaming-tablet-with-more-memory-than-its-global-counterpart.1253475.0.html",
       "https://www.gizmochina.com/2026/03/04/lenovo-confirms-xiaoxin-pro-13-and-legion-y700-2026-launch-date-here-are-the-specs-we-know/"
+    ]
+  },
+  {
+    "id": "hmd-luma",
+    "b": "Nokia",
+    "n": "HMD Luma",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-02-27",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15",
+    "chip": "Unisoc T615",
+    "ram": "4GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.67\" IPS LCD, 720x1604, 120Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "1080p30",
+    "bat": 5000,
+    "chg": "18W có dây",
+    "ip": "",
+    "wt": 197.9,
+    "dim": "165.7 x 76.5 x 8.65 mm",
+    "net": "4G, Wi-Fi 5, Bluetooth 5.0",
+    "col": "Titan, Xanh",
+    "hl": [
+      "Camera chính 50MP, màn hình 120Hz giá rẻ",
+      "Có jack tai nghe 3.5mm, radio FM và khe microSD tới 1TB"
+    ],
+    "src": [
+      "https://www.hmd.com/en_ng/hmd-luma/specs",
+      "https://en.wikipedia.org/wiki/HMD_Luma"
     ]
   },
   {
