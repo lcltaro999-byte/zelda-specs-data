@@ -2643,6 +2643,41 @@
     ]
   },
   {
+    "id": "infinix-hot-70-pro",
+    "b": "Infinix",
+    "n": "Infinix Hot 70 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-07",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, XOS 16",
+    "chip": "MediaTek Dimensity 7100",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.76\" IPS LCD, 144Hz, 950 nits",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "45W có dây",
+    "ip": "IP68",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Màn hình phụ ma trận ở mặt lưng",
+      "Pin 6000mAh, kháng nước IP68"
+    ],
+    "src": [
+      "https://www.gizmochina.com/product/infinix-hot-70-pro/",
+      "https://www.91mobiles.com/infinix-hot-70-pro-price-in-india"
+    ]
+  },
+  {
     "id": "redmi-k90-ultra",
     "b": "Xiaomi",
     "n": "Redmi K90 Ultra",
@@ -3382,6 +3417,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/05/28/xiaomi-17t-and-17t-pro-launched-globally-specs-price/"
+    ]
+  },
+  {
+    "id": "infinix-hot-70",
+    "b": "Infinix",
+    "n": "Infinix Hot 70",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-05-26",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, XOS 16",
+    "chip": "MediaTek Helio G100 Ultimate",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" IPS LCD, 720x1576, 120Hz",
+    "cam": [
+      "50MP chính f/1.9",
+      "Cảm biến độ sâu"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "45W có dây, 10W ngược",
+    "ip": "",
+    "wt": 195,
+    "dim": "dày 7.49 mm",
+    "net": "4G",
+    "col": "Cam Thermo đổi màu theo nhiệt, Xanh lá, Tím, Xanh dương, Bạc, Đen",
+    "hl": [
+      "Mặt lưng Thermo Orange đổi màu theo nhiệt độ",
+      "Pin 6000mAh, sạc nhanh 45W"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/05/26/infinix-hot-70-color-changing-phone-launch-thermo-orange-battery-6000mah/"
     ]
   },
   {
@@ -6156,6 +6226,40 @@
     "src": [
       "https://www.notebookcheck.net/Lenovo-launches-new-compact-gaming-tablet-with-more-memory-than-its-global-counterpart.1253475.0.html",
       "https://www.gizmochina.com/2026/03/04/lenovo-confirms-xiaoxin-pro-13-and-legion-y700-2026-launch-date-here-are-the-specs-we-know/"
+    ]
+  },
+  {
+    "id": "infinix-smart-20",
+    "b": "Infinix",
+    "n": "Infinix Smart 20",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-02-25",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, XOS 16",
+    "chip": "MediaTek Helio G81 Ultimate",
+    "ram": "4GB",
+    "rom": "64GB / 128GB",
+    "scr": "6.78\" IPS LCD, HD+, 120Hz, 700 nits",
+    "cam": [
+      "8MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5200,
+    "chg": "15W có dây, 5W ngược",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "dày 7.7 mm",
+    "net": "NFC, Wi-Fi ac",
+    "col": "Đen, Titan, Cam, Xanh dương",
+    "hl": [
+      "Pin 5200mAh, mỏng 7.7mm",
+      "Kháng bụi nước IP64, có NFC và jack 3.5mm"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/02/25/infinix-smart-20-launch-specifications-features/"
     ]
   },
   {
