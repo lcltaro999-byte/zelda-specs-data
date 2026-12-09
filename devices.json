@@ -8869,6 +8869,42 @@
     ]
   },
   {
+    "id": "iqoo-neo-10",
+    "b": "vivo",
+    "n": "iQOO Neo 10",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-05-26",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "8GB / 12GB / 16GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.78\" AMOLED, 1260x2800, 144Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "120W có dây",
+    "ip": "IP65",
+    "wt": 206,
+    "dim": "",
+    "net": "5G",
+    "col": "Titanium Chrome, Inferno Red",
+    "hl": [
+      "Pin 7000mAh, sạc nhanh 120W",
+      "Chip Snapdragon 8s Gen 4 kèm chip chơi game Q1, màn 144Hz"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/iQoo-Neo-10-debuts-as-India-s-slimmest-7-000mAh-smartphone.1024694.0.html",
+      "https://www.gizmochina.com/2025/05/09/iqoo-neo-10-india-key-specifications/"
+    ]
+  },
+  {
     "id": "xiaomi-civi-5-pro",
     "b": "Xiaomi",
     "n": "Xiaomi Civi 5 Pro",
@@ -9044,6 +9080,78 @@
     "src": [
       "https://www.notebookcheck.net/Xiaomi-Redmi-Turbo-4-Pro.983641.0.html",
       "https://www.notebookcheck.net/Redmi-Turbo-4-Pro-debuts-with-Snapdragon-8s-Gen-4-and-7-550mAh-battery-for-$301.1004418.0.html"
+    ]
+  },
+  {
+    "id": "vivo-x200-ultra",
+    "b": "vivo",
+    "n": "vivo X200 Ultra",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-04-21",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, OriginOS 5",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.82\" LTPO AMOLED, 1440x3168, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "200MP tele periscope 3.7x"
+    ],
+    "fc": "50MP",
+    "vid": "8K; 4K120",
+    "bat": 6000,
+    "chg": "90W có dây, 40W không dây",
+    "ip": "IP68, IP69",
+    "wt": 232,
+    "dim": "163.14 x 76.76 x 8.69 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC",
+    "col": "Đen, Đỏ, Bạc",
+    "hl": [
+      "Camera tele 200MP Zeiss APO cùng hai chip xử lý ảnh VS1 và V3+",
+      "Màn 2K cong 6.82 inch, pin 6000mAh sạc nhanh 90W"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/04/21/vivo-x200-ultra-launched-china/"
+    ]
+  },
+  {
+    "id": "vivo-x200s",
+    "b": "vivo",
+    "n": "vivo X200s",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-04-21",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, OriginOS 5",
+    "chip": "MediaTek Dimensity 9400+",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.67\" OLED, 1260x2800, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele periscope 3x"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 6200,
+    "chg": "90W có dây, 40W không dây",
+    "ip": "IP68, IP69",
+    "wt": 203,
+    "dim": "160.1 x 74.29 x 7.99 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC",
+    "col": "Tím nhạt, Xanh bạc hà, Trắng, Đen",
+    "hl": [
+      "Chip Dimensity 9400+ với ba camera 50MP, có tele periscope 3x",
+      "Pin 6200mAh trong thân máy mỏng khoảng 8mm"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/04/21/vivo-x200s-launches-with-overclocked-dimensity-9400-plus-and-three-50mp-cameras/"
     ]
   },
   {
