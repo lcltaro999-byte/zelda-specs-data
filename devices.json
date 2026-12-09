@@ -6722,6 +6722,40 @@
     ]
   },
   {
+    "id": "black-shark-gaming-tablet",
+    "b": "Black Shark",
+    "n": "Black Shark Gaming Tablet",
+    "t": "t",
+    "seg": "u",
+    "a": "2026-02",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16",
+    "chip": "Snapdragon 8s Gen 3",
+    "ram": "12GB",
+    "rom": "256GB",
+    "scr": "8.8\" IPS LCD, 2560x1600, 144Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 7300,
+    "chg": "",
+    "ip": "",
+    "wt": 332,
+    "dim": "",
+    "net": "Wi-Fi 6, Bluetooth 5.4, DisplayPort",
+    "col": "Đen, Bạc",
+    "hl": [
+      "Máy tính bảng gaming 8.8 inch gọn nhẹ, màn 2.5K tần số quét 144Hz",
+      "Snapdragon 8s Gen 3, pin 7.300mAh, khe thẻ nhớ TF đến 2TB"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/02/25/xiaomi-black-shark-gaming-tablet-global-price-specs/"
+    ]
+  },
+  {
     "id": "redmi-turbo-5",
     "b": "Xiaomi",
     "n": "Redmi Turbo 5",
