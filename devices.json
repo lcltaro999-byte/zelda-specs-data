@@ -1409,6 +1409,41 @@
     ]
   },
   {
+    "id": "tecno-spark-50c",
+    "b": "TECNO",
+    "n": "TECNO Spark 50c",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-09-16",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS 16",
+    "chip": "MediaTek Helio G81",
+    "ram": "4GB",
+    "rom": "64GB / 128GB / 256GB",
+    "scr": "6.78\" IPS LCD, 720x1600, 120Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5200,
+    "chg": "15W có dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "4G, NFC, FM radio, jack 3.5mm",
+    "col": "",
+    "hl": [
+      "Chống nước bụi IP68/IP69 và chịu rơi 1.7m trong tầm giá phổ thông",
+      "Màn hình 120Hz, pin 5.200mAh"
+    ],
+    "src": [
+      "https://www.mymobileindia.com/tecno-spark-50c-launched-with-ip69-rating-120hz-display-5200mah-battery/",
+      "https://www.gsmarena.com/tecno_spark_50c-15016.php"
+    ]
+  },
+  {
     "id": "iphone-duo",
     "b": "Apple",
     "n": "iPhone Duo",
@@ -1796,6 +1831,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/08/28/honor-600s-5g-launched-price-specifications/"
+    ]
+  },
+  {
+    "id": "tecno-spark-go-3-pro",
+    "b": "TECNO",
+    "n": "TECNO Spark Go 3 Pro",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-08-28",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS",
+    "chip": "MediaTek Helio G81 (một số nguồn ghi Unisoc T7250)",
+    "ram": "4GB",
+    "rom": "64GB / 128GB",
+    "scr": "6.78\" IPS LCD, 720x1526, 120Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5200,
+    "chg": "15W có dây",
+    "ip": "IP68/IP69",
+    "wt": 194,
+    "dim": "168.32 x 79.22 x 8.04 mm",
+    "net": "4G, Wi-Fi, hồng ngoại, loa kép DTS",
+    "col": "Đỏ Burgundy, Đen Eclipse, Bạc Mist, Cam Sunrise",
+    "hl": [
+      "Chống nước IP68/IP69, chịu rơi SGS 1.5m",
+      "Màn hình 120Hz, pin 5.200mAh giá dưới 170 USD"
+    ],
+    "src": [
+      "https://propakistani.pk/2026/08/29/tecno-spark-go-3-pro-launches-with-full-waterproofing-for-below-170/",
+      "https://www.phonearena.com/news/the-worlds-slimmest-phone-just-got-an-offspring_id182932"
     ]
   },
   {
