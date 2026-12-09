@@ -8162,5 +8162,76 @@
     "src": [
       "https://en.wikipedia.org/wiki/Xiaomi_17"
     ]
+  },
+  {
+    "id": "redmi-turbo-4-pro",
+    "b": "Xiaomi",
+    "n": "Redmi Turbo 4 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-04-24",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.83\" AMOLED, 1280x2800, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "20MP",
+    "vid": "",
+    "bat": 7550,
+    "chg": "90W có dây",
+    "ip": "IP68",
+    "wt": 219,
+    "dim": "",
+    "net": "5G, Wi-Fi 6, NFC",
+    "col": "",
+    "hl": [
+      "Snapdragon 8s Gen 4, pin 7.550mAh",
+      "Màn hình AMOLED 1.5K 120Hz, giá khởi điểm khoảng 2.199 NDT"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-Redmi-Turbo-4-Pro.983641.0.html",
+      "https://www.notebookcheck.net/Redmi-Turbo-4-Pro-debuts-with-Snapdragon-8s-Gen-4-and-7-550mAh-battery-for-$301.1004418.0.html"
+    ]
+  },
+  {
+    "id": "redmi-turbo-4",
+    "b": "Xiaomi",
+    "n": "Redmi Turbo 4",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-01-02",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Dimensity 8400-Ultra",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.67\" AMOLED, 1220x2712, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "20MP",
+    "vid": "",
+    "bat": 6550,
+    "chg": "90W có dây",
+    "ip": "IP68",
+    "wt": 203.5,
+    "dim": "161 x 75.2 x 8.1 mm",
+    "net": "5G, Wi-Fi 6, NFC",
+    "col": "",
+    "hl": [
+      "Pin 6.550mAh sạc nhanh 90W",
+      "Màn hình AMOLED 120Hz, kháng nước IP68"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-Redmi-Turbo-4.983588.0.html"
+    ]
   }
 ]
