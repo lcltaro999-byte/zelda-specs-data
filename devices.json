@@ -1941,6 +1941,41 @@
     ]
   },
   {
+    "id": "tecno-pova-8-pro",
+    "b": "TECNO",
+    "n": "TECNO Pova 8 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-08-13",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS",
+    "chip": "MediaTek Dimensity 7400 Ultimate, chip đồ họa P1",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 1208x2644, 144Hz, 4500 nits",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "13MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "45W có dây",
+    "ip": "IP66/IP68/IP69K",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, NFC, hồng ngoại",
+    "col": "Trắng Arc, Đen Graphite, Xanh Tundra",
+    "hl": [
+      "Chip đồ họa P1 riêng và tản nhiệt VC 5.000mm² cho chơi game",
+      "Màn AMOLED 144Hz, pin 6.500mAh, kháng nước IP69K"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Tecno-launches-new-midrange-smartphone-with-graphic-chip-and-matrix-display.1368002.0.html"
+    ]
+  },
+  {
     "id": "honor-robot-phone",
     "b": "Honor",
     "n": "Honor Robot Phone",
@@ -4811,6 +4846,40 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/03/30/vivo-x300-ultra-launch-specs-price-camera-features/"
+    ]
+  },
+  {
+    "id": "tecno-spark-50-5g",
+    "b": "TECNO",
+    "n": "TECNO Spark 50 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-03-27",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS 16",
+    "chip": "MediaTek Dimensity 6400",
+    "ram": "4GB / 6GB",
+    "rom": "128GB",
+    "scr": "6.78\" HD+, 120Hz, 560 nits",
+    "cam": [
+      "50MP chính f/1.85"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "45W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi băng tần kép, Bluetooth 5.3, jack 3.5mm",
+    "col": "Tím, Đen, Xanh bạc hà, Vàng champagne",
+    "hl": [
+      "Pin 6.500mAh sạc nhanh 45W, màn 120Hz",
+      "Đạt chuẩn MIL-STD-810H, giữ jack tai nghe 3.5mm"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Tecno-unveils-new-budget-smartphone-with-Pixel-10-style-look.1260668.0.html"
     ]
   },
   {
