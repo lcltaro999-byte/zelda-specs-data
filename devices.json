@@ -629,6 +629,40 @@
     ]
   },
   {
+    "id": "tecno-spark-50s-5g",
+    "b": "TECNO",
+    "n": "TECNO Spark 50s 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-10-16",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS 16",
+    "chip": "MediaTek Dimensity 6400",
+    "ram": "6GB / 8GB",
+    "rom": "128GB",
+    "scr": "6.78\" LCD, 720x1576, 120Hz, 560 nits",
+    "cam": [
+      "50MP chính f/1.85"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "45W có dây",
+    "ip": "IP64",
+    "wt": 210,
+    "dim": "",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.3, jack 3.5mm",
+    "col": "Đỏ rượu vang, Xanh nhạt",
+    "hl": [
+      "Pin 6.500mAh sạc nhanh 45W, màn 120Hz",
+      "Đạt chuẩn MIL-STD-810H, hỗ trợ thẻ nhớ microSD"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/10/16/tecno-spark-50s-5g-launched-price-specs/"
+    ]
+  },
+  {
     "id": "oneplus-16",
     "b": "OnePlus",
     "n": "OnePlus 16",
@@ -2856,6 +2890,40 @@
     ]
   },
   {
+    "id": "tecno-pova-8-5g",
+    "b": "TECNO",
+    "n": "TECNO Pova 8 5G",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-06-11",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS 16",
+    "chip": "MediaTek Dimensity 7100",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.76\" IPS LCD, 1080x2344, 144Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "13MP",
+    "vid": "",
+    "bat": 8000,
+    "chg": "45W có dây",
+    "ip": "IP64",
+    "wt": 225,
+    "dim": "",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.4, NFC",
+    "col": "",
+    "hl": [
+      "Pin khủng 8.000mAh sạc nhanh 45W",
+      "Màn 144Hz kèm màn hình phụ Alive Matrix ở mặt lưng"
+    ],
+    "src": [
+      "https://www.91mobiles.com/tecno-pova-8-5g-price-in-india"
+    ]
+  },
+  {
     "id": "realme-p4r",
     "b": "realme",
     "n": "realme P4R 5G",
@@ -4464,6 +4532,40 @@
     ]
   },
   {
+    "id": "tecno-spark-50-4g",
+    "b": "TECNO",
+    "n": "TECNO Spark 50 4G",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-04-14",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS 16",
+    "chip": "MediaTek Helio G81",
+    "ram": "4GB / 6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" LCD, 720x1600, 120Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "18W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "4G, loa stereo, IR blaster",
+    "col": "",
+    "hl": [
+      "Pin 7.000mAh dung lượng lớn",
+      "Màn 120Hz, kháng bụi nước IP64, có IR blaster"
+    ],
+    "src": [
+      "https://www.gsmarena.com/tecno_spark_50_4g-14596.php"
+    ]
+  },
+  {
     "id": "redmi-a7-pro",
     "b": "Xiaomi",
     "n": "Redmi A7 Pro",
@@ -5702,6 +5804,42 @@
     ],
     "src": [
       "https://en.wikipedia.org/wiki/IPad_Air_(8th_generation)"
+    ]
+  },
+  {
+    "id": "tecno-camon-50-ultra",
+    "b": "TECNO",
+    "n": "TECNO Camon 50 Ultra",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-03-02",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, HiOS 16",
+    "chip": "MediaTek Dimensity 7400 Ultimate",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 1208x2644, 144Hz",
+    "cam": [
+      "50MP chính (Sony LYT-700C, OIS)",
+      "8MP góc siêu rộng",
+      "50MP tele 3x"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "45W có dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Camera tele 3x và cảm biến chính Sony LYT-700C có OIS",
+      "Màn AMOLED 144Hz, pin 6.500mAh, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/product/tecno-camon-50-ultra/"
     ]
   },
   {
@@ -7144,6 +7282,40 @@
     "src": [
       "https://andro-news.com/en/devices/zte-blade-v80-max-en/",
       "https://clickmobile.ro/blog/en/zte-blade-v80-max"
+    ]
+  },
+  {
+    "id": "tecno-spark-go-3",
+    "b": "TECNO",
+    "n": "TECNO Spark Go 3",
+    "t": "p",
+    "seg": "e",
+    "a": "2026-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HiOS 15",
+    "chip": "Unisoc T7250",
+    "ram": "4GB",
+    "rom": "64GB / 128GB",
+    "scr": "6.74\" IPS LCD, 720x1600, 120Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5000,
+    "chg": "15W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "4G",
+    "col": "",
+    "hl": [
+      "Máy giá rẻ pin 5.000mAh, màn 120Hz",
+      "Kháng bụi nước IP64"
+    ],
+    "src": [
+      "https://www.91mobiles.com/tecno-spark-go-3-price-in-india"
     ]
   },
   {
