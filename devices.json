@@ -8092,6 +8092,76 @@
     ]
   },
   {
+    "id": "poco-pad-m1",
+    "b": "Xiaomi",
+    "n": "POCO Pad M1",
+    "t": "t",
+    "seg": "m",
+    "a": "2025-11-26",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Snapdragon 7s Gen 4",
+    "ram": "8GB",
+    "rom": "256GB",
+    "scr": "12.1\" IPS LCD, 2560x1600, 120Hz",
+    "cam": [
+      "8MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 12000,
+    "chg": "33W có dây, 27W sạc ngược",
+    "ip": "",
+    "wt": 610,
+    "dim": "279.8 x 181.65 x 7.5 mm",
+    "net": "Wi-Fi 6E",
+    "col": "Xám, Xanh",
+    "hl": [
+      "Màn hình 12,1 inch 2.5K 120Hz, 4 loa Dolby Atmos.",
+      "Pin 12000mAh, hỗ trợ thẻ microSD và giữ jack 3,5mm."
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-Poco-Pad-M1.1185130.0.html",
+      "https://www.gizmochina.com/2025/11/26/poco-pad-x1-with-3-2k-144hz-display-snapdragon-7-gen-3-debuts-with-the-budget-poco-pad-m1/"
+    ]
+  },
+  {
+    "id": "poco-pad-x1",
+    "b": "Xiaomi",
+    "n": "POCO Pad X1",
+    "t": "t",
+    "seg": "u",
+    "a": "2025-11-26",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Snapdragon 7+ Gen 3",
+    "ram": "8GB",
+    "rom": "256GB / 512GB",
+    "scr": "11.2\" LCD, 3200x2136, 144Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "4K30",
+    "bat": 8850,
+    "chg": "45W có dây",
+    "ip": "",
+    "wt": 500,
+    "dim": "251.22 x 173.42 x 6.18 mm",
+    "net": "Wi-Fi 6E, NFC",
+    "col": "Xanh, Xám",
+    "hl": [
+      "Màn hình 3.2K 144Hz tỷ lệ 3:2, mỏng 6,18mm.",
+      "Snapdragon 7+ Gen 3, 4 loa Dolby Atmos, hỗ trợ bút."
+    ],
+    "src": [
+      "https://www.notebookcheck.net/A-powerful-all-in-one-tablet-for-smart-spenders-Xiaomi-Poco-Pad-X1-review.1221887.0.html",
+      "https://www.gizmochina.com/2025/11/26/poco-pad-x1-with-3-2k-144hz-display-snapdragon-7-gen-3-debuts-with-the-budget-poco-pad-m1/"
+    ]
+  },
+  {
     "id": "redmi-k90-pro-max",
     "b": "Xiaomi",
     "n": "Redmi K90 Pro Max",
@@ -8128,6 +8198,42 @@
     ]
   },
   {
+    "id": "redmi-k90",
+    "b": "Xiaomi",
+    "n": "Redmi K90",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-10-23",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, HyperOS 3",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.59\" LTPO OLED, 2K, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "50MP tele 2.5x"
+    ],
+    "fc": "20MP",
+    "vid": "",
+    "bat": 7100,
+    "chg": "100W có dây",
+    "ip": "IP68",
+    "wt": 206,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC",
+    "col": "Tím nhạt, Xanh nước, Đen, Trắng",
+    "hl": [
+      "Chip Snapdragon 8 Elite với pin 7100mAh sạc nhanh 100W.",
+      "Loa kép tinh chỉnh bởi Bose, kháng nước IP68/IP69."
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/10/23/redmi-k90-launches-with-snapdragon-8-elite-bose-tuned-speaker-and-7100mah-battery-under-400/"
+    ]
+  },
+  {
     "id": "xiaomi-17-pro",
     "b": "Xiaomi",
     "n": "Xiaomi 17 Pro",
@@ -8161,6 +8267,146 @@
     ],
     "src": [
       "https://en.wikipedia.org/wiki/Xiaomi_17"
+    ]
+  },
+  {
+    "id": "redmi-pad-2-pro",
+    "b": "Xiaomi",
+    "n": "Redmi Pad 2 Pro",
+    "t": "t",
+    "seg": "m",
+    "a": "2025-09-24",
+    "vn": "",
+    "cn": false,
+    "os": "HyperOS 2",
+    "chip": "Snapdragon 7s Gen 4",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "12.1\" LCD, 2560x1600, 120Hz",
+    "cam": [
+      "8MP chính (bản 5G: 13MP)"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 12000,
+    "chg": "33W có dây",
+    "ip": "",
+    "wt": 610,
+    "dim": "279.8 x 181.65 x 7.5 mm",
+    "net": "Wi-Fi 6, Bluetooth 5.4 (có bản 5G)",
+    "col": "Tím oải hương, Bạc, Xám than chì",
+    "hl": [
+      "Màn hình 12.1 inch 2.5K 120Hz, hỗ trợ thẻ microSD đến 2TB",
+      "Pin 12.000mAh, loa kép Dolby Atmos 4 loa"
+    ],
+    "src": [
+      "https://m.gsmarena.com/redmi_pad_2_pro_and_xiaomi_pad_mini_debut-news-69654.php",
+      "https://www.mi.com/global/product/redmi-pad-2-pro/specs/"
+    ]
+  },
+  {
+    "id": "xiaomi-pad-mini",
+    "b": "Xiaomi",
+    "n": "Xiaomi Pad Mini",
+    "t": "t",
+    "seg": "u",
+    "a": "2025-09-24",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2",
+    "chip": "MediaTek Dimensity 9400+",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "8.8\" LCD, 1880x3008, 165Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "4K",
+    "bat": 7500,
+    "chg": "67W có dây",
+    "ip": "",
+    "wt": 326,
+    "dim": "205.1 x 132 x 6.5 mm",
+    "net": "Wi-Fi 7, Bluetooth 5.4",
+    "col": "Xám, Tím",
+    "hl": [
+      "Máy tính bảng nhỏ gọn 8.8 inch, màn hình 165Hz",
+      "Chip Dimensity 9400+, pin 7.500mAh sạc 67W, khung kim loại nguyên khối"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/09/24/xiaomi-pad-mini-launched-globally-specs-price/"
+    ]
+  },
+  {
+    "id": "redmi-15c-5g",
+    "b": "Xiaomi",
+    "n": "Redmi 15C 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-09-18",
+    "vn": "",
+    "cn": false,
+    "os": "HyperOS",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.9\" LCD, 720x1600, 120Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 6000,
+    "chg": "33W có dây",
+    "ip": "",
+    "wt": 211,
+    "dim": "173.16 x 81.07 x 8.2 mm",
+    "net": "5G",
+    "col": "Đen nửa đêm, Xanh bạc hà, Tím hoàng hôn",
+    "hl": [
+      "Chip Dimensity 6300 hỗ trợ 5G trong tầm giá rẻ",
+      "Pin 6.000mAh, màn hình 6.9 inch 120Hz"
+    ],
+    "src": [
+      "https://m.gsmarena.com/redmi_15c_5g_launches_with_dimensity_6300_chipset_same_6000mah_battery-news-69567.php",
+      "https://www.mi.com/global/product/redmi-15c-5g/specs/"
+    ]
+  },
+  {
+    "id": "poco-c85",
+    "b": "Xiaomi",
+    "n": "POCO C85",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-09-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2",
+    "chip": "MediaTek Helio G81 Ultra",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.9\" IPS LCD, 720x1600, 120Hz",
+    "cam": [
+      "50MP chính",
+      "phụ (không rõ)"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "33W có dây, 10W sạc ngược",
+    "ip": "IP64",
+    "wt": 205,
+    "dim": "171.6 x 79.5 x 8 mm",
+    "net": "4G, Wi-Fi 5, NFC",
+    "col": "Xanh lá, Tím, Đen",
+    "hl": [
+      "Pin 6000mAh với sạc nhanh 33W và sạc ngược có dây 10W.",
+      "Màn hình 6,9 inch 120Hz, chuẩn IP64 trong tầm giá phổ thông."
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/09/01/poco-c85-launches-with-helio-g81-ultra-chip-and-6000mah-battery/",
+      "https://www.notebookcheck.net/Xiaomi-Poco-C85.1173540.0.html"
     ]
   },
   {
@@ -8339,6 +8585,256 @@
     ]
   },
   {
+    "id": "redmi-note-14-se",
+    "b": "Xiaomi",
+    "n": "Redmi Note 14 SE",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-07-28",
+    "vn": "",
+    "cn": false,
+    "os": "HyperOS",
+    "chip": "MediaTek Dimensity 7025 Ultra",
+    "ram": "6GB",
+    "rom": "128GB",
+    "scr": "6.67\" AMOLED, 1080x2400, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "2MP độ sâu"
+    ],
+    "fc": "20MP",
+    "vid": "",
+    "bat": 5110,
+    "chg": "45W có dây",
+    "ip": "IP64",
+    "wt": 190,
+    "dim": "162.4 x 75.7 x 7.99 mm",
+    "net": "5G",
+    "col": "Đỏ Crimson, Trắng Mystique, Đen Titan",
+    "hl": [
+      "Bản đổi tên của Redmi Note 14 5G với màu Crimson Art mới",
+      "Màn hình AMOLED 120Hz, pin 5.110mAh sạc nhanh 45W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-SE-officially-launches-with-pricing-also-revealed-before-full-release.1070645.0.html",
+      "https://m.gsmarena.com/redmi_note_14_se_now_official_with_familiar_looks_and_specs-news-68785.php"
+    ]
+  },
+  {
+    "id": "redmi-k80-ultra",
+    "b": "Xiaomi",
+    "n": "Redmi K80 Ultra",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-06-26",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, HyperOS 2",
+    "chip": "MediaTek Dimensity 9400+",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.83\" OLED, 1280x2772, 144Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "20MP",
+    "vid": "8K",
+    "bat": 7410,
+    "chg": "100W có dây",
+    "ip": "IP68, IP69",
+    "wt": 219,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC",
+    "col": "Xám đá, Trắng, Xanh lá, Xanh băng",
+    "hl": [
+      "Dimensity 9400+ mạnh mẽ, màn hình OLED 144Hz độ sáng 3200 nit.",
+      "Pin silicon-carbon 7410mAh, sạc 100W."
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/06/26/redmi-k80-ultra-launched-china-specs-price/",
+      "https://www.notebookcheck.net/Xiaomi-Redmi-K80-Series.938039.0.html"
+    ]
+  },
+  {
+    "id": "redmi-k-pad",
+    "b": "Xiaomi",
+    "n": "Redmi K Pad",
+    "t": "t",
+    "seg": "u",
+    "a": "2025-06-26",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, HyperOS 2",
+    "chip": "MediaTek Dimensity 9400+",
+    "ram": "8GB / 12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "8.8\" LCD, 3008x1880, 165Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 7500,
+    "chg": "67W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "Wi-Fi 7",
+    "col": "Xanh lá, Tím khói, Đen",
+    "hl": [
+      "Máy tính bảng 8.8 inch với chip Dimensity 9400+ hàng đầu.",
+      "Màn hình 3K 165Hz, pin 7500mAh, thân kim loại nguyên khối."
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/06/26/redmi-k-pad-tablet-launched-china-specs-price/"
+    ]
+  },
+  {
+    "id": "xiaomi-mix-flip-2",
+    "b": "Xiaomi",
+    "n": "Xiaomi Mix Flip 2",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-06-26",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, HyperOS",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.86\" AMOLED gập, 2912x1224, 120Hz; màn phụ 4.01\" AMOLED",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5165,
+    "chg": "67W có dây, 50W không dây",
+    "ip": "",
+    "wt": 199,
+    "dim": "166.9 x 73.8 x 7.6 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC",
+    "col": "",
+    "hl": [
+      "Điện thoại gập vỏ sò với pin 5165mAh, lớn nhất phân khúc.",
+      "Snapdragon 8 Elite, camera kép 50MP tinh chỉnh bởi Leica."
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-Mix-Flip-2.1080899.0.html",
+      "https://www.notebookcheck.net/Xiaomi-Mix-Flip-2-now-official-to-rival-Motorola-Razr-60-Ultra-with-dual-50-MP-cameras-and-signficant-battery-upgrade.1045118.0.html"
+    ]
+  },
+  {
+    "id": "xiaomi-civi-5-pro",
+    "b": "Xiaomi",
+    "n": "Xiaomi Civi 5 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-05-22",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.55\" OLED, 1.5K, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele 2x",
+      "12MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "67W",
+    "ip": "",
+    "wt": 184,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, NFC",
+    "col": "Tím tinh vân, Hồng anh đào, Đen, Trắng",
+    "hl": [
+      "Camera Leica ba ống kính 50MP, camera selfie 50MP.",
+      "Pin silicon-carbon 6000mAh, thân máy mỏng 7.45mm."
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/05/22/xiaomi-civi-5-pro-debuts-with-snapdragon-8s-gen-4-and-leica-cameras/"
+    ]
+  },
+  {
+    "id": "xiaomi-15s-pro",
+    "b": "Xiaomi",
+    "n": "Xiaomi 15S Pro",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-05-22",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Xiaomi XRING O1",
+    "ram": "16GB",
+    "rom": "512GB / 1TB",
+    "scr": "6.73\" LTPO OLED, 1440x3200, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele 5x"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 6100,
+    "chg": "90W có dây, 50W không dây",
+    "ip": "IP68",
+    "wt": 216,
+    "dim": "161.3 x 75.3 x 8.3 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC",
+    "col": "Sợi rồng, Xanh da trời",
+    "hl": [
+      "Điện thoại đầu tiên dùng chip tự thiết kế Xiaomi XRING O1 3nm.",
+      "Ba camera 50MP, pin 6100mAh, sạc 90W có dây và 50W không dây."
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-15S-Pro-now-official-with-Xring-O1-and-special-carbon-fibre-design.1022347.0.html",
+      "https://www.notebookcheck.net/Xiaomi-15S-Pro.1070684.0.html"
+    ]
+  },
+  {
+    "id": "xiaomi-pad-7-ultra",
+    "b": "Xiaomi",
+    "n": "Xiaomi Pad 7 Ultra",
+    "t": "t",
+    "seg": "f",
+    "a": "2025-05-22",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Xiaomi XRING O1",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "14\" OLED, 2136x3200, 120Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 12000,
+    "chg": "120W có dây",
+    "ip": "",
+    "wt": 609,
+    "dim": "5.1 mm (dày)",
+    "net": "Wi-Fi 7, Bluetooth 5.4, NFC",
+    "col": "",
+    "hl": [
+      "Máy tính bảng đầu tiên dùng chip XRING O1 tự phát triển của Xiaomi",
+      "Màn hình OLED 14 inch 3.2K 120Hz, mỏng 5.1mm, pin 12.000mAh"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/05/22/xiaomi-pad-7-ultra-is-official-with-a-14-inch-oled-screen-and-custom-xring-o1-chip/"
+    ]
+  },
+  {
     "id": "redmi-turbo-4-pro",
     "b": "Xiaomi",
     "n": "Redmi Turbo 4 Pro",
@@ -8375,6 +8871,185 @@
     ]
   },
   {
+    "id": "poco-c71",
+    "b": "Xiaomi",
+    "n": "POCO C71",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-04-04",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15 (Go Edition)",
+    "chip": "Unisoc T7250",
+    "ram": "4GB / 6GB",
+    "rom": "64GB / 128GB",
+    "scr": "6.88\" IPS LCD, 720x1640, 120Hz",
+    "cam": [
+      "32MP chính",
+      "phụ (không rõ)"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5200,
+    "chg": "15W có dây",
+    "ip": "IP52",
+    "wt": 193,
+    "dim": "",
+    "net": "4G, Wi-Fi 5",
+    "col": "Đen, Vàng, Xanh",
+    "hl": [
+      "Màn hình 6,88 inch 120Hz trong tầm giá phổ thông.",
+      "Pin 5200mAh, hỗ trợ thẻ nhớ tới 2TB và giữ jack tai nghe 3,5mm."
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-launches-the-Poco-C71-to-take-on-the-Samsung-Galaxy-M06.992842.0.html"
+    ]
+  },
+  {
+    "id": "poco-f7-ultra",
+    "b": "Xiaomi",
+    "n": "POCO F7 Ultra",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-03-27",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.67\" AMOLED, 1440x3200, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele 2.5x",
+      "32MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "4K60",
+    "bat": 5300,
+    "chg": "120W có dây, 50W không dây",
+    "ip": "IP68",
+    "wt": 212,
+    "dim": "160.26 x 74.95 x 8.39 mm",
+    "net": "5G, Wi-Fi 7, NFC",
+    "col": "Đen, Vàng",
+    "hl": [
+      "Snapdragon 8 Elite mạnh nhất phân khúc, kèm chip đồ họa Vision Booster D1.",
+      "Màn hình WQHD+ 120Hz, sạc nhanh 120W và sạc không dây 50W."
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-Poco-F7-Ultra-review-Ultra-fast-smartphone-aims-to-challenge-the-competition.993578.0.html"
+    ]
+  },
+  {
+    "id": "redmi-a5",
+    "b": "Xiaomi",
+    "n": "Redmi A5",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-03-21",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15 (Go edition)",
+    "chip": "Unisoc T7250",
+    "ram": "3GB / 4GB",
+    "rom": "64GB / 128GB",
+    "scr": "6.88\" IPS LCD, 720x1640, 120Hz",
+    "cam": [
+      "32MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 5200,
+    "chg": "15W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "4G",
+    "col": "",
+    "hl": [
+      "Màn hình lớn 6.88 inch 120Hz trong tầm giá phổ thông",
+      "Pin 5.200mAh, chạy Android 15 Go"
+    ],
+    "src": [
+      "https://m.gsmarena.com/xiaomi_redmi_a5_4g-13737.php"
+    ]
+  },
+  {
+    "id": "redmi-note-14s",
+    "b": "Xiaomi",
+    "n": "Redmi Note 14S",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-03-14",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15",
+    "chip": "MediaTek Helio G99 Ultra",
+    "ram": "8GB",
+    "rom": "256GB",
+    "scr": "6.67\" AMOLED, 1080x2400, 120Hz",
+    "cam": [
+      "200MP chính",
+      "8MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 5000,
+    "chg": "67W có dây",
+    "ip": "IP64",
+    "wt": 179,
+    "dim": "161.1 x 75 x 8 mm",
+    "net": "4G, Wi-Fi 5, NFC",
+    "col": "Xanh dương, Đen, Tím",
+    "hl": [
+      "Camera chính 200MP, màn hình AMOLED 120Hz.",
+      "Sạc nhanh 67W, chuẩn IP64."
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14S.995640.0.html",
+      "https://www.gizmochina.com/2025/03/14/redmi-quietly-launches-the-note-14s-because-its-basically-the-same-phone-as-before/"
+    ]
+  },
+  {
+    "id": "redmi-note-14-pro-4g",
+    "b": "Xiaomi",
+    "n": "Redmi Note 14 Pro 4G",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-01-10",
+    "vn": "",
+    "cn": false,
+    "os": "HyperOS",
+    "chip": "MediaTek Helio G100 Ultra",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.67\" AMOLED, 1080x2400, 120Hz",
+    "cam": [
+      "200MP chính",
+      "8MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5500,
+    "chg": "45W có dây",
+    "ip": "IP64",
+    "wt": 180,
+    "dim": "162.2 x 74.9 x 8.2 mm",
+    "net": "4G",
+    "col": "Đen nửa đêm, Tím Aurora, Xanh đại dương, Vàng cát",
+    "hl": [
+      "Camera chính 200MP có OIS cảm biến 1/1.4 inch",
+      "Màn hình AMOLED 120Hz, pin 5.500mAh sạc 45W"
+    ],
+    "src": [
+      "https://m.gsmarena.com/xiaomi_redmi_note_14_pro_4g_(global)-13614.php",
+      "https://www.mi.com/uk/product/redmi-note-14-pro/specs/"
+    ]
+  },
+  {
     "id": "redmi-turbo-4",
     "b": "Xiaomi",
     "n": "Redmi Turbo 4",
@@ -8407,6 +9082,41 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Xiaomi-Redmi-Turbo-4.983588.0.html"
+    ]
+  },
+  {
+    "id": "redmi-note-14-4g",
+    "b": "Xiaomi",
+    "n": "Redmi Note 14 4G",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-01",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "MediaTek Helio G99 Ultra",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.67\" AMOLED, 1080x2400, 120Hz",
+    "cam": [
+      "108MP chính",
+      "2MP macro"
+    ],
+    "fc": "20MP",
+    "vid": "",
+    "bat": 5500,
+    "chg": "33W có dây",
+    "ip": "IP54",
+    "wt": 0,
+    "dim": "",
+    "net": "4G",
+    "col": "Tím, Đen, Xanh dương, Xanh lá",
+    "hl": [
+      "Màn hình AMOLED 6,67 inch 120Hz, độ sáng tối đa 1800 nit.",
+      "Camera chính 108MP và pin 5500mAh."
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/01/13/redmi-note-14-note-14-pro-launched-globally/"
     ]
   }
 ]
