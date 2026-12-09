@@ -3827,6 +3827,43 @@
     ]
   },
   {
+    "id": "infinix-note-60-ultra",
+    "b": "Infinix",
+    "n": "Infinix Note 60 Ultra",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-05",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, XOS 16",
+    "chip": "MediaTek Dimensity 8400 Ultimate",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 1.5K, 144Hz",
+    "cam": [
+      "200MP chính OIS",
+      "50MP tele 3.5x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "",
+    "wt": 220,
+    "dim": "",
+    "net": "5G, Wi-Fi, Bluetooth, NFC, vệ tinh hai chiều",
+    "col": "",
+    "hl": [
+      "Camera chính 200MP kèm tele periscope 3.5x, thiết kế hợp tác Pininfarina",
+      "Pin silicon-carbon 7.000mAh, sạc nhanh 100W"
+    ],
+    "src": [
+      "https://www.mobolist.net/en/devices/infinix-note-60-ultra",
+      "https://www.notebookcheck.net/Infinix-Hot-60-Series.1095391.0.html"
+    ]
+  },
+  {
     "id": "motorola-razr-ultra-2026",
     "b": "Motorola",
     "n": "Motorola Razr Ultra 2026",
@@ -4985,6 +5022,42 @@
     ]
   },
   {
+    "id": "infinix-gt-50-pro",
+    "b": "Infinix",
+    "n": "Infinix GT 50 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2026-04",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, XOS 16",
+    "chip": "MediaTek Dimensity 8400 Ultimate",
+    "ram": "12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 1208x2644, 144Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "13MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "45W có dây, 30W không dây",
+    "ip": "",
+    "wt": 198,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Máy chơi game với tản nhiệt chất lỏng và phím kích áp lực GT Trigger",
+      "Màn AMOLED 144Hz, độ sáng đỉnh 4.500 nit"
+    ],
+    "src": [
+      "https://www.91mobiles.com/infinix-gt-50-pro-price-in-india",
+      "https://www.notebookcheck.net/Infinix-Hot-60-Series.1095391.0.html"
+    ]
+  },
+  {
     "id": "vivo-x300-ultra",
     "b": "vivo",
     "n": "vivo X300 Ultra",
@@ -5431,6 +5504,40 @@
     "src": [
       "https://m.gsmarena.com/iqoo_z11x_5g_is_here_with_dimensity_7400_turbo_soc_and_7200mah_battery_-news-71923.php",
       "https://www.notebookcheck.net/Vivo-iQOO-Z11x.1304686.0.html"
+    ]
+  },
+  {
+    "id": "infinix-note-60-pro",
+    "b": "Infinix",
+    "n": "Infinix Note 60 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-03-11",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, XOS 16",
+    "chip": "Snapdragon 7s Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" AMOLED, 1208x2644, 144Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây, 30W không dây",
+    "ip": "",
+    "wt": 202,
+    "dim": "",
+    "net": "5G, Wi-Fi, Bluetooth 5.4, NFC, hồng ngoại",
+    "col": "Xanh đại dương, Titan sương, Cam, Đen, Nâu, Bạc",
+    "hl": [
+      "Chip Snapdragon 7s Gen 4, sạc nhanh 90W",
+      "Màn AMOLED 144Hz, độ sáng đỉnh 4.500 nit"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Infinix_Note_60_Pro"
     ]
   },
   {
@@ -6261,6 +6368,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2026/02/18/tecno-launches-camon-50-and-camon-50-pro-with-144hz-amoled-screen-6150mah-battery/"
+    ]
+  },
+  {
+    "id": "infinix-note-60",
+    "b": "Infinix",
+    "n": "Infinix Note 60",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-02-18",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, XOS 16",
+    "chip": "MediaTek Dimensity 7400 Ultimate",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" AMOLED, 1208x2644, 144Hz",
+    "cam": [
+      "50MP chính OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "13MP",
+    "vid": "4K30",
+    "bat": 6500,
+    "chg": "45W có dây, 30W không dây",
+    "ip": "IP64",
+    "wt": 199,
+    "dim": "162.4 x 77.2 x 7.5 mm",
+    "net": "5G, Wi-Fi, Bluetooth 5.4, NFC, hồng ngoại",
+    "col": "Titan sương, Đen, Xanh, Vàng hồng, Nâu",
+    "hl": [
+      "Pin tới 6.500mAh, sạc không dây 30W",
+      "Màn AMOLED 144Hz, kính Gorilla Glass 7i"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Infinix_Note_60"
     ]
   },
   {

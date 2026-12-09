@@ -97,7 +97,8 @@
   {
     "brand": "Infinix",
     "year": 2026,
-    "status": "todo"
+    "status": "partial",
+    "left": 5
   },
   {
     "brand": "Nokia",
