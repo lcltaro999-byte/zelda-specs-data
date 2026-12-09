@@ -8728,6 +8728,41 @@
     ]
   },
   {
+    "id": "xiaomi-pad-7s-pro-12-5",
+    "b": "Xiaomi",
+    "n": "Xiaomi Pad 7S Pro 12.5",
+    "t": "t",
+    "seg": "f",
+    "a": "2025-06-26",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, HyperOS 2",
+    "chip": "Xiaomi XRING O1 (3nm)",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "12.5\" IPS LCD, 3200x2136, 144Hz",
+    "cam": [
+      "50MP chính"
+    ],
+    "fc": "32MP",
+    "vid": "4K",
+    "bat": 10610,
+    "chg": "120W có dây",
+    "ip": "",
+    "wt": 576,
+    "dim": "279.1 x 192 x 5.8 mm",
+    "net": "Wi-Fi 7, Bluetooth",
+    "col": "",
+    "hl": [
+      "Máy tính bảng đầu tiên của Xiaomi dùng chip XRING O1 tự phát triển.",
+      "Pin 10.610 mAh, sạc nhanh 120W, màn hình 12.5 inch tỉ lệ 3:2 quét 144Hz."
+    ],
+    "src": [
+      "https://www.gizmochina.com/product/xiaomi-pad-7s-pro-12-5/",
+      "https://www.fonearena.com/blog/457288/xiaomi-pad-7s-pro-price-specifications.html"
+    ]
+  },
+  {
     "id": "xiaomi-civi-5-pro",
     "b": "Xiaomi",
     "n": "Xiaomi Civi 5 Pro",
