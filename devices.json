@@ -1481,6 +1481,40 @@
     ]
   },
   {
+    "id": "infinix-xpad-30-pro",
+    "b": "Infinix",
+    "n": "Infinix Xpad 30 Pro",
+    "t": "t",
+    "seg": "e",
+    "a": "2026-09-08",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, XOS 16",
+    "chip": "MediaTek Helio G200 Ultimate",
+    "ram": "4GB / 6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "11\" IGZO LCD, 2560x1600, 90Hz, 550 nits",
+    "cam": [
+      "8MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 8200,
+    "chg": "18W có dây",
+    "ip": "",
+    "wt": 476,
+    "dim": "254.04 x 165.55 x 6.6 mm",
+    "net": "4G, Wi-Fi, Bluetooth 5.3",
+    "col": "Tím, Xám, Bạc",
+    "hl": [
+      "Màn hình 2.5K 11 inch hỗ trợ bút",
+      "Pin 8200mAh, mỏng 6.6mm"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2026/09/08/infinix-xpad-30-pro-launched-specifications-price-features/"
+    ]
+  },
+  {
     "id": "huawei-mate-xt-2",
     "b": "Huawei",
     "n": "Huawei Mate XT 2",
@@ -6933,6 +6967,41 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Honor-Magic8-Pro-Air.1240487.0.html"
+    ]
+  },
+  {
+    "id": "infinix-note-edge",
+    "b": "Infinix",
+    "n": "Infinix Note Edge",
+    "t": "p",
+    "seg": "m",
+    "a": "2026-01-19",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, XOS 16",
+    "chip": "MediaTek Dimensity 7100",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" AMOLED cong 3D, 1.5K, 120Hz, 4500 nits",
+    "cam": [
+      "50MP chính",
+      "cảm biến phụ"
+    ],
+    "fc": "13MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "45W có dây",
+    "ip": "IP65",
+    "wt": 185,
+    "dim": "7.2 mm độ dày",
+    "net": "5G, Wi-Fi, NFC",
+    "col": "Xanh lá, Titan, Xanh dương, Đen",
+    "hl": [
+      "Màn hình AMOLED cong 3D siêu mỏng 7.2mm",
+      "Pin 6500mAh, sạc nhanh 45W"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Infinix-Note-Edge-goes-official-with-slim-design-Dimensity-7100-chipset-and-3D-curved-display.1208018.0.html"
     ]
   },
   {
