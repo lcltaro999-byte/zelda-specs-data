@@ -8941,6 +8941,78 @@
     ]
   },
   {
+    "id": "vivo-s30-pro-mini",
+    "b": "vivo",
+    "n": "vivo S30 Pro mini",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-05-29",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, OriginOS 5",
+    "chip": "MediaTek Dimensity 9300+",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.31\" LTPO AMOLED, 1.5K, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "50MP tele 3x"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây",
+    "ip": "IP68, IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC, hồng ngoại",
+    "col": "",
+    "hl": [
+      "Bản nhỏ gọn màn 6,31 inch, chip Dimensity 9300+, camera tele 3x 50MP",
+      "Pin 6500mAh, sạc 90W, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/05/29/vivo-launches-s30-and-s30-pro-mini-launched-specs-price/"
+    ]
+  },
+  {
+    "id": "vivo-s30",
+    "b": "vivo",
+    "n": "vivo S30",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-05-29",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, OriginOS 5",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.67\" AMOLED, 1.5K, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "50MP tele 3x"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4, NFC, hồng ngoại",
+    "col": "",
+    "hl": [
+      "Chip Snapdragon 7 Gen 4, màn AMOLED 6,67 inch 120Hz",
+      "Pin 6500mAh, sạc 90W, camera tele periscope 3x 50MP"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/05/29/vivo-launches-s30-and-s30-pro-mini-launched-specs-price/"
+    ]
+  },
+  {
     "id": "iqoo-neo-10",
     "b": "vivo",
     "n": "iQOO Neo 10",
@@ -9116,6 +9188,76 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Vivo-iQOO-Neo10-Pro-launches-with-Snapdragon-8-Elite-and-6-800-mAh-battery-at-mid-range-price.1020497.0.html"
+    ]
+  },
+  {
+    "id": "iqoo-z10-turbo",
+    "b": "vivo",
+    "n": "iQOO Z10 Turbo",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-04-28",
+    "vn": "",
+    "cn": true,
+    "os": "OriginOS 5 (Android 15)",
+    "chip": "MediaTek Dimensity 8400",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 144Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "2MP đo độ sâu"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 7620,
+    "chg": "90W có dây",
+    "ip": "IP65",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, hồng ngoại",
+    "col": "Nhiên liệu, Sa mạc, Trắng Vân Hải, Đen Sao",
+    "hl": [
+      "Chip Dimensity 8400, pin 7620mAh, sạc 90W",
+      "Màn 144Hz, giá khởi điểm khoảng 1.799 NDT"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/04/28/iqoo-z10-turbo-and-turbo-pro-launched-specs-price/"
+    ]
+  },
+  {
+    "id": "iqoo-z10-turbo-pro",
+    "b": "vivo",
+    "n": "iQOO Z10 Turbo Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-04-28",
+    "vn": "",
+    "cn": true,
+    "os": "OriginOS 5 (Android 15)",
+    "chip": "Snapdragon 8s Gen 4",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 144Hz",
+    "cam": [
+      "50MP chính, OIS",
+      "2MP đo độ sâu"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "120W có dây",
+    "ip": "IP65",
+    "wt": 206,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 6.0, NFC, hồng ngoại",
+    "col": "Nhiên liệu, Sa mạc, Trắng Vân Hải, Đen Sao",
+    "hl": [
+      "Chip Snapdragon 8s Gen 4, sạc nhanh 120W",
+      "Pin 7000mAh, màn 144Hz, kháng bụi nước IP65"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/04/28/iqoo-z10-turbo-and-turbo-pro-launched-specs-price/"
     ]
   },
   {
