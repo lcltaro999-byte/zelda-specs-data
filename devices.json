@@ -8378,6 +8378,42 @@
     ]
   },
   {
+    "id": "vivo-v60e",
+    "b": "vivo",
+    "n": "vivo V60e",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-10-07",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "Dimensity 7360 Turbo",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.77\" AMOLED, 1080x2392",
+    "cam": [
+      "200MP chính OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 190,
+    "dim": "163.53 x 76.96 x 7.49 mm",
+    "net": "5G, Wi-Fi, Bluetooth 5.4",
+    "col": "Vàng Noble, Tím Elite",
+    "hl": [
+      "Camera chính 200MP OIS và selfie 50MP lấy nét tự động",
+      "Pin 6.500mAh sạc 90W, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://shop.vivo.com/in/product/10326",
+      "https://www.notebookcheck.net/200-MP-camera-and-6-500-mAh-battery-for-the-mid-range-Vivo-unveils-the-V60e.1133367.0.html"
+    ]
+  },
+  {
     "id": "xiaomi-17-pro",
     "b": "Xiaomi",
     "n": "Xiaomi 17 Pro",
@@ -8586,6 +8622,42 @@
     ],
     "src": [
       "https://www.gizmochina.com/2025/09/02/vivo-y500-8500mah-battery-launch-specs-price/"
+    ]
+  },
+  {
+    "id": "vivo-t4-pro",
+    "b": "vivo",
+    "n": "vivo T4 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-08-26",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "Snapdragon 7 Gen 4",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.77\" AMOLED, 1080x2392, 120Hz",
+    "cam": [
+      "50MP chính OIS",
+      "50MP tele periscope OIS",
+      "2MP xóa phông"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 192,
+    "dim": "163.53 x 76.96 x 7.53 mm",
+    "net": "5G, Wi-Fi, Bluetooth 5.4",
+    "col": "Xanh Nitro, Vàng Blaze",
+    "hl": [
+      "Snapdragon 7 Gen 4 với camera tele periscope 50MP ở tầm trung",
+      "Pin 6.500mAh, sạc 90W, kháng nước bụi IP68/IP69"
+    ],
+    "src": [
+      "https://shop.vivo.com/in/product/10321"
     ]
   },
   {
@@ -9084,6 +9156,41 @@
     ]
   },
   {
+    "id": "vivo-t4-lite",
+    "b": "vivo",
+    "n": "vivo T4 Lite 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-06-24",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "Dimensity 6300",
+    "ram": "4GB / 6GB / 8GB",
+    "rom": "64GB / 128GB / 256GB",
+    "scr": "6.74\" LCD, 720x1600, 90Hz",
+    "cam": [
+      "50MP chính",
+      "2MP xóa phông"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "",
+    "ip": "IP64",
+    "wt": 202,
+    "dim": "167.3 x 76.95 x 8.19 mm",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.4, FM",
+    "col": "Xanh Prism, Vàng Titanium",
+    "hl": [
+      "5G giá rẻ với pin 6.000mAh và kháng bụi nước IP64",
+      "Có khe thẻ nhớ microSD, màn hình độ sáng 1.000 nit"
+    ],
+    "src": [
+      "https://shop.vivo.com/in/product/10314?skuId=19196"
+    ]
+  },
+  {
     "id": "vivo-x200-fe",
     "b": "vivo",
     "n": "vivo X200 FE",
@@ -9443,6 +9550,41 @@
     ]
   },
   {
+    "id": "vivo-y300-gt",
+    "b": "vivo",
+    "n": "vivo Y300 GT",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-05-09",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, OriginOS 5",
+    "chip": "Dimensity 8400",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.78\" AMOLED, 1260x2800, 144Hz",
+    "cam": [
+      "50MP chính Sony LYT-600",
+      "2MP cảm biến độ sâu"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 7620,
+    "chg": "90W có dây",
+    "ip": "",
+    "wt": 212,
+    "dim": "",
+    "net": "5G",
+    "col": "Vàng sa mạc, Đen",
+    "hl": [
+      "Pin 7.620mAh, lớn nhất trên điện thoại vivo thời điểm ra mắt",
+      "Chip Dimensity 8400, màn hình 144Hz độ sáng 5.500 nit"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Vivo-Y300-GT-Vivo-s-new-mid-range-smartphone-arrives-with-Dimensity-8400-chipset-and-big-7-620-mAh-battery.1013126.0.html"
+    ]
+  },
+  {
     "id": "iqoo-z10-turbo",
     "b": "vivo",
     "n": "iQOO Z10 Turbo",
@@ -9692,6 +9834,41 @@
     ]
   },
   {
+    "id": "iqoo-z10x",
+    "b": "vivo",
+    "n": "iQOO Z10x",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-04-11",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "Dimensity 7300",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.72\" LCD, 1080x2408, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP xóa phông"
+    ],
+    "fc": "",
+    "vid": "4K30",
+    "bat": 6500,
+    "chg": "44W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, IR blaster",
+    "col": "Ultramarine, Titanium",
+    "hl": [
+      "Pin 6.500mAh sạc 44W, màn hình 120Hz",
+      "Chip Dimensity 7300 4nm, bộ nhớ UFS 3.1, đạt MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.iqoo.com/in/products/z10x"
+    ]
+  },
+  {
     "id": "vivo-v50e",
     "b": "vivo",
     "n": "vivo V50e",
@@ -9867,6 +10044,113 @@
     "src": [
       "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14S.995640.0.html",
       "https://www.gizmochina.com/2025/03/14/redmi-quietly-launches-the-note-14s-because-its-basically-the-same-phone-as-before/"
+    ]
+  },
+  {
+    "id": "iqoo-neo-10r",
+    "b": "vivo",
+    "n": "iQOO Neo 10R",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-03-11",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "Snapdragon 8s Gen 3",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.78\" AMOLED, 1260x2800, 144Hz",
+    "cam": [
+      "50MP chính Sony IMX882 OIS",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "4K60",
+    "bat": 6400,
+    "chg": "80W có dây, 7,5W sạc ngược",
+    "ip": "IP65",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 6",
+    "col": "Xanh Raging, Titan MoonKnight",
+    "hl": [
+      "Snapdragon 8s Gen 3 giá dễ tiếp cận, màn hình 144Hz",
+      "Pin 6.400mAh sạc 80W, thân máy mỏng 7,98mm"
+    ],
+    "src": [
+      "https://www.iqoo.com/in/products/neo10r",
+      "https://www.notebookcheck.net/iQOO-Neo-10R-launches-with-Snapdragon-8s-Gen-3-chipset-and-a-large-6-400-mAh-battery.976829.0.html"
+    ]
+  },
+  {
+    "id": "vivo-t4x",
+    "b": "vivo",
+    "n": "vivo T4x 5G",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-03-05",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "Dimensity 7300",
+    "ram": "6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.72\" LCD, 1080x2408",
+    "cam": [
+      "50MP chính",
+      "2MP xóa phông"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "44W có dây",
+    "ip": "",
+    "wt": 204,
+    "dim": "165.7 x 76.3 x 8.09 mm",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4",
+    "col": "Xanh Marine, Tím Pronto, Xanh Glacial",
+    "hl": [
+      "Pin 6.500mAh bền bỉ trong thân máy mỏng 8,09mm",
+      "Chip Dimensity 7300, bộ nhớ UFS 3.1, đạt chuẩn quân đội MIL-STD"
+    ],
+    "src": [
+      "https://shop.vivo.com/in/product/10303",
+      "https://www.notebookcheck.net/Vivo-T4x-5G-6-500-mAh-wielding-affordable-smartphone-launches-with-stylish-looks.973166.0.html"
+    ]
+  },
+  {
+    "id": "vivo-y39",
+    "b": "vivo",
+    "n": "vivo Y39 5G",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-03",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "Snapdragon 4 Gen 2",
+    "ram": "8GB",
+    "rom": "256GB",
+    "scr": "6.68\" LCD, 720x1608, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP xóa phông"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "44W có dây",
+    "ip": "IP64",
+    "wt": 206,
+    "dim": "165.7 x 76.3 x 8.19 mm",
+    "net": "5G, Wi-Fi, Bluetooth 5.1, NFC",
+    "col": "Xanh, Tím",
+    "hl": [
+      "Pin 6.500mAh sạc nhanh 44W trong tầm giá phổ thông",
+      "Màn hình 120Hz, kháng nước bụi IP64"
+    ],
+    "src": [
+      "https://www.vivo.com/en/products/param/y39-5g"
     ]
   },
   {
