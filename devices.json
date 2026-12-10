@@ -8234,6 +8234,41 @@
     ]
   },
   {
+    "id": "vivo-y500-pro",
+    "b": "vivo",
+    "n": "vivo Y500 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-11-10",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, OriginOS 6",
+    "chip": "MediaTek Dimensity 7400X",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.67\" AMOLED, 2800x1260, 120Hz",
+    "cam": [
+      "200MP chính"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "90W có dây",
+    "ip": "IP68",
+    "wt": 199,
+    "dim": "160.2 x 74.5 x 7.8 mm",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4",
+    "col": "Đen, Xanh lá, Hồng, Vàng",
+    "hl": [
+      "Camera chính 200MP có OIS trong tầm trung",
+      "Pin 7000mAh, sạc nhanh 90W, chống nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Vivo-Y500-Pro.1188353.0.html",
+      "https://www.gizmochina.com/2025/11/04/vivo-y500-pro-geekbench-launch-date-key-specifications/"
+    ]
+  },
+  {
     "id": "iqoo-neo-11",
     "b": "vivo",
     "n": "iQOO Neo 11",
@@ -8375,6 +8410,42 @@
     ],
     "src": [
       "https://www.gizmochina.com/2025/10/20/iqoo-15-debuts-with-snapdragon-8-elite-gen-5-q3-gaming-chip-7000mah-battery-and-originos-6/"
+    ]
+  },
+  {
+    "id": "vivo-x300",
+    "b": "vivo",
+    "n": "vivo X300",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-10-13",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "MediaTek Dimensity 9500",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.31\" LTPO AMOLED, 2640x1216, 120Hz",
+    "cam": [
+      "200MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele 3x"
+    ],
+    "fc": "50MP",
+    "vid": "4K60",
+    "bat": 5360,
+    "chg": "",
+    "ip": "IP68",
+    "wt": 190,
+    "dim": "",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC",
+    "col": "Hồng, Trắng xanh, Xanh biển, Đen",
+    "hl": [
+      "Camera chính 200MP Zeiss cùng tele 3x 50MP",
+      "Chip Dimensity 9500 và chip hình ảnh Blueprint V3+"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Vivo-X300-officially-launches-in-China-at-605-with-Zeiss-200-MP-camera-Dimensity-9500-chip-and-Apple-ecosystem-support.1137486.0.html"
     ]
   },
   {
@@ -9937,6 +10008,41 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Xiaomi-launches-the-Poco-C71-to-take-on-the-Samsung-Galaxy-M06.992842.0.html"
+    ]
+  },
+  {
+    "id": "vivo-y300-pro-plus",
+    "b": "vivo",
+    "n": "vivo Y300 Pro+",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-03-31",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, OriginOS 5",
+    "chip": "Snapdragon 7s Gen 3",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.77\" AMOLED, 2392x1080, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP phụ"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7300,
+    "chg": "90W có dây",
+    "ip": "",
+    "wt": 199,
+    "dim": "163.4 x 76.4 x 7.89 mm",
+    "net": "5G",
+    "col": "Đen, Bạc, Hồng",
+    "hl": [
+      "Pin 7300mAh, sạc nhanh 90W",
+      "Màn hình AMOLED cong 4 cạnh 6.77 inch"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/03/25/vivo-y300-pro-specifications-price-color-options-revealed-ahead-of-march-31-launch/"
     ]
   },
   {
