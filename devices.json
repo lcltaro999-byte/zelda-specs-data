@@ -8020,6 +8020,78 @@
     ]
   },
   {
+    "id": "vivo-s50-pro-mini",
+    "b": "vivo",
+    "n": "vivo S50 Pro mini",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-12-15",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 8 Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.31\" AMOLED, 1216x2640, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele 3x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây, 40W không dây",
+    "ip": "IP68/IP69",
+    "wt": 191,
+    "dim": "150.8 x 71.8 x 8 mm",
+    "net": "5G, Wi-Fi 7, NFC",
+    "col": "",
+    "hl": [
+      "Snapdragon 8 Gen 5 trong thân máy nhỏ gọn 6,31 inch",
+      "Pin silicon-carbon 6.500mAh, camera tele 3x 50MP"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Vivo-S50-Pro-Mini.1237422.0.html"
+    ]
+  },
+  {
+    "id": "vivo-s50",
+    "b": "vivo",
+    "n": "vivo S50",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-12-15",
+    "vn": "",
+    "cn": true,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 8s Gen 3",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.59\" AMOLED, 1260x2750, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele 3x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 196,
+    "dim": "157.5 x 74.3 x 7.6 mm",
+    "net": "5G, Wi-Fi 6, NFC",
+    "col": "",
+    "hl": [
+      "Pin silicon-carbon 6.500mAh sạc nhanh 90W",
+      "Camera tele 3x 50MP và camera selfie 50MP"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Vivo-S50.1237396.0.html"
+    ]
+  },
+  {
     "id": "poco-f8-pro",
     "b": "Xiaomi",
     "n": "POCO F8 Pro",
@@ -8479,6 +8551,41 @@
     "src": [
       "https://www.gizmochina.com/2025/09/01/poco-c85-launches-with-helio-g81-ultra-chip-and-6000mah-battery/",
       "https://www.notebookcheck.net/Xiaomi-Poco-C85.1173540.0.html"
+    ]
+  },
+  {
+    "id": "vivo-y500",
+    "b": "vivo",
+    "n": "vivo Y500",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-09-01",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, OriginOS 5",
+    "chip": "Dimensity 7300",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.77\" AMOLED, 1080x2392, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP đo độ sâu"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 8200,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 213,
+    "dim": "163.1 x 75.9 x 8.23 mm",
+    "net": "5G, Wi-Fi 6, NFC",
+    "col": "Xanh băng, Tím, Đen",
+    "hl": [
+      "Pin 8.200mAh sạc nhanh 90W",
+      "Màn AMOLED 120Hz, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/09/02/vivo-y500-8500mah-battery-launch-specs-price/"
     ]
   },
   {
