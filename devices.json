@@ -8162,6 +8162,42 @@
     ]
   },
   {
+    "id": "iqoo-neo-11",
+    "b": "vivo",
+    "n": "iQOO Neo 11",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-10-30",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.82\" LTPO AMOLED, 2K, 144Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7500,
+    "chg": "100W có dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Snapdragon 8 Elite, pin 7.500mAh sạc nhanh 100W",
+      "Màn hình LTPO AMOLED 2K 144Hz, bộ nhớ UFS 4.1"
+    ],
+    "src": [
+      "https://www.gizmochina.com/product/iqoo-neo-11/",
+      "https://www.gizchina.com/iqoo/iqoo-neo11-launches-with-snapdragon-8-elite-soc-7500mah-battery-and-100w-charging"
+    ]
+  },
+  {
     "id": "redmi-k90-pro-max",
     "b": "Xiaomi",
     "n": "Redmi K90 Pro Max",
@@ -8728,6 +8764,42 @@
     ]
   },
   {
+    "id": "iqoo-z10r",
+    "b": "vivo",
+    "n": "iQOO Z10R",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-07-24",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "MediaTek Dimensity 7400",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "AMOLED cong 4 cạnh",
+    "cam": [
+      "50MP chính (Sony IMX882)",
+      "2MP đo độ sâu"
+    ],
+    "fc": "32MP",
+    "vid": "4K",
+    "bat": 5700,
+    "chg": "44W có dây",
+    "ip": "IP68/IP69",
+    "wt": 184,
+    "dim": "",
+    "net": "5G",
+    "col": "Aquamarine, Moonstone",
+    "hl": [
+      "Dimensity 7400, chống nước IP68/IP69",
+      "Pin 5.700mAh, quay selfie 4K"
+    ],
+    "src": [
+      "https://m.gsmarena.com/iqoo_z10r_features_price_sale_date-news-68746.php",
+      "https://gadgets.beebom.com/news/iqoo-z10r-launched-india-key-specs-price-availability"
+    ]
+  },
+  {
     "id": "redmi-k80-ultra",
     "b": "Xiaomi",
     "n": "Redmi K80 Ultra",
@@ -8938,6 +9010,79 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Vivo-X200-FE-Vivo-releases-compact-flagship-killer-as-alternative-to-Samsung-Fan-Edition-smartphones.1045420.0.html"
+    ]
+  },
+  {
+    "id": "vivo-y400-pro",
+    "b": "vivo",
+    "n": "vivo Y400 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-06-20",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "MediaTek Dimensity 7300",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.77\" AMOLED cong 3D, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP đo độ sâu"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5500,
+    "chg": "90W có dây",
+    "ip": "IP65",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Màn hình AMOLED cong 3D, mỏng khoảng 7,5mm",
+      "Dimensity 7300, sạc nhanh 90W"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/06/20/vivo-y400-pro-5g-launched-india/",
+      "https://www.fonearena.com/blog/456758/vivo-y400-pro-5g-price-india-specifications.html"
+    ]
+  },
+  {
+    "id": "vivo-t4-ultra",
+    "b": "vivo",
+    "n": "vivo T4 Ultra",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-06-11",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "MediaTek Dimensity 9300+",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.67\" AMOLED cong 4 cạnh, 1.5K, 120Hz, 5000 nits",
+    "cam": [
+      "50MP chính (Sony IMX921, OIS)",
+      "50MP tele periscope 3x",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5500,
+    "chg": "90W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, NFC",
+    "col": "",
+    "hl": [
+      "Dimensity 9300+ hiệu năng cao trong tầm giá",
+      "Camera tele periscope 50MP zoom 3x, sạc nhanh 90W"
+    ],
+    "src": [
+      "https://www.fonearena.com/blog/455880/vivo-t4-ultra-price-india-specifications.html",
+      "https://www.etvbharat.com/en/!technology/vivo-t4-ultra-launched-in-india-price-specifications-enn25061102628"
     ]
   },
   {
@@ -9297,6 +9442,41 @@
     ]
   },
   {
+    "id": "vivo-t4",
+    "b": "vivo",
+    "n": "vivo T4",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-04-22",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 7s Gen 3",
+    "ram": "8GB / 12GB",
+    "rom": "256GB",
+    "scr": "6.77\" AMOLED cong, FHD+, 120Hz, 5000 nits",
+    "cam": [
+      "50MP chính (Sony IMX882)",
+      "2MP đo độ sâu"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7300,
+    "chg": "90W có dây",
+    "ip": "IP65",
+    "wt": 199,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 7.300mAh sạc nhanh 90W",
+      "Màn hình AMOLED cong 120Hz, chuẩn MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.gsmarena.com/vivo_t4_announced_with_snapdragon_7s_gen_3_and_7300_mah_battery_-news-67481.php"
+    ]
+  },
+  {
     "id": "vivo-x200-ultra",
     "b": "vivo",
     "n": "vivo X200 Ultra",
@@ -9366,6 +9546,78 @@
     ],
     "src": [
       "https://www.gizmochina.com/2025/04/21/vivo-x200s-launches-with-overclocked-dimensity-9400-plus-and-three-50mp-cameras/"
+    ]
+  },
+  {
+    "id": "iqoo-z10",
+    "b": "vivo",
+    "n": "iQOO Z10",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-04-11",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 7s Gen 3",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.77\" AMOLED, 120Hz, 5000 nits",
+    "cam": [
+      "50MP chính",
+      "2MP đo độ sâu"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7300,
+    "chg": "90W có dây",
+    "ip": "IP65",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 7.300mAh sạc nhanh 90W",
+      "Màn hình AMOLED 120Hz độ sáng 5000 nits"
+    ],
+    "src": [
+      "https://www.business-standard.com/technology/tech-news/iqoo-z10-with-7300-mah-battery-goes-on-sale-in-india-price-offers-more-125041600378_1.html",
+      "https://www.gizbot.com/mobile/news/iqoo-z10-with-7300-mah-battery-snapdragon-7s-gen-3-soc-120hz-oled-display-launched-india-113183.html"
+    ]
+  },
+  {
+    "id": "vivo-v50e",
+    "b": "vivo",
+    "n": "vivo V50e",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-04-10",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "MediaTek Dimensity 7300",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.77\" AMOLED, FHD+, 120Hz",
+    "cam": [
+      "50MP chính (Sony IMX882, OIS)",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 5600,
+    "chg": "90W có dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Trắng ngọc trai, Xanh sapphire",
+    "hl": [
+      "Dimensity 7300, sạc nhanh 90W",
+      "Camera selfie 50MP, chống nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.etvbharat.com/en/!technology/vivo-v50e-launched-in-india-price-specifications-enn25041003671",
+      "https://en.wikipedia.org/wiki/Vivo_V50"
     ]
   },
   {
