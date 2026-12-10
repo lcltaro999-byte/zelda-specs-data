@@ -8234,6 +8234,42 @@
     ]
   },
   {
+    "id": "iqoo-15",
+    "b": "vivo",
+    "n": "iQOO 15",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-10-20",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, OriginOS 6",
+    "chip": "Snapdragon 8 Elite Gen 5",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.85\" LTPO AMOLED, 2K, 144Hz",
+    "cam": [
+      "50MP chính (Sony IMX921, OIS)",
+      "50MP góc siêu rộng",
+      "50MP tele periscope"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7000,
+    "chg": "100W có dây, 40W không dây",
+    "ip": "IP68/IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Snapdragon 8 Elite Gen 5 kèm chip chơi game Q3, màn 2K 144Hz",
+      "Pin 7.000mAh, sạc nhanh 100W"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/10/20/iqoo-15-debuts-with-snapdragon-8-elite-gen-5-q3-gaming-chip-7000mah-battery-and-originos-6/"
+    ]
+  },
+  {
     "id": "xiaomi-17-pro",
     "b": "Xiaomi",
     "n": "Xiaomi 17 Pro",
@@ -8830,6 +8866,42 @@
     "src": [
       "https://www.gizmochina.com/product/xiaomi-pad-7s-pro-12-5/",
       "https://www.fonearena.com/blog/457288/xiaomi-pad-7s-pro-price-specifications.html"
+    ]
+  },
+  {
+    "id": "vivo-x-fold5",
+    "b": "vivo",
+    "n": "vivo X Fold5",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-06-25",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, OriginOS 5",
+    "chip": "Snapdragon 8 Gen 3",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "8.03\" LTPO AMOLED gập, 2480x2200, 120Hz; màn ngoài 6.53\" FHD+ 120Hz",
+    "cam": [
+      "50MP chính (Sony IMX921, OIS)",
+      "50MP góc siêu rộng",
+      "50MP tele periscope 3x"
+    ],
+    "fc": "20MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "80W có dây, 40W không dây",
+    "ip": "IPX8/IPX9",
+    "wt": 217,
+    "dim": "",
+    "net": "5G, Wi-Fi 6, NFC",
+    "col": "Titanium, Trắng, Xanh thông",
+    "hl": [
+      "Pin 6.000mAh lớn nhất trong các máy gập, kháng nước IPX8/IPX9",
+      "Ba camera 50MP quang học ZEISS"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/06/25/vivo-x-fold-5-launched-china-specs-price/"
     ]
   },
   {
