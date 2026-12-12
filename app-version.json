@@ -1,14 +1,13 @@
 {
-  "code": 6,
-  "version": "1.5",
-  "size": "3,8 MB",
+  "code": 7,
+  "version": "1.6",
+  "size": "3,9 MB",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/zelda-specs-data/main/Zelda-Specs.apk",
   "notes": [
-    "Cập nhật ngay trong app: tải bản mới có hiện %, không cần mở trình duyệt",
-    "Tải xong tự mở trình cài đặt, chỉ cần bấm Cài đặt",
-    "Gửi ảnh thông số máy (dọc 9:16 hoặc vuông) cho khách qua Zalo",
-    "Tư vấn chọn máy theo nhu cầu: chụp ảnh, game, pin, sạc, zoom…",
-    "Lịch máy sắp ra mắt, bấm chuông để được nhắc",
-    "Tra mã máy: SM-S938B, A3296, MYW93VN/A… biết đời máy và nơi bán"
+    "Soi máy thu mua: bệnh vặt theo dòng máy & checklist bấm tích kiểm tra tại chỗ",
+    "Tra nhanh 53 cặp máy song sinh Nội địa Trung ⇄ Quốc tế (Turbo 3 ⇄ POCO F6…)",
+    "So kích thước cầm nắm thực tế (mm & gram): đặt cạnh nhau hoặc xếp chồng",
+    "Bảng So sánh trực quan mới: có thanh biểu đồ tỷ lệ & tóm tắt máy nào hơn",
+    "Mở rộng kho Tra mã máy lên hơn 5.100 mã (đủ iPad, Pixel, Huawei, máy nội địa…)"
   ]
 }
