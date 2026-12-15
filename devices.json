@@ -8269,6 +8269,41 @@
     ]
   },
   {
+    "id": "vivo-y19s-5g",
+    "b": "vivo",
+    "n": "vivo Y19s 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-11-03",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB",
+    "rom": "up to 256GB, hỗ trợ microSD",
+    "scr": "6.74\" LCD, 720x1600, 90Hz",
+    "cam": [
+      "13MP chính",
+      "cảm biến độ sâu"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "15W có dây",
+    "ip": "IP64",
+    "wt": 199,
+    "dim": "",
+    "net": "5G, Wi-Fi băng tần kép, Bluetooth 5.4, GPS",
+    "col": "Xanh Majestic, Bạc Titanium",
+    "hl": [
+      "Pin 6.000mAh dung lượng lớn, đạt chuẩn IP64",
+      "Chip Dimensity 6300, màn 90Hz, hỗ trợ thẻ nhớ microSD"
+    ],
+    "src": [
+      "https://m.gsmarena.com/vivo_y19s_5g_debuts_with_6000mah_battery_ip64_rating-news-70136.php"
+    ]
+  },
+  {
     "id": "iqoo-neo-11",
     "b": "vivo",
     "n": "iQOO Neo 11",
@@ -9334,6 +9369,42 @@
     ]
   },
   {
+    "id": "iqoo-z10-lite",
+    "b": "vivo",
+    "n": "iQOO Z10 Lite",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-06-18",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.74\" IPS LCD, HD+, 90Hz, 1000 nits",
+    "cam": [
+      "50MP chính",
+      "2MP độ sâu"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "15W có dây",
+    "ip": "IP64",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Giá khởi điểm chỉ 9.999 Rupee tại Ấn Độ, pin 6.000mAh",
+      "Chip Dimensity 6300 6nm, kháng bụi nước IP64"
+    ],
+    "src": [
+      "https://www.business-standard.com/technology/gadgets/iqoo-z10-lite-with-mediatek-dimensity-6300-and-6000mah-battery-launched-125061800556_1.html",
+      "https://m.gsmarena.com/iqoo_z10_lite_is_official_with_dimensity_6300_and_6000mah_battery-news-68299.php"
+    ]
+  },
+  {
     "id": "vivo-t4-ultra",
     "b": "vivo",
     "n": "vivo T4 Ultra",
@@ -9653,6 +9724,42 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Vivo-Y300-GT-Vivo-s-new-mid-range-smartphone-arrives-with-Dimensity-8400-chipset-and-big-7-620-mAh-battery.1013126.0.html"
+    ]
+  },
+  {
+    "id": "vivo-y19-5g",
+    "b": "vivo",
+    "n": "vivo Y19 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-05-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB",
+    "rom": "64GB / 128GB, hỗ trợ microSD",
+    "scr": "6.74\" LCD, 720x1600, 90Hz",
+    "cam": [
+      "13MP chính f/2.2",
+      "cảm biến phụ 0.08MP"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 5500,
+    "chg": "15W có dây",
+    "ip": "IP64",
+    "wt": 199,
+    "dim": "167.3 x 76.95 x 8.19 mm",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Pin 5.500mAh, giữ trên 80% dung lượng sau 1.600 chu kỳ sạc",
+      "Màn 90Hz, chip Dimensity 6300, kháng bụi nước IP64"
+    ],
+    "src": [
+      "https://m.gsmarena.com/vivo_y19_5g_launches_with_ai_features_dimensity_6300_soc-news-67613.php",
+      "https://www.gizmochina.com/2025/05/01/vivo-y19-5g-launch-india-specifications-price/"
     ]
   },
   {
@@ -10257,6 +10364,42 @@
     ],
     "src": [
       "https://www.vivo.com/en/products/param/y39-5g"
+    ]
+  },
+  {
+    "id": "vivo-v50-lite-5g",
+    "b": "vivo",
+    "n": "vivo V50 Lite 5G",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-03",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.77\" AMOLED, FHD+, 120Hz, 1800 nits",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "90W có dây",
+    "ip": "IP65",
+    "wt": 197,
+    "dim": "",
+    "net": "5G, Bluetooth 5.4, USB-C",
+    "col": "",
+    "hl": [
+      "Pin 6.500mAh sạc nhanh 90W",
+      "Màn AMOLED 120Hz, camera selfie 32MP"
+    ],
+    "src": [
+      "https://www.noypigeeks.com/android/vivo-v50-lite-5g/",
+      "https://www.vivo.com/en/products/param/v50-lite-5g"
     ]
   },
   {
