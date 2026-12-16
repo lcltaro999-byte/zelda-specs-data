@@ -9012,6 +9012,42 @@
     ]
   },
   {
+    "id": "vivo-t4r",
+    "b": "vivo",
+    "n": "vivo T4R",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-07-31",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, Funtouch OS 15",
+    "chip": "MediaTek Dimensity 7400",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.77\" AMOLED, 120Hz, HDR10+, 1800 nits",
+    "cam": [
+      "50MP chính (OIS)",
+      "2MP phụ"
+    ],
+    "fc": "32MP",
+    "vid": "4K",
+    "bat": 5700,
+    "chg": "44W có dây",
+    "ip": "IP68, IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "Twilight Blue, Arctic White",
+    "hl": [
+      "Màn hình AMOLED cong 4 cạnh 6,77 inch 120Hz",
+      "Pin 5.700mAh, kháng nước IP68/IP69 và chuẩn quân đội MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.cashify.in/vivo-t4r-5g-price-in-india",
+      "https://www.latestly.com/technology/vivo-t4r-5g-price-sale-date-specifications-and-features-revealed-know-all-about-new-vivo-t-series-smartphone-launched-in-india-with-mediatek-dimensity-7400-soc-7034458.html"
+    ]
+  },
+  {
     "id": "redmi-note-14-se",
     "b": "Xiaomi",
     "n": "Redmi Note 14 SE",
