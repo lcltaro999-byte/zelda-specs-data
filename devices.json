@@ -9121,6 +9121,41 @@
     ]
   },
   {
+    "id": "vivo-y50-5g",
+    "b": "vivo",
+    "n": "vivo Y50 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-07-21",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, OriginOS 5",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB / 8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.74\" LCD, 720x1600, 90Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "44W có dây",
+    "ip": "IP64",
+    "wt": 204,
+    "dim": "167.3 x 76.95 x 8.19 mm",
+    "net": "5G",
+    "col": "Bạch kim, Xanh lam, Đen kim cương",
+    "hl": [
+      "Máy phổ thông chỉ bán tại Trung Quốc, giá khởi điểm 1.199 NDT",
+      "Pin 6.000mAh, sạc 44W, màn 90Hz và kháng nước IP64"
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/07/21/vivo-y50-5g-y50m-5g-launched/",
+      "https://www.gsmarena.com/vivo_y50_5g_(china)-14004.php"
+    ]
+  },
+  {
     "id": "redmi-k80-ultra",
     "b": "Xiaomi",
     "n": "Redmi K80 Ultra",
@@ -9547,6 +9582,38 @@
     ],
     "src": [
       "https://www.gizmochina.com/2025/05/29/vivo-launches-s30-and-s30-pro-mini-launched-specs-price/"
+    ]
+  },
+  {
+    "id": "vivo-pad5",
+    "b": "vivo",
+    "n": "vivo Pad5",
+    "t": "t",
+    "seg": "u",
+    "a": "2025-05-29",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, OriginOS 5",
+    "chip": "MediaTek Dimensity 9300+",
+    "ram": "8GB / 12GB / 16GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "12.1\" LCD, 2800x1968, 144Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 10000,
+    "chg": "44W có dây",
+    "ip": "",
+    "wt": 590,
+    "dim": "266 x 192 x 6.62 mm",
+    "net": "Wi-Fi",
+    "col": "",
+    "hl": [
+      "Máy tính bảng chip Dimensity 9300+, giá khởi điểm 2.499 NDT, bán tại Trung Quốc",
+      "Pin 10.000mAh, màn 12.1 inch 144Hz, mỏng 6.62mm"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Vivo-Pad5-launches-as-gaming-tablet-alternative-with-144-Hz-display-and-MediaTek-Dimensity-9300-chipset.1026757.0.html"
     ]
   },
   {
