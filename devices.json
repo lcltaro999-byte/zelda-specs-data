@@ -9795,6 +9795,41 @@
     ]
   },
   {
+    "id": "oppo-a5-5g",
+    "b": "OPPO",
+    "n": "OPPO A5 5G",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-05-15",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.67\" IPS LCD, 720x1604, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP xóa phông"
+    ],
+    "fc": "8MP",
+    "vid": "1080p30",
+    "bat": 6000,
+    "chg": "45W có dây",
+    "ip": "IP65",
+    "wt": 194,
+    "dim": "165.7 x 76.2 x 8 mm",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.4, NFC",
+    "col": "Xanh Aurora, Trắng",
+    "hl": [
+      "Pin 6.000mAh sạc nhanh 45W SUPERVOOC",
+      "Màn hình 120Hz, kháng nước bụi IP65"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Oppo_A5_(2025)"
+    ]
+  },
+  {
     "id": "vivo-y300-gt",
     "b": "vivo",
     "n": "vivo Y300 GT",
