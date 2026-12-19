@@ -8660,6 +8660,42 @@
     ]
   },
   {
+    "id": "oppo-reno14-fs",
+    "b": "OPPO",
+    "n": "OPPO Reno14 FS",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-09-04",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "Qualcomm Snapdragon 6 Gen 1",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.57\" AMOLED, 1080x2372, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "32MP",
+    "vid": "4K30",
+    "bat": 6000,
+    "chg": "45W có dây",
+    "ip": "IP68/IP69",
+    "wt": 180,
+    "dim": "158.1 x 75.0 x 7.8 mm",
+    "net": "5G, Wi-Fi 5",
+    "col": "Hồng, Xanh lá, Xanh dương",
+    "hl": [
+      "Pin 6.000mAh sạc nhanh 45W SUPERVOOC",
+      "Màn hình AMOLED 120Hz, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Oppo_Reno14"
+    ]
+  },
+  {
     "id": "poco-c85",
     "b": "Xiaomi",
     "n": "POCO C85",
@@ -9156,6 +9192,41 @@
     ]
   },
   {
+    "id": "oppo-k13-turbo-pro",
+    "b": "OPPO",
+    "n": "OPPO K13 Turbo Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-07-21",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, ColorOS 15",
+    "chip": "Qualcomm Snapdragon 8s Gen 4",
+    "ram": "",
+    "rom": "",
+    "scr": "6.8\" AMOLED, 1280x2800, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP phụ"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "ip": "",
+    "wt": 208,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Quạt tản nhiệt chủ động tích hợp cho chơi game",
+      "Pin 7.000mAh sạc nhanh 80W"
+    ],
+    "src": [
+      "https://www.91mobiles.com/oppo-k13-turbo-pro-price-in-india"
+    ]
+  },
+  {
     "id": "redmi-k80-ultra",
     "b": "Xiaomi",
     "n": "Redmi K80 Ultra",
@@ -9330,6 +9401,42 @@
     ],
     "src": [
       "https://www.gizmochina.com/2025/06/25/vivo-x-fold-5-launched-china-specs-price/"
+    ]
+  },
+  {
+    "id": "oppo-reno14-f-5g",
+    "b": "OPPO",
+    "n": "OPPO Reno14 F 5G",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-06-25",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "Qualcomm Snapdragon 6 Gen 1",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.57\" AMOLED, 1080x2372, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "2MP macro"
+    ],
+    "fc": "32MP",
+    "vid": "4K30",
+    "bat": 6000,
+    "chg": "45W có dây",
+    "ip": "IP68/IP69",
+    "wt": 180,
+    "dim": "158.1 x 75.0 x 7.8 mm",
+    "net": "5G, Wi-Fi 5",
+    "col": "Hồng, Xanh lá, Xanh dương",
+    "hl": [
+      "Pin 6.000mAh sạc nhanh 45W SUPERVOOC",
+      "Màn hình AMOLED 120Hz, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Oppo_Reno14"
     ]
   },
   {
@@ -10221,6 +10328,43 @@
     ]
   },
   {
+    "id": "oppo-find-x8-ultra",
+    "b": "OPPO",
+    "n": "OPPO Find X8 Ultra",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-04-10",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "Qualcomm Snapdragon 8 Elite",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.82\" LTPO AMOLED, 1440x3168, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP góc siêu rộng",
+      "50MP tele 3x",
+      "50MP tele 6x"
+    ],
+    "fc": "32MP",
+    "vid": "4K120",
+    "bat": 6100,
+    "chg": "100W có dây, 50W không dây",
+    "ip": "IP68/IP69",
+    "wt": 226,
+    "dim": "163.1 x 76.8 x 8.8 mm",
+    "net": "5G, Wi-Fi 7, Bluetooth 5.4, NFC",
+    "col": "Xanh Morning Light, Trắng, Đen",
+    "hl": [
+      "Hệ thống 4 camera sau 50MP với hai ống kính tele",
+      "Pin silicon-carbon 6.100mAh, sạc 100W có dây và 50W không dây"
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Oppo_Find_X8"
+    ]
+  },
+  {
     "id": "poco-c71",
     "b": "Xiaomi",
     "n": "POCO C71",
@@ -10787,6 +10931,42 @@
     ],
     "src": [
       "https://www.mi.com/global/product/poco-x7/"
+    ]
+  },
+  {
+    "id": "oppo-reno13-pro",
+    "b": "OPPO",
+    "n": "OPPO Reno13 Pro",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "MediaTek Dimensity 8350",
+    "ram": "12GB / 16GB",
+    "rom": "256GB / 512GB / 1TB",
+    "scr": "6.83\" AMOLED, 1272x2800, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele",
+      "8MP góc siêu rộng"
+    ],
+    "fc": "50MP",
+    "vid": "",
+    "bat": 5800,
+    "chg": "",
+    "ip": "IP68/IP69",
+    "wt": 195,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Chip Dimensity 8350, màn hình 6,83 inch 120Hz",
+      "Camera tele 50MP, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.oppo.com/en/smartphones/series-reno/reno13-pro/specs/"
     ]
   }
 ]
