@@ -9227,6 +9227,42 @@
     ]
   },
   {
+    "id": "oppo-k13-turbo",
+    "b": "OPPO",
+    "n": "OPPO K13 Turbo",
+    "t": "p",
+    "seg": "u",
+    "a": "2025-07-21",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "MediaTek Dimensity 8450",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.8\" AMOLED, 1280x2800, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP đơn sắc"
+    ],
+    "fc": "16MP",
+    "vid": "4K60",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "ip": "IP69",
+    "wt": 207,
+    "dim": "162.8 x 77.2 x 8.3 mm",
+    "net": "5G, Wi-Fi 6, Bluetooth 5.4",
+    "col": "Đen, Trắng, Tím",
+    "hl": [
+      "Quạt tản nhiệt chủ động tích hợp, chơi game mát",
+      "Pin 7000mAh, sạc nhanh 80W"
+    ],
+    "src": [
+      "https://www.oppo.com/in/smartphones/series-k/k13-turbo/specs/",
+      "https://www.notebookcheck.net/Oppo-K13-Turbo-and-Turbo-Pro-design-and-colorways-revealed-ahead-of-schedule.1059733.0.html"
+    ]
+  },
+  {
     "id": "redmi-k80-ultra",
     "b": "Xiaomi",
     "n": "Redmi K80 Ultra",
@@ -9508,6 +9544,38 @@
     ],
     "src": [
       "https://www.notebookcheck.net/Vivo-X200-FE-Vivo-releases-compact-flagship-killer-as-alternative-to-Samsung-Fan-Edition-smartphones.1045420.0.html"
+    ]
+  },
+  {
+    "id": "oppo-k13x",
+    "b": "OPPO",
+    "n": "OPPO K13x",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-06-23",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB / 8GB",
+    "rom": "128GB",
+    "scr": "6.67\" LCD, 120Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 6000,
+    "chg": "45W có dây",
+    "ip": "IP65",
+    "wt": 0,
+    "dim": "",
+    "net": "5G, Wi-Fi 5, Bluetooth 5.4",
+    "col": "",
+    "hl": [
+      "Pin 6000mAh, sạc nhanh 45W",
+      "Màn hình 120Hz, kháng nước bụi IP65"
+    ],
+    "src": [
+      "https://www.business-standard.com/technology/gadgets/oppo-k13x-5g-with-dimensity-6300-6000mah-battery-launched-at-rs-11-999-125062300468_1.html"
     ]
   },
   {
@@ -10502,6 +10570,76 @@
     ],
     "src": [
       "https://m.gsmarena.com/xiaomi_redmi_a5_4g-13737.php"
+    ]
+  },
+  {
+    "id": "oppo-f29-pro",
+    "b": "OPPO",
+    "n": "OPPO F29 Pro",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-03-20",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "MediaTek Dimensity 7300 Energy",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.7\" AMOLED, 1080x2412, 120Hz, màn hình cong 4 cạnh",
+    "cam": [
+      "50MP chính OIS",
+      "2MP độ sâu"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 6000,
+    "chg": "80W có dây",
+    "ip": "IP66, IP68, IP69",
+    "wt": 180,
+    "dim": "",
+    "net": "5G",
+    "col": "Trắng Marble, Đen Granite",
+    "hl": [
+      "Kháng nước bụi IP66/IP68/IP69",
+      "Pin 6000mAh, sạc nhanh 80W SUPERVOOC"
+    ],
+    "src": [
+      "https://www.oppo.com/in/newsroom/press/oppo-f29-durable-champion-launched-india/"
+    ]
+  },
+  {
+    "id": "oppo-f29",
+    "b": "OPPO",
+    "n": "OPPO F29",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-03-20",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "Snapdragon 6 Gen 1",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.7\" AMOLED, 1080x2412, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 6500,
+    "chg": "45W có dây",
+    "ip": "IP66, IP68, IP69",
+    "wt": 185,
+    "dim": "",
+    "net": "5G",
+    "col": "Tím, Xanh băng",
+    "hl": [
+      "Pin 6500mAh, sạc nhanh 45W",
+      "Kháng nước bụi IP66/IP68/IP69"
+    ],
+    "src": [
+      "https://www.oppo.com/in/newsroom/press/oppo-f29-durable-champion-launched-india/"
     ]
   },
   {
