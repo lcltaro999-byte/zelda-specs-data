@@ -8020,6 +8020,38 @@
     ]
   },
   {
+    "id": "oppo-pad-air5",
+    "b": "OPPO",
+    "n": "OPPO Pad Air5",
+    "t": "t",
+    "seg": "m",
+    "a": "2025-12-31",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "MediaTek Dimensity 7300 Ultra",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "12.1\" IPS LCD, 1980x2800, 120Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 10050,
+    "chg": "33W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Màn hình 12.1 inch 120Hz sắc nét.",
+      "Pin 10.050 mAh dùng lâu."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Oppo_Pad_5"
+    ]
+  },
+  {
     "id": "vivo-s50-pro-mini",
     "b": "vivo",
     "n": "vivo S50 Pro mini",
@@ -8409,6 +8441,40 @@
     ],
     "src": [
       "https://www.gizmochina.com/2025/10/23/redmi-k90-launches-with-snapdragon-8-elite-bose-tuned-speaker-and-7100mah-battery-under-400/"
+    ]
+  },
+  {
+    "id": "oppo-pad-5",
+    "b": "OPPO",
+    "n": "OPPO Pad 5",
+    "t": "t",
+    "seg": "u",
+    "a": "2025-10-22",
+    "vn": "",
+    "cn": false,
+    "os": "Android 16, ColorOS 16",
+    "chip": "MediaTek Dimensity 9400+",
+    "ram": "8GB / 12GB / 16GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "12.1\" IPS LCD, 2120x3000, 144Hz",
+    "cam": [
+      "8MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 10420,
+    "chg": "67W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Chip Dimensity 9400+ mạnh mẽ.",
+      "Màn hình 144Hz, pin 10.420 mAh."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Oppo_Pad_5"
     ]
   },
   {
@@ -9828,6 +9894,40 @@
     ]
   },
   {
+    "id": "oppo-pad-se",
+    "b": "OPPO",
+    "n": "OPPO Pad SE",
+    "t": "t",
+    "seg": "e",
+    "a": "2025-05-23",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "chip": "MediaTek Helio G100",
+    "ram": "4GB / 6GB / 8GB",
+    "rom": "128GB / 256GB",
+    "scr": "11.0\" IPS LCD, 1200x1920, 90Hz",
+    "cam": [
+      "5MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "",
+    "bat": 9340,
+    "chg": "33W có dây",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Máy tính bảng giá rẻ màn hình 11 inch 90Hz.",
+      "Pin 9.340 mAh."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Oppo_Pad_5"
+    ]
+  },
+  {
     "id": "xiaomi-civi-5-pro",
     "b": "Xiaomi",
     "n": "Xiaomi Civi 5 Pro",
@@ -10430,6 +10530,40 @@
     ],
     "src": [
       "https://en.wikipedia.org/wiki/Oppo_Find_X8"
+    ]
+  },
+  {
+    "id": "oppo-pad-4-pro",
+    "b": "OPPO",
+    "n": "OPPO Pad 4 Pro",
+    "t": "t",
+    "seg": "f",
+    "a": "2025-04-10",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, ColorOS 15",
+    "chip": "Qualcomm Snapdragon 8 Elite",
+    "ram": "8GB / 12GB / 16GB",
+    "rom": "256GB / 512GB",
+    "scr": "13.2\" IPS LCD, 2400x3392, 144Hz",
+    "cam": [
+      "13MP chính"
+    ],
+    "fc": "8MP",
+    "vid": "",
+    "bat": 12140,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Snapdragon 8 Elite hiệu năng đầu bảng.",
+      "Màn hình 13.2 inch 144Hz, pin 12.140 mAh."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/Oppo_Pad_5"
     ]
   },
   {
