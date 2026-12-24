@@ -10567,6 +10567,73 @@
     ]
   },
   {
+    "id": "oppo-find-x8s",
+    "b": "OPPO",
+    "n": "OPPO Find X8s",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-04-10",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "MediaTek Dimensity 9400+",
+    "ram": "",
+    "rom": "",
+    "scr": "6.3\" OLED, 1.5K, 120Hz",
+    "cam": [
+      "50MP chính",
+      "50MP tele 3.5x"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 5700,
+    "chg": "80W có dây, 50W không dây",
+    "ip": "IP69",
+    "wt": 179,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Flagship nhỏ gọn 6.3 inch với chip Dimensity 9400+",
+      "Pin 5.700mAh, sạc 80W có dây và 50W không dây, kháng nước IP69"
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Oppo-Find-X8-Ultra-and-a-mini-X8s-powerhouse-land-with-Night-God-cameras-and-big-batteries-in-a-slim-body.997051.0.html"
+    ]
+  },
+  {
+    "id": "oppo-find-x8s-plus",
+    "b": "OPPO",
+    "n": "OPPO Find X8s+",
+    "t": "p",
+    "seg": "f",
+    "a": "2025-04-10",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "MediaTek Dimensity 9400+",
+    "ram": "",
+    "rom": "",
+    "scr": "6.59\" AMOLED, FHD+, 120Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 6000,
+    "chg": "",
+    "ip": "IP69",
+    "wt": 0,
+    "dim": "",
+    "net": "5G",
+    "col": "",
+    "hl": [
+      "Màn hình 6.59 inch 120Hz, chip Dimensity 9400+",
+      "Pin 6.000mAh, kháng nước IP69"
+    ],
+    "src": [
+      "https://www.gsmarena.com/oppo_find_x8s_and_x8s_debut-news-67336.php"
+    ]
+  },
+  {
     "id": "poco-c71",
     "b": "Xiaomi",
     "n": "POCO C71",
