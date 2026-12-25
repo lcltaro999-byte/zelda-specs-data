@@ -8726,6 +8726,111 @@
     ]
   },
   {
+    "t": "p",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "net": "5G, Wi-Fi, NFC",
+    "ip": "IP66, IP68, IP69",
+    "id": "oppo-f31-pro-plus",
+    "b": "OPPO",
+    "n": "OPPO F31 Pro+",
+    "seg": "u",
+    "a": "2025-09-15",
+    "chip": "Snapdragon 7 Gen 3",
+    "ram": "8GB / 12GB",
+    "rom": "256GB",
+    "scr": "6.8\" AMOLED phẳng, 120Hz",
+    "cam": [
+      "50MP chính OIS",
+      "2MP đơn sắc"
+    ],
+    "fc": "32MP",
+    "vid": "4K",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "wt": 195,
+    "dim": "",
+    "col": "Xanh Gemstone, Trắng Himalayan, Hồng Festival",
+    "hl": [
+      "Pin 7000mAh, sạc nhanh 80W",
+      "Kháng nước bụi IP66/IP68/IP69, chip Snapdragon 7 Gen 3"
+    ],
+    "src": [
+      "https://www.oppo.com/in/newsroom/press/oppo-launches-oppo-f31-series-5g-in-india/"
+    ]
+  },
+  {
+    "t": "p",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "net": "5G, Wi-Fi, NFC",
+    "ip": "IP66, IP68, IP69",
+    "id": "oppo-f31-pro",
+    "b": "OPPO",
+    "n": "OPPO F31 Pro",
+    "seg": "m",
+    "a": "2025-09-15",
+    "chip": "MediaTek Dimensity 7300 Energy",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.57\" AMOLED phẳng, 120Hz",
+    "cam": [
+      "50MP chính OIS",
+      "2MP đơn sắc"
+    ],
+    "fc": "32MP",
+    "vid": "4K",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "wt": 190,
+    "dim": "",
+    "col": "Vàng Desert, Xám Space",
+    "hl": [
+      "Pin 7000mAh, sạc nhanh 80W",
+      "Camera trước 32MP, kháng nước IP68/IP69"
+    ],
+    "src": [
+      "https://www.oppo.com/in/newsroom/press/oppo-launches-oppo-f31-series-5g-in-india/"
+    ]
+  },
+  {
+    "t": "p",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "net": "5G, Wi-Fi, NFC",
+    "ip": "IP66, IP68, IP69",
+    "id": "oppo-f31",
+    "b": "OPPO",
+    "n": "OPPO F31",
+    "seg": "m",
+    "a": "2025-09-15",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.57\" AMOLED phẳng",
+    "cam": [
+      "50MP chính OIS",
+      "2MP đơn sắc"
+    ],
+    "fc": "16MP",
+    "vid": "4K",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "wt": 187,
+    "dim": "",
+    "col": "Xanh Midnight, Xanh lá Cloud, Đỏ Bloom",
+    "hl": [
+      "Pin 7000mAh, sạc nhanh 80W",
+      "Màn AMOLED, kháng nước bụi IP68/IP69 ở tầm giá phổ thông"
+    ],
+    "src": [
+      "https://www.oppo.com/in/newsroom/press/oppo-launches-oppo-f31-series-5g-in-india/"
+    ]
+  },
+  {
     "id": "oppo-reno14-fs",
     "b": "OPPO",
     "n": "OPPO Reno14 FS",
@@ -9928,6 +10033,40 @@
     ]
   },
   {
+    "t": "p",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "net": "5G, Wi-Fi, NFC",
+    "ip": "IP65",
+    "id": "oppo-a5x-5g",
+    "b": "OPPO",
+    "n": "OPPO A5x 5G",
+    "seg": "e",
+    "a": "2025-05-23",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "4GB / 6GB",
+    "rom": "128GB",
+    "scr": "6.67\" LCD, 720x1604, 120Hz",
+    "cam": [
+      "32MP chính"
+    ],
+    "fc": "5MP",
+    "vid": "1080p",
+    "bat": 6000,
+    "chg": "45W có dây",
+    "wt": 0,
+    "dim": "",
+    "col": "",
+    "hl": [
+      "Pin 6000mAh, sạc 45W",
+      "Màn 120Hz, đạt chuẩn bền bỉ MIL-STD-810H"
+    ],
+    "src": [
+      "https://www.oppo.com/in/newsroom/press/oppo-launches-a5x-5g-6000mah-battery/"
+    ]
+  },
+  {
     "id": "xiaomi-civi-5-pro",
     "b": "Xiaomi",
     "n": "Xiaomi Civi 5 Pro",
@@ -10386,6 +10525,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2025/04/21/vivo-x200s-launches-with-overclocked-dimensity-9400-plus-and-three-50mp-cameras/"
+    ]
+  },
+  {
+    "t": "p",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "net": "5G, Wi-Fi, NFC",
+    "ip": "IP65",
+    "id": "oppo-k13",
+    "b": "OPPO",
+    "n": "OPPO K13",
+    "seg": "m",
+    "a": "2025-04-21",
+    "chip": "Snapdragon 6 Gen 4",
+    "ram": "8GB",
+    "rom": "128GB / 256GB",
+    "scr": "6.67\" AMOLED, 1080x2400, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP độ sâu"
+    ],
+    "fc": "16MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "80W có dây",
+    "wt": 208,
+    "dim": "",
+    "col": "Tím Icy, Đen Prism",
+    "hl": [
+      "Pin 7000mAh, sạc nhanh 80W",
+      "Màn AMOLED 120Hz, chip Snapdragon 6 Gen 4"
+    ],
+    "src": [
+      "https://www.oppo.com/in/newsroom/press/oppo-launches-k13-overpowered-performance-17999/"
     ]
   },
   {
@@ -11306,6 +11480,38 @@
     ],
     "src": [
       "https://www.oppo.com/en/smartphones/series-reno/reno13-pro/specs/"
+    ]
+  },
+  {
+    "t": "p",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15, ColorOS 15",
+    "net": "5G, Wi-Fi, NFC",
+    "ip": "",
+    "id": "oppo-reno13-f-5g",
+    "b": "OPPO",
+    "n": "OPPO Reno13 F 5G",
+    "seg": "m",
+    "a": "2025-01",
+    "chip": "Snapdragon 6 Gen 1",
+    "ram": "8GB / 12GB",
+    "rom": "128GB / 256GB / 512GB",
+    "scr": "6.67\" AMOLED, 1080x2400, 120Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 5800,
+    "chg": "45W có dây",
+    "wt": 0,
+    "dim": "",
+    "col": "",
+    "hl": [
+      "Màn AMOLED 120Hz 6.67 inch",
+      "Pin 5800mAh, sạc 45W"
+    ],
+    "src": [
+      "https://gadgets.beebom.com/mobile/oppo-reno-13f-5g"
     ]
   }
 ]
