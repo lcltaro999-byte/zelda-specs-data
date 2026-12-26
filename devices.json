@@ -8867,6 +8867,42 @@
     ]
   },
   {
+    "id": "oppo-a6-gt",
+    "b": "OPPO",
+    "n": "OPPO A6 GT",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-09-02",
+    "vn": "",
+    "cn": true,
+    "os": "",
+    "chip": "Snapdragon 7 Gen 3",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.8\" AMOLED, 1.5K, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP đơn sắc"
+    ],
+    "fc": "",
+    "vid": "",
+    "bat": 7000,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Chip Snapdragon 7 Gen 3 trong tầm giá phổ thông.",
+      "Pin 7.000 mAh, màn AMOLED 6,8 inch."
+    ],
+    "src": [
+      "https://www.gizmochina.com/2025/09/02/oppo-a6-gt-5g-launched-china/",
+      "https://en.wikipedia.org/wiki/List_of_Oppo_products"
+    ]
+  },
+  {
     "id": "poco-c85",
     "b": "Xiaomi",
     "n": "POCO C85",
@@ -8935,6 +8971,41 @@
     ],
     "src": [
       "https://www.gizmochina.com/2025/09/02/vivo-y500-8500mah-battery-launch-specs-price/"
+    ]
+  },
+  {
+    "id": "oppo-a6-max",
+    "b": "OPPO",
+    "n": "OPPO A6 Max",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-09-01",
+    "vn": "",
+    "cn": true,
+    "os": "Android 15, ColorOS 15",
+    "chip": "Snapdragon 7 Gen 3",
+    "ram": "8GB",
+    "rom": "256GB",
+    "scr": "6.8\" AMOLED, 1280x2800, 120Hz",
+    "cam": [
+      "50MP chính",
+      "2MP phụ"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 7000,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Màn AMOLED 6,8 inch 120Hz.",
+      "Pin 7.000 mAh, chip Snapdragon 7 Gen 3."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/List_of_Oppo_products"
     ]
   },
   {
@@ -10948,6 +11019,38 @@
     ]
   },
   {
+    "id": "oppo-a5-energy",
+    "b": "OPPO",
+    "n": "OPPO A5 Energy",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-03-21",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "MediaTek Dimensity 6300",
+    "ram": "8GB / 12GB",
+    "rom": "256GB / 512GB",
+    "scr": "",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 0,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "",
+    "col": "",
+    "hl": [
+      "Chip Dimensity 6300 tiết kiệm điện.",
+      "Bộ nhớ lên tới 512GB."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/List_of_Oppo_products"
+    ]
+  },
+  {
     "id": "oppo-f29-pro",
     "b": "OPPO",
     "n": "OPPO F29 Pro",
@@ -11015,6 +11118,38 @@
     ],
     "src": [
       "https://www.oppo.com/in/newsroom/press/oppo-f29-durable-champion-launched-india/"
+    ]
+  },
+  {
+    "id": "oppo-a5-pro-4g",
+    "b": "OPPO",
+    "n": "OPPO A5 Pro 4G",
+    "t": "p",
+    "seg": "e",
+    "a": "2025-03-17",
+    "vn": "",
+    "cn": false,
+    "os": "",
+    "chip": "Snapdragon 6s 4G Gen 1",
+    "ram": "8GB",
+    "rom": "",
+    "scr": "6.67\" IPS LCD, 720x1604, 90Hz",
+    "cam": [],
+    "fc": "",
+    "vid": "",
+    "bat": 5800,
+    "chg": "",
+    "ip": "",
+    "wt": 0,
+    "dim": "",
+    "net": "4G",
+    "col": "",
+    "hl": [
+      "Màn hình 6,67 inch 90Hz.",
+      "Pin 5.800 mAh dùng bền."
+    ],
+    "src": [
+      "https://en.wikipedia.org/wiki/List_of_Oppo_products"
     ]
   },
   {
@@ -11512,6 +11647,42 @@
     ],
     "src": [
       "https://gadgets.beebom.com/mobile/oppo-reno-13f-5g"
+    ]
+  },
+  {
+    "id": "oppo-reno13-f-4g",
+    "b": "OPPO",
+    "n": "OPPO Reno13 F 4G",
+    "t": "p",
+    "seg": "m",
+    "a": "2025-01",
+    "vn": "",
+    "cn": false,
+    "os": "Android 15",
+    "chip": "MediaTek Helio G100",
+    "ram": "8GB",
+    "rom": "256GB / 512GB",
+    "scr": "6.67\" AMOLED, 1080x2400, 120Hz",
+    "cam": [
+      "50MP chính",
+      "8MP góc siêu rộng",
+      "2MP phụ"
+    ],
+    "fc": "32MP",
+    "vid": "",
+    "bat": 5800,
+    "chg": "Sạc nhanh PD",
+    "ip": "",
+    "wt": 192,
+    "dim": "162.2 x 75.1 x 7.8 mm",
+    "net": "4G, Wi-Fi 5, Bluetooth 5.3, NFC",
+    "col": "",
+    "hl": [
+      "Màn AMOLED 6,67 inch 120Hz.",
+      "Pin 5.800 mAh, có khe thẻ nhớ microSD."
+    ],
+    "src": [
+      "https://www.notebookcheck.net/Oppo-Reno13-F-4G.985157.0.html"
     ]
   }
 ]
